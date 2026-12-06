@@ -1,0 +1,121 @@
+editor	property	enum	access	used_in	page	description
+tag-management	ObjectStateTag		read		3217	Returns the object state via the enumeration HMIGO_OBJECT_S TATE.
+tag-management	TagName		read		3217	Name of the tag
+tag-management	TagGroupName		read		3217	Name of a group in which the tag is inserted.
+tag-management	TagConnection		read		3217	Name of a connection in which the tag and/or group is t o be created.
+tag-management	TagMaximum		read/write		3217	Sets the new value of the upper limit
+tag-management	TagMinimum		read/write		3217	Sets the new value of the lower limit
+tag-management	TagStart		read/write		3217	Sets the new start value
+tag-management	TagS5S7Address		read/write		3217	Address of the S7 or S5 PLC to which the tag is connect ed.
+tag-management	TagType	HMIGO_TAG_TYPE	read		3218	Data type of the tag.
+tag-management	TagUpdate	HMIGO_TAG_UPDATE	read/write		3218	Defines whe ther the tag is updated on the local computer or for the entire project.
+tag-management	LengthText		read/write		3218	Length of a text tag (0...255) "Lengt hText" can also be used for the length of the raw data tag.
+tag-management	TagScaleValid		read/write		3218	Defines a linear scaling.
+tag-management	TagScaleParam1		read/write		3218	Sets the value1 for the value range process.
+tag-management	TagScaleParam2		read/write		3218	Sets the value2 for the value range process.
+tag-management	TagScaleParam3		read/write		3218	Sets the value1 for the value range tag.
+tag-management	TagScaleParam4		read/write		3218	Sets the value2 for the value range tag.
+tag-management	TagStartvaluePersistence		read/write		3218	Defines whe ther an internal tag is set as persistent.
+tag-management	TagSubst		read/write		3219	Replacement value (only for external variables)
+tag-management	UseSubstValueOnCommonError		read/write		3219	Set the replacement value for connection errors.
+tag-management	UseSubstValueOnMaxLimit		read/write		3219	Set the replacement value for upper limit.
+tag-management	UseSubstValueOnMinLimit		read/write		3219	Set the replacement value for lower limit.
+tag-management	UseSubstValueOnStartValue		read/write		3219	Set the replacement value for the start value.
+tag-logging	ObjectStateTlgArchive		read	P,V	3232	Returns the object state for the archive via the enumer ation "HMIGO_OBJECT_STATE".
+tag-logging	ObjectStateTlgTag		read	P,V	3232	Returns the object state for the archive tag via the enumer ation "HMIGO_OBJECT_STATE".
+tag-logging	TlgArchiveAccessLevelRead		read	P,V	3232	The authorization level for reading.
+tag-logging	TlgArchiveAccessLevelWrite		read	P,V	3232	The authorization level for writing.
+tag-logging	TlgArchiveArchiveState	HMIGO_TLG_ARCHIVE_STATE	read/write	P,V	3233	Specifies whether archiving is disabled or enabled at system startup.
+tag-logging	TlgArchiveBufferSize		read/write	P	3233	Specifies t he number of records for a short-term archive.
+tag-logging	TlgArchiveBufferType	HMIGO_TLG_ARCHIVE_BUFFER_TYPE	read/write	P	3233	Specifies t he tag storage location.
+tag-logging	TlgArchiveCompressRange		read/write	V	3233	Specifies t he compression time period.
+tag-logging	TlgArchiveCompressType	HMIGO_TLG_ARCHIVE_COMPRESS_TYPE	read/write	V	3233	Specifies t he algorithm for compressing the values.
+tag-logging	TlgArchiveFlags		read	P,V	3233	Used internally.
+tag-logging	TlgArchiveQCRActive	HMIGO_TLG_QCR_ACTIVE_FLAGS		V	3234	Specifies f or the compressed archive whether weighted quality codes are used during archiving.
+tag-logging	TlgArchiveQCRBad			V	3234	If weighted quality codes are used and the "Bad" option is activated, you define for the compression archive t
+tag-logging	TlgArchiveQCRGoodCascade			V	3234	If weighted quality codes are used and the "Good (Cascade)" option is activated, you define for the compressio
+tag-logging	TlgArchiveQCRGoodNonCascade			V	3234	If weighted quality codes are used and the "Good (Non-Cascade)" option is activated, you define for the compre
+tag-logging	TlgArchiveQCRUncertain			V	3234	If weighted quality codes are used and the "U ncertain" option is activated, you define for the compression ar
+tag-logging	TlgArchiveType		read	P,V	3234	Specifies whe ther the archive is a process value archive or a compressed archive.
+tag-logging	TlgTagAliasName		read/write	P	3234	The alternative name by means of which the tag can be addr essed (alias).
+tag-logging	TlgTagArchiveName		read	P,V	3234	Name of the archive.
+tag-logging	TlgTagArchiving	HMIGO_TLG_TAG_ARCHIVING	read/write	P	3235	Specifies t he acquisition type.
+tag-logging	TlgTagArchivingState	HMIGO_TLG_TAG_ARCHIVING_STATE	read/write	P,V	3235	Specifies whether archiving is enabled or disabled at system startup.
+tag-logging	TlgTagConvertModule		read/write	P	3235	Name of the conversion DLL used for data conversion.
+tag-logging	TlgTagFlags		read/write	P	3235	Possible values of the enum "HMIGO_TL G_TAG_FLAGS": • TLG_TAG_LONGTERM_DISABLED (1) • TLG_TAG_NOFLAGS (0) TlgT
+tag-logging	TlgTagLowerLimit		read/write	P	3235	Value for the scaling of the tag's lower limit.
+tag-logging	TlgTagMethodType	HMIGO_TLG_TAG_METHOD_TYPE	read/write	P,V	3235	Specifies the method by which the value is edited before archiving.
+tag-logging	TlgTagName		read	P,V	3235	Name of the archive tag.
+tag-logging	TlgTagNameCompressArchive		read/write	V	3235	In the case of compressed archives, contains the name of t he source archive.
+tag-logging	TlgTagNameCompressTag		read/write	V	3236	In the case of compressed archives, contains the name of t he source tag.
+tag-logging	TlgTagNameProcTag		read/write	P	3236	Name of the process tag from which the value to be acq uired is taken.
+tag-logging	TlgTagNameRawValue		read/write	P	3236	In the cast of process-controlled archives, cont ains the name of the raw-data tag.
+tag-logging	TlgTagOnChange	HMIGO_TLG_TAG_ON_CHANGE	read/write	P	3236	Specifies whether archiving is to be carried out in the event of a change.
+tag-logging	TlgTagOnError	HMIGO_TLG_TAG_ON_ERROR	read/write	P	3236	Specifies whether, in the event of a problem, the most recently acquired value or the substitute value is save
+tag-logging	TlgTagPreviousOSGUID	HMIGO_TLG_QCR_ACTIVE_FLAGS		V	3236	Used internally.
+tag-logging	TlgTagQCRBad			V	3236	If weighted quality codes are used and the "Bad" option is activated, you define for the compression tag the p
+tag-logging	TlgTagQCRGoodCascade			V	3237	If weighted quality codes are used and the "Good (Cascade)" option is activated, you define for the compressio
+tag-logging	TlgTagQCRGoodNonCascade			V	3237	If weighted quality codes are used and the "Good (Non-Cascade)" option is activated, you define for the compre
+tag-logging	TlgTagQCRUncertain			V	3237	If weighted quality codes are used and the "U ncertain" option is activated, you define for the compression ta
+tag-logging	TlgTagSDCompressDeviation			P	3237	Specifies t he absolute or relative value of the deviation, which is permitted for the calculation of the incr
+tag-logging	TlgTagSDCompression			P	3237	Specifies whe ther the swinging door compression is activated.
+tag-logging	TlgTagSDLowLimit			P	3237	Specifies t he low limit of the swinging door compression distribution when a relative deviation is activated.
+tag-logging	TlgTagSDRelativeDecision			P	3237	Specifies whe ther the relative value of the deviation is taken into consideration at the swinging door algori
+tag-logging	TlgTagSDtMax			P	3237	Specifies t he maximum duration between two archived values as the detection limit for swinging door compressi
+tag-logging	TlgTagSDtMin			P	3237	Specifies t he minimum duration between two archived values as the detection limit for swinging door compressi
+tag-logging	TlgTagSDUpperLimit			P	3238	Specifies t he upper limit of the swinging door compression distribution when a relative deviation is activate
+tag-logging	TlgTagStartEvent		read/write	P	3238	Name of the tag by means of which the start of archiving is checked.
+tag-logging	TlgTagStartTriggerFunction		read/write	P	3238	Specifies the name of a script function by means of which a check is carried out for a start event for the sta
+tag-logging	TlgTagStopEvent		read/write	P	3238	Name of the tag by means of which the stopping of ar chiving is checked.
+tag-logging	TlgTagStopTriggerFunction		read/write	P	3238	Specifies the name of a script function by means of which a check is carried out for a stop event for the star
+tag-logging	TlgTagTriggerArchiving		read/write	P	3238	Name of the timer for the archiving cycle.
+tag-logging	TlgTagTriggerFactor		read/write	P	3238	Contains the factor for the display cycle as a multiple of t he archiving cycle.
+tag-logging	TlgTagTriggerFunction		read/write	P	3238	Specifies t he name of a script function for the dynamic switching of the acquisition and archiving cycles.
+tag-logging	TlgTagTriggerScan		read/write	P	3238	Name of the timer for the acquisition cycle
+tag-logging	TlgTagTriggerType	HMIGO_TLG_TAG_TRIGGER_TYPE	read/write	P	3238	Specifies ho w archiving is carried out at a signal change.
+tag-logging	TlgTagType	HMIGO_TLG_TAG_TYPE	read/write	P,V	3238	Specifies t he tag type.
+tag-logging	TlgTagUpperLimit		read/write	P	3238	Value for the scaling of the tag's upper limit.
+tag-logging	TlgTriggerBase	HMIGO_TLG_TRIGGER_BASE		P	3239	Time base for the trigger.
+tag-logging	TlgTriggerCreatorID			P	3239	Used internally.
+tag-logging	TlgTriggerFactor			P	3239	Integer factor that is taken into consideration for the trigger together with the time base.
+tag-logging	TlgTriggerName			P	3239	Name of the trigger.
+tag-logging	TlgTriggerScheduleDayOfMonth			P	3239	Specifies the day for the trigger for the "Monthly" time series.
+tag-logging	TlgTriggerScheduleDaysOfWeek			P	3239	Specifies the days for the trigger for the "Weekly" time series.
+tag-logging	TlgTriggerScheduleInterval			P	3240	Specifies t he interval for the trigger for the calendar times.
+tag-logging	TlgTriggerScheduleMonthOfYear			P	3240	Specifies the month for the trigger for the "Yearly" time series.
+tag-logging	TlgTriggerScheduleType	HMIGO_TLG_TRIGGER_SCHEDULE_TYPE		P	3240	Defines the type of trigger.
+tag-logging	TlgTriggerStartByShutdown			P	3240	The trigger is initiated additionally when the system is shut down regardless of the configured triggers.
+tag-logging	TlgTriggerStartByStartup			P	3240	The trigger is initiated additionally when the system is started up regardless of the configured triggers.
+tag-logging	TlgTriggerStartDay			P	3240	Specifies t he day for the starting point of the trigger.
+tag-logging	TlgTriggerStartHour			P	3240	Specifies t he hour for the starting point of the trigger.
+tag-logging	TlgTriggerStartMilliSecond			P	3240	Specifies the milliseconds for the starting point of the trigger.
+tag-logging	TlgTriggerStartMinute			P	3240	Specifies the minute for the starting point of the trigger.
+tag-logging	TlgTriggerStartMonth			P	3240	Specifies t he month for the starting point of the trigger.
+tag-logging	TlgTriggerStartSecond			P	3240	Specifies the seconds for the starting point of the trigger.
+tag-logging	TlgTriggerStartYear			P	3240	Specifies t he year for the starting point of the trigger.
+alarm-logging	ObjectStateSingleAlarm		read		3292	Returns the object state via the enumeration HMIGO_OBJECT_S TATE.
+alarm-logging	SingleAlarmMessageNumber		read		3292	Number of the message
+alarm-logging	SingleAlarmAGNumber		read/write		3292	AS Number
+alarm-logging	SingleAlarmCPUNumber		read/write		3292	CPU number of the AGs.
+alarm-logging	SingleAlarmClassID		read/write		3293	Message class of the message.
+alarm-logging	SingleAlarmMessageTypeID		read/write		3293	Type ID of the message.
+alarm-logging	SingleAlarmTextXXID		read/write		3293	XX = 1...10 The properties SingleAlarmText1ID to SingleAlarmText10ID exist for the user texts 1 to 10.
+alarm-logging	SingleAlarmTagNameProcessValueXX		read/write		3293	XX = 1...10 For the process values there are the properties Sing leAlarmTagNameProcessValue1 through 10 If you
+alarm-logging	SingleAlarmTagName		read/write		3294	Tag name for event
+alarm-logging	SingleAlarmMessageBit		read/write		3294	Bits for bit reporting procedure
+alarm-logging	SingleAlarmQuitTag		read/write		3294	Tag name for acknowledgment status
+alarm-logging	SingleAlarmQuitBits		read/write		3294	Bit for bit reporting procedure
+alarm-logging	SingleAlarmStateTag		read/write		3294	Tag for status query
+alarm-logging	SingleAlarmStateBits		read/write		3294	Bit for status tag
+alarm-logging	SingleAlarmNormDLL		read/write		3294	Name of the conversion DLL
+alarm-logging	SingleAlarmQuitSingle		read/write		3294	Acknowledgment of the messages, TRUE or FALSE possible
+alarm-logging	SingleAlarmHornActivate		read/write		3294	Activation of the horn, TRUE or FALSE possible
+alarm-logging	SingleAlarmArchiving		read/write		3294	Archiving of the message, TRUE or FALSE possible
+alarm-logging	SingleAlarmProtocol		read/write		3294	Logging of the message, TRUE or FALSE possible
+alarm-logging	SingleAlarmFlankInvert		read/write		3294	Triggering of message at falling edge, TRUE or FALSE possible
+alarm-logging	SingleAlarmLockedOnStart		read/write		3294	Message is disabled at system startup, TRUE or FALSE possible
+alarm-logging	SingleAlarmGlobalAPFunction		read/write		3294	Forward message to global AP function, TRUE or FALSE possible
+alarm-logging	SingleAlarmActionName		read/write		3294	Name of the action
+alarm-logging	SingleAlarmActionParams		read/write		3294	Parameters of the action
+alarm-logging	SingleAlarmInfoText		read/write		3294	Information text for message
+alarm-logging	SingleAlarmGroup		read/write		3294	Name of the user -defined group message assigned to a message.

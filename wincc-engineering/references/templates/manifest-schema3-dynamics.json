@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "picture": {
+    "mode": "active",
+    "name": "Process.pdl"
+  },
+  "operations": [
+    {
+      "action": "setDynamic",
+      "name": "bar_level_01",
+      "expectedType": "HMIBar",
+      "property": "ProcessValue",
+      "dynamic": {
+        "kind": "tag",
+        "tag": "Tank01_Level_PV",
+        "cycle": "500ms"
+      }
+    },
+    {
+      "action": "setDynamic",
+      "name": "sym_motor_01",
+      "expectedType": "HMIRectangle",
+      "property": "BackColor",
+      "dynamic": {
+        "kind": "script",
+        "language": "VBS",
+        "sourceCode": "' Dynamic color evaluation based on running status\nIf HMIRuntime.Tags(\"Motor01.Running\").Read = 1 Then\n    sym_motor_01 = RGB(0, 255, 0) ' Running: Green\nElse\n    sym_motor_01 = RGB(128, 128, 128) ' Stopped: Gray\nEnd If",
+        "trigger": {
+          "type": "standardCycle",
+          "cycle": "1s",
+          "name": "Cycle_1s"
+        },
+        "tagDependencies": [
+          "Motor01.Running"
+        ]
+      }
+    },
+    {
+      "action": "setDirectConnection",
+      "name": "btn_copy_setpoint",
+      "expectedType": "HMIButton",
+      "event": "mouseClick",
+      "source": {
+        "type": "property",
+        "object": "io_field_input",
+        "property": "InputValue"
+      },
+      "destination": {
+        "type": "property",
+        "object": "io_field_display",
+        "property": "OutputValue"
+      }
+    }
+  ]
+}

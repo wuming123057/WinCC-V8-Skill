@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 2,
+  "picture": {
+    "mode": "active",
+    "name": "Process.pdl"
+  },
+  "operations": [
+    {
+      "action": "setEvent",
+      "name": "btn_nav_overview",
+      "expectedType": "HMIButton",
+      "event": "mouseClick",
+      "language": "VBS",
+      "sourceCode": "' Navigation to Overview screen\nHMIRuntime.BaseScreenName = \"Overview.pdl\"",
+      "tagDependencies": [],
+      "existingActionPolicy": "preserve"
+    },
+    {
+      "action": "setEvent",
+      "name": "btn_nav_diagnostics",
+      "expectedType": "HMIButton",
+      "event": "mouseClick",
+      "language": "C",
+      "sourceCode": "// Navigation to Diagnostics screen via ANSI-C\nOpenPicture(\"Diagnostics.pdl\");",
+      "tagDependencies": [],
+      "existingActionPolicy": "preserve"
+    }
+  ]
+}

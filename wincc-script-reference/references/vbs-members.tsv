@@ -1,0 +1,1434 @@
+name	kind	type	access	page	applies_to	summary
+AccessPath	property	STRING	read	364	ScreenItem Object;Screens Object (List)	Displays the storage path (with hierarchy information) of a screen object (picture).
+Activate	attribute			364		The data to be displayed is only requested from the archive server when this attribute is set.
+Activate	attribute	BOOLEAN		365		Activate The data to be displayed in the message window are only requested from the message server if you set 
+ActiveProject	property			365		Returns an object of type "Project".
+ActiveScreen	property			366	Screen Object;HMIRuntime Object	Supplies a reference to the picture which contains the object with the current focus.
+ActiveScreenItem	property			367	ScreenItem Object;HMIRuntime Object	Supplies a reference to the object currently in focus.
+Actualize	property			367		The "Index" property references a column pair or a trend.
+ActualPointLeft	property			368	Polyline;Polygon;ScreenItem Object	Defines or returns the x-coordinate of the current corner point in relation to the original picture (top left)
+ActualPointTop	property			368		Defines or returns the y-coordinate of the current corner point in relation to the original picture (top left)
+AdaptBorder	property	BOOLEAN	read/write	369	Button;Static text;Text list;Radio box;Check box;I/O Field;ScreenItem Object	TRUE, when the border should be dynamically adjusted to the size of the text.
+AdaptPicture	property			369		Defines whether the picture displayed in a picture window should be adapted to the size of the picture window 
+AdaptSize	property			370	Picture Window;ScreenItem Object	Defines whether the picture window should adapt to the size of the picture displayed in it during Runtime or n
+AdjustRuler	property			370	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Specifies if the ruler window should be adjusted to the trend window upon each appearance.
+AlarmHigh	property			371	Bar;ScreenItem Object	Defines the top limit value at which an alarm should be triggered or returned.
+AlarmLogs	property			371		Returns an object of type "AlarmLogs".
+AlarmLow	property			372	Bar;ScreenItem Object	Defines the bottom limit value at which an alarm should be triggered or returned.
+Alignment	property			372	Bar;ScreenItem Object	Defines or returns the representation of the scale (left/right or top/bottom) according to the position of the
+AlignmentLeft	property			372		Defines or returns the horizontal alignment of the text.
+AlignmentTop	property			373	Group Display;Static text;Text list;Radio box;Check box;Button	Defines or returns the vertical alignment of the text.
+AllowDrag	attribute			374		Allow Drag in Runtime If the object property is activated, you can drag the tag in Runtime with which the I/O 
+AllowDrag	attribute			374		Allow Drop in Runtime If the object property is activated, you can have the tags from the I/O field displayed 
+AllowPersistence	attribute	BOOLEAN	read/write	374	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7)	TRUE, when settings regarding persistence are possible.
+AllServer	attribute			375	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines that the data to be displayed in the message window is required by all servers participating in a dist
+AllServer	attribute	BOOLEAN		375		All servers - AllServer Selects all servers whose packages were loaded and on which "Alarm Logging Runtime" is
+Analog	property	BOOLEAN	read/write	376	WinCC Digital/Analog Clock;ScreenItem Object	TRUE, when the clock is to be displayed as an analog clock.
+AnchorRuler	property	BOOLEAN	read/write	376		TRUE if the ruler window is firmly linked to the curve window.
+AngleAlpha	property			376	3D Bar;ScreenItem Object	Defines or returns depth angle a for the 3D-effect of the "3DBarGraph" object.
+AngleBeta	property			376		Defines or returns depth angle b for the 3D-effect of the "3DBarGraph" object.
+AngleMax	property			377	WinCC Gauge Control;ScreenItem Object	Defines or returns the angle on the scale at which the scale graduation ends.
+AngleMin	property			377	WinCC Gauge Control;ScreenItem Object	Defines or returns the angle on the scale at which the scale graduation begins.
+Appearance	attribute	SHORT		378		Appear ance Specifies the appearance of the table in WinCC UserAdminControl.
+Application	property			378	Application Window;ScreenItem Object	Returns the Graphics Designer application when the application property is used without an object identifier.
+ApplyProjectSettings	attribute	BOOLEAN		379		Appl y project settings - ApplyProjectSettings Activates the project settings derived from "Alarm Logging".
+Archive	property			379	WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a pair of columns.
+ArchiveName	attribute			379		Name - ArchiveName Specifies the user archive or view to be displayed.
+ArchiveType	attribute	LONG		380		Type - ArchiveType Specifies whether the selected user archive is an archive or a view.
+ArrowsPosition	attribute			380	SVG object	Specifies the position of the rotating arrows.
+AspectRatio	attribute	BOOLEAN		380		AspectRatio Specifies if the aspect ratio is kept in movies.
+Assignments	property			381	Text list;ScreenItem Object	A list which contains the assignments between the output values and the actual output texts to be output.
+AssumeOnExit	property	BOOLEAN	read/write	381	I/O Field;Text list;ScreenItem Object	TRUE, if the entered text is assumed upon exiting the entry field (e.g., with the key or mouse click).
+AssumeOnFull	property	BOOLEAN	read/write	381		TRUE, when the content of the input field is full (specified number of characters have been entered) and shoul
+AuthorizedGroups	attribute			382	ElectronicSignature property	Required electronic signatures (AuthorizedGroups) The attribute specifies which user can sign an operation.
+AutoCompleteColumns	attribute			382		Show empty columns - AutoCompleteColumns Adds empty columns if the Control width is greater than the width of 
+AutoCompleteRows	attribute	BOOLEAN		383		Show empty rows - AutoCompleteRows Enables the insertion of empty rows if the Control length is greater than t
+AutoPosition	attribute	BOOLEAN		383		Automatic positioning - AutoPosition Defines whether to position the RulerControl exactly below the source con
+Autorange	property	BOOLEAN	read/write	383		TRUE, when the value range of the Y-axis is determined automatically or defined by using the "BeginValue" and 
+AutorangeX	property	BOOLEAN	read/write	384	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the value range of the X-axis is determined automatically.
+AutorangeY	property	BOOLEAN	read/write	384	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the value range of the Y-axis is determined automatically.
+AutoScroll	attribute	BOOLEAN	read/write	384		Defines the behavior of the message window when a new message is received.
+AutoScroll	property	BOOLEAN		385		Auto scrolling - AutoScroll Defines the behavior of the message window after a new message events.
+AutoSelectionColors	attribute	BOOLEAN		386		Automatic selection coloring - AutoSelectionColor Enables the display of default system colors as selection co
+AutoSelectionRectColor	attribute	BOOLEAN		386		Automatic color assignment - AutoSelectionRectColor Defines a system color for the selection border.
+AutoShow	attribute			386		Automatic hide/show - AutoShow Enables/disables automatic activation of the RulerControl on the display if you
+AutoSize	property			387	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Defines or returns the size adaptation of the object.
+Autostart	attribute	BOOLEAN		387		Autostart Specifies if movies are started automatically.
+Average	property	BOOLEAN	read/write	387		Average TRUE, if the mean value is calculated based on the last 10 values.
+Axe	property			388	3D Bar;ScreenItem Object	Defines or returns the position of the 3D bar in the coordinate system.
+AxisSection	property			388	Bar;ScreenItem Object	Defines or returns the distance between two long axis sections.
+BackBorderWidth	property			389	ScreenItem Object;Button;Round Button;Slider;Group Display	Defines or returns the width of the 3D border in pixels.
+BackColor	attribute	LONG		389		Background - BackColor Specifies the background color of the control.
+BackColor	attribute	LONG		389		Background Color (BackColor) Specifies the icon background color in the "Color selection" dialog.
+BackColor	property			390	ScreenItem Object	Defines or returns the background color for the object.
+BackColor2	property	LONG	read/write	390		Defines or returns the bar color for the display of the current value.
+BackColor3	property	LONG	read/write	391	ScreenItem Object;Bar	Defines or returns the color of the bar background.
+BackColorBottom	property	LONG	read/write	391	Slider;ScreenItem Object	Defines or returns the color for the bottom/right part of the slider.
+BackColorTop	property	LONG	read/write	391	Slider;ScreenItem Object	Defines or returns the color for the top/left part of the slider.
+BackFlashColorOn	property			392	ScreenItem Object	Defines or returns the color of the object background for the flash status "On".
+Background	property			392	3D Bar;ScreenItem Object	TRUE, when the background of the 3D-bar graph object should be visible.
+BackgroundPicture	property			393	WinCC Gauge Control;ScreenItem Object	Returns the picture name of the background picture for the graduated scale disk.
+BackPictureAlignment	attribute	LONG	read/write	393		Defines or returns the mode of representation of the background image in the process picture.
+BackPictureName	attribute	LONG	read/write	393		Defines the path and file name of the background image in the process picture or returns it.
+BackStyle	property			394	HMI Symbol Library;WinCC Slider Control	WinCC Digital/Analog Clock Defines the type of background of the analog clock: • 0: The rectangular background
+BarAdd	attribute	STRING		395		New - BarAdd Creates a new diagram.
+BarBackColor	property			395	WinCC Slider Control;ScreenItem Object	Defines the background color in the area of the slider.
+BarBarGradientColor	attribute	LONG		395		Fill pattern color – BarFillPatternColor The "Fill Pattern Color" attribute defines the color of the pattern t
+BarBarGradientPattern	attribute	LONG		396		Fill pattern - BarBarGradientPattern The "Fill Pattern" attribute specifies the pattern for the display of bar
+BarBarWindow	attribute	STRING		396		Diagram window - BarBarWindow Specifies the diagram window in which the selected diagram will be displayed.
+BarChartType	attribute			396		Diagram type - BarChartType Specifies how the diagram will be displayed.
+BarColor	attribute	LONG		397		Border color - BarColor Indicates the border color of the bar.
+BarCount	attribute	LONG		397		BarCount Specifies the number of configured diagrams.
+BarDepth	property			397	3D Bar;ScreenItem Object	Defines or returns the depth of the bar in pixels.
+BarFillColor	attribute			397		Bar color - BarFillColor Indicates the fill color of the bars.
+BarFillColor	property			398	WinCC Slider Control;ScreenItem Object	Defines the fill color in the area of the slider.
+BarHeight	property			398	3D Bar;ScreenItem Object	Defines or returns the height of the bar in pixels.
+BarIndex	attribute			398		BarIndex References a configured diagram.
+BarLabel	attribute	STRING		399		Label - BarLabel Specifies the label of the selected diagram.
+BarLineStyle	attribute	LONG		399		Border style - BarLineStyle Specifies which border type is used to represent the border of the bar.
+BarLineWidth	attribute	LONG		399		Border width - BarLineWidth Specifies the border width of the bar.
+BarLowerLimit	attribute	DOUBLE		400		BarLo werLimit Specifies the low limit of a tag.
+BarLowerLimitColor	attribute	LONG		400		BarLowerLimitColor Specifies the color for designating tag values below the value at "BarLowerLimit".
+BarLowerLimitColoring	attribute	BOOLEAN		400		BarLowerLimitColoring Specifies whether the "BarLowerLimitColor" attribute is used for designating tag values 
+BarName	attribute			401		Object name - BarName Displa ys the name of the selected bar.
+BarProvider	attribute			401		Data source - BarProvider Specifies the data source of the selected diagram.
+BarProviderCLSID	attribute	STRING		401		BarProviderCLSID Displays the data source of the selected diagram.
+BarRemove	attribute	STRING		402		Remove - BarRemove Removes the selected diagram from the list.
+BarRename	attribute	STRING		402		BarRename Renames the diagram that is referenced using the "BarIndex" attribute.
+BarRepos	attribute	LONG		402		Up/down - BarRepos Changes the order of the selected diagrams in the diagram window.
+BarSelectTagName	attribute	BOOLEAN		402		BarSelectTagName Opens a dialog for selecting the tag name for the data source of the diagram.
+BarTagName	attribute	STRING		403		Tag name - BarTagName Displays the tag name of the connected tag.
+BarTimeAxis	attribute	STRING		403		Time axis - BarTimeAxis Specifies which time axis will be used for the selected diagram.
+BarUncertainColor	attribute	LONG		403		BarUncertainColor Values have an uncertain status if the initial value is unknown when Runtime starts or if a 
+BarUncertainColoring	attribute	BOOLEAN		404		BarU ncertainColoring Values have an uncertain status if the initial value is unknown when Runtime starts or i
+BarUpperLimitColoring	attribute	BOOLEAN		404		BarUpperLimitColoring Specifies whether the "BarUpperLimitColor" attribute is used for designating tag values 
+BarUpperLimitColor	attribute	LONG		404		BarUpperLimitColor Specifies the color for designating tag values above the value at "BarUpperLimit".
+BarUpperLimit	attribute	DOUBLE		405		BarU pperLimit Specifies the high limit of a tag.
+BarValueAlignment	attribute	LONG		405		Alignment - BarValueAlignment Specifies the alignment of the displayed values for the "Bars with value" diagra
+BarValueAxis	attribute	STRING		406		Value axis - BarValueAxis Specifies which value axis will be used for the selected diagram.
+BarValueUnit	attribute	STRING		406		Unit - BarValueUnit Specifies a unit of the values that will be appended to the value to be displayed for the 
+BarVisible	attribute	BOOLEAN		406		Diagram - BarVisible The list shows the diagrams you have created.
+BarWindowAdd	attribute	STRING		406		New - BarWindowAdd Creates a new diagram window.
+BarWindowCoarseGrid	attribute	BOOLEAN		407		Main scaling - BarW indowCoarseGrid Enables the display of grid lines for the main scale.
+BarWindowCoarseGridColor	attribute	LONG		407		Color main scale - BarWindowCoarseGridColor Specifies the color of the grid lines for the main scale.
+BarWindowCount	attribute	LONG		407		BarWindowCount Specifies the number of configured diagrams.
+BarWindowFineGrid	attribute	BOOLEAN		408		Secondar y scaling - BarWindowFineGrid Specifies whether the grid lines are displayed for the secondary scale.
+BarWindowFineGridColor	attribute	LONG		408		Color secondary scale - BarWindowFineGridColor Specifies the color of the grid lines for the secondary scale.
+BarWindowForegroundBarGrid	attribute	BOOLEAN		408		For foreground diagram only - BarWindowForegroundBarGrid Specifies whether the grid lines for the foreground d
+BarWindowGapWidth	attribute	LONG		409		Gap widt h - BarWindowGapWidth Specifies the gap between two bars of a bar diagram in % of the bar width.
+BarWindowGridInBarColor	attribute	BOOLEAN		409		In diagram color - BarWindowGridInBarColor Specifies whether the grid lines for the main scaling will be displ
+BarWindowHorizontalGrid	attribute			409		For value axes - BarWindowHorizontalGrid Enables the display of horizontal grid lines for value axes.
+BarWindowIndex	attribute	LONG		410		BarW indowIndex References a configured diagram.
+BarWindowName	attribute	STRING		410		Object name - BarWindowName Displays the name of the selected bar window.
+BarWindowRemove	attribute	STRING		410		Remove - BarWindowRemove Removes the selected diagram window from the list.
+BarWindowRename	attribute	STRING		410		BarWindowRename Renames the diagram window, which is referenced using the "BarWindowIndex" attribute.
+BarWindowRepos	attribute	LONG		411		Up/down - BarWindowRepos Changes the order of the diagram windows.
+BarWindowSeriesOverlap	attribute	LONG		411		Overlap - BarWindowBarOverlap Specifies the overlap of various bars of a time instant in % of the bar width.
+BarWindowSpacePortion	attribute	LONG		411		Proportional area - BarWindowSpacePortion Specifies the portion of the selected diagram window for the display
+BarWindowVerticalGrid	attribute			412		For time axes- BarWindowVerticalGrid Enables the display of vertical grid lines for time axes.
+BarWindowVisible	attribute	BOOLEAN		412		Diagram window - BarWindowVisible The list shows the diagram windows you have created.
+BarWidth	property			412	3D Bar;ScreenItem Object	Defines or returns the width of the bar in pixels.
+BarChartAlignment	attribute	LONG		413		Alignment - BarChar tAlignment Specifies the alignment of the bar in the diagram.
+BasePicReferenced	property			413	Status display;ScreenItem Object	TRUE, when the picture assigned in the object status display should be saved.
+BasePicTransColor	property			414	Status display;ScreenItem Object	Defines or returns which color of the assigned bitmap object (.bmp, .dib) should be set to "transparent".
+BasePicture	property			414	Status display;ScreenItem Object	Returns the basic picture for the object status display.
+BasePicUseTransColor	property	BOOLEAN	read/write	414		TRUE, when the configured color ("BasePicTransColor" property) of the bitmap objects should be set to "transpa
+BaseScreenName	property	STRING	read/write	415	ScreenItem Object;HMIRuntime Object	Defines or returns the current basic picture.
+BaseY	property			416	3D Bar;ScreenItem Object	Defines or returns the vertical distance of the bottom bar edge to the top edge of the objet field.
+BaseX	property			416	3D Bar;ScreenItem Object	Defines or returns the horizontal distance of the right bar edge to the left edge of the object field in pixel
+BasicBorderColor	attribute			416	SVG object	Specifies the border color.
+BasicColor	attribute			417	SVG object	Specifies the color of the object.
+BeginTime	property			417	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control The "Index" property references a pair of columns.
+BeginValue	property			418	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+BeginX	property			418	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the lower limit of the X-axis of a trend referenced with the "Index" property.
+BeginY	property			418	ScreenItem Object;WinCC Function Trend Control (before WinCC V7)	Defines or returns the lower limit of the Y-axis of a trend referenced with the "Index" property.
+BevelColorDown	property			419	WinCC Slider Control;ScreenItem Object	Defines the color of the following border sections in the case of 3D representation of the borders: • with dep
+BevelColorUp	property			419	WinCC Slider Control;ScreenItem Object	Defines the color of the following border sections in the case of 3D representation of the borders: • with dep
+BevelInner	property			419		Defines or returns the appearance of the inner part of the object bevel.
+BevelOuter	property			420	WinCC Gauge Control;ScreenItem Object	Defines or returns the appearance of the outer part of the object bevel.
+BevelWidth	property			420		Defines or returns the border width for the inner part of the border (inner bevel) and for the outer border pa
+BitNumber	property			421	Text list;ScreenItem Object	Defines or returns the bit whose status must change in order to trigger a change of value.
+BlinkColor	property	LONG	read/write	421	HMI Symbol Library;ScreenItem Object	Defines the color of the icon in the flash picture.
+BlinkMode	attribute			421		Flash mode (BlinkMode) Specifies the flash mode of the icon in runtime.
+BlinkSpeed	attribute	LONG		422		Flash rate (BlinkSpeed) Specifies the length of the icon flash interval in Runtime.
+BlockAlign	attribute	LONG		422		Block alignment - BlockAlign Defines the mode of aligning the caption of blocks in column headers.
+BlockAutoPrecisions	attribute	BOOLEAN		423		Decimal places aut omatic - BlockAutoPrecisions Enables automatic setting of the decimal precision.
+BlockCaption	attribute	STRING		423		Caption - BlockCaption Defines the caption of the column header in the control for the selected message block.
+BlockCount	attribute	LONG		423		BlockCount Specifies the number of blocks to be made available as columns for the control.
+BlockDateFormat	attribute	STRING		424		Date format (BlockDateFormat) Defines the date format for visualization.
+BlockDurationTimeFormat	attribute			424		BlockDurationTimeFormat Defines which duration format will be used for the display in the block.
+BlockExponentialFormat	attribute	BOOLEAN		425		Exponential notation - BlockExponentialFormat Specifies exponential notation for the display of values of a se
+BlockHideText	attribute			425		Content as text - BlockHideText Enables the textual display of the content of a selected block.
+BlockHideTitleText	attribute	BOOLEAN		426		Title as text - BlockHideTitleText Enables the display of the header of a selected block in text format.
+BlockId	attribute			426		BlockId Default assignment of the ID number and of the block in WinCC RulerControl: Value Description 0 No blo
+BlockIndex	attribute			427		BlockIndex References a block.
+BlockLength	attribute	LONG		428		Length in characters - BlockLength Specifies the column width for a selected block.
+BlockName	attribute	STRING		428		Object name - BlockName Displays the name of the block selected.
+BlockPrecisions	attribute	SHORT		428		Decimal places - BlockPrecisions Specifies the number of decimal places of the values in the selected column.
+BlockShowDate	attribute	BOOLEAN		429		Displa y date - BlockShowDate Specifies if the "Time" block is displayed with time and date in a field.
+BlockShowIcon	attribute	BOOLEAN		429		Content as icon - BlockShowIcon Enables the display of the content of a selected block as icon.
+BlockShowTitleIcon	attribute	BOOLEAN		429		Title as icon - BlockShowTitleIcon Enables the display of the header of a selected block as icon.
+BlockTimeFormat	attribute	STRING		430		Time format - BlockTimeFormat Defines the time format to be used for visualization.
+BlockUseSourceFormat	attribute	BOOLEAN		430		Use source format - BlockUseSourceFormat Specifies that the format is inherited from the interconnected contro
+BorderBackColor	property	LONG	read/write	431	ScreenItem Object	Defines or returns the background color of the line for the object.
+BorderColor	property	LONG	read/write	431	ScreenItem Object	Defines or returns the line color for the object.
+BorderColor	attribute	LONG		431		Border color - BorderColor Specifies the border color.
+BorderColorBottom	property	LONG	read/write	431		Defines or returns the border color for the bottom/right part of the object.
+BorderColorTop	property	LONG	read/write	432	Button;Round Button;ScreenItem Object	Defines or returns the border color for the top/left part of the object.
+BorderEndStyle	property	LONG	read/write	432	Polyline;Line;ScreenItem Object	Defines or returns the line end style of the object.
+BorderFlashColorOff	property	LONG	read/write	432		Defines or returns the color of the object lines for the flashing status "Off".
+BorderFlashColorOn	property	LONG	read/write	433	ScreenItem Object	Defines or returns the color of the object lines for the flashing status "On".
+BorderStyle	property			433	ScreenItem Object	Defines or returns the line style for the object.
+BorderWidth	property			433		Defines or returns the line weight (in pixels) for the object.
+BorderWidth	attribute	LONG		434		Border width - BorderWidth Specifies the line weight of the border in pixels.
+BottomConnectedConnectionPointIndex	property	LONG	read/write	434	Connector;ScreenItem Object	Specifies or sets the index number of the bottom connecting point.
+BottomConnectedObjectName	property			434		Specifies or sets the object name of the object which is docked on at the bottom connecting point.
+BoxAlignment	property	BOOLEAN	read/write	435	Radio box;Check box;ScreenItem Object	TRUE, when the fields are arranged aligned to the right.
+BoxCount	property			435	Radio box;Check box;ScreenItem Object	Defines or returns the number of fields.
+BoxType	property			436	Text list;I/O Field;ScreenItem Object	Defines or returns the field type.
+ButtonColor	property	LONG	read/write	436	Slider;ScreenItem Object	Defines or returns the color of the slider.
+ButtonCommand	property			436		Upon changing a value of "ButtonCommand", a message is issued to the WinCC Alarm Control in order to adapt the
+Button1MessageClasses	attribute			438		Message Types for Button 1 (Button1MessageClasses) Define one or more message events for displaying the first 
+Button2MessageClasses	attribute			438		Message Types for Button 2 (Button2MessageClasses) For displaying both buttons, define one or more message eve
+Button3MessageClasses	attribute			438		Message Types for Button 3 (Button3MessageClasses) For displaying the third button, define one or more message
+Button4MessageClasses	attribute			439		Message Types for Button 4 (Button4MessageClasses) For displaying the fourth button, define one or more messag
+Button5MessageClasses	attribute			439		Message Types for Button 5 (Button5MessageClasses) For displaying the fifth button, define one or more message
+Button6MessageClasses	attribute			439		Message Types for Button 6 (Button6MessageClasses) For displaying the sixth button, define one or more message
+Button7MessageClasses	attribute			440		Message Types for Button 7 (Button7MessageClasses) For displaying the seventh button, define one or more messa
+Button8MessageClasses	attribute			440		Message Types for Button 8 (Button8MessageClasses) For displaying the eighth button, define one or more messag
+Button1Width	property			441	Group Display;ScreenItem Object	Defines or returns the width of the Button 1 in pixels.
+Button2Width	property			441	Group Display;ScreenItem Object	Defines or returns the width of the Button 2 in pixels.
+Button3Width	property			441	ScreenItem Object;Group Display	Defines or returns the width of the Button 3 in pixels.
+Button4Width	property			442	Group Display;ScreenItem Object	Defines or returns the width of the Button 4 in pixels.
+Caption	property			442	Controls;Picture Window;Application Window;ScreenItem Object	Application and picture windows TRUE, when the application or picture window has a title bar in Runtime.
+Caption	attribute	STRING		443		Text - Caption Defines the text of the window caption.
+CaptionColor	property	LONG	read/write	443	ScreenItem Object;WinCC Gauge Control	Defines or returns the color of the element labeling.
+CaptionFont	property			443	WinCC Gauge Control;ScreenItem Object	Returns the values for font, font style and font size as well as the "Underline" and "Strikethrough" effects f
+CaptionText	attribute			444	Picture Window;ScreenItem Object	Defines the window title that is displayed in Runtime or returns it.
+CellCount	attribute			445		CellCount Specifies t he number of cells of the Row object of a Table Control.
+CellCut	attribute	BOOLEAN	read/write	445	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the content of the cells in a message line should be cut if the column width is too small.
+CellCut	attribute	BOOLEAN		445		Shorten contents - CellCut Shortens cell contents if the cell width is insufficient.
+CellSpaceBottom	attribute			445		CellSpaceBottom Defines the bottom margin of the table cells.
+CellSpaceLeft	attribute	LONG		446		CellSpaceLeft Defines the left indent of the table cells.
+CellSpaceRight	attribute	LONG		446		CellSpaceRight Defines the right indent of the table cells.
+CellSpaceTop	attribute	LONG		446		CellSpaceTop Defines the top margin of the table cells.
+CellText	attribute			446		CellText Returns the contents of a cell as a string.
+CenterColor	property	LONG	read/write	447	WinCC Gauge Control;ScreenItem Object	Defines or returns the color of the circular center of the scale (cover of the pointer axis).
+CenterScale	property			447	WinCC Gauge Control;ScreenItem Object	Defines or returns the diameter of the circular center of the scale (cover of the pointer axis) in relation to
+CheckAlarmHigh	property			447		TRUE, when the "AlarmHigh" limit value is to be monitored.
+CheckAlarmLow	property			448	Bar;ScreenItem Object	TRUE, when the "AlarmLow" limit value is to be monitored.
+CheckLimitHigh4	property			448	Bar;ScreenItem Object	TRUE, when the "Reserve 4" upper limit value should be monitored.
+CheckLimitHigh5	property			449	Bar;ScreenItem Object	TRUE, when the "Reserve 5" upper limit value should be monitored.
+CheckLimitLow4	property			449	Bar;ScreenItem Object	TRUE, when the "Reserve 4" lower limit value should be monitored.
+CheckLimitLow5	property			449		TRUE, when the "Reserve 5" lower limit value should be monitored.
+CheckToleranceHigh	property			450	Bar;ScreenItem Object	TRUE, when the "ToleranceHigh" limit value is to be monitored.
+CheckToleranceLow	property			450	Bar;ScreenItem Object	TRUE, when the "ToleranceLow" limit value is to be monitored.
+CheckWarningHigh	property			451	Bar;ScreenItem Object	TRUE, when the "WarningHigh" limit value is to be monitored.
+CheckWarningLow	property			451	Bar;ScreenItem Object	TRUE, when the "WarningLow" limit value is to be monitored.
+ClearOnError	property	BOOLEAN	read/write	451		TRUE, when the field entry is automatically deleted in the case of invalid input.
+ClearOnNew	property			452	I/O Field;ScreenItem Object	TRUE, when the field entry is deleted as soon as the I/O field has the focus.
+Closeable	attribute	BOOLEAN	read/write	452	WinCC Function Trend Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	TRUE, when the window can be closed in Runtime.
+Closeable	attribute	BOOLEAN		453		Closeable Defines whe ther the control can be closed in Runtime.
+CloseButton	property			453	Picture Window;Application Window;ScreenItem Object	TRUE, when the window is provided with a "Close" button.
+CoarseGrid	property	BOOLEAN	read/write	453		TRUE if the value axis is scaled with long distances between the marks.
+CoarseGridX	property			454	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the X-axis graduation is scaled by long tick marks.
+CoarseGridY	property			454	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the Y-axis graduation is scaled by long tick marks.
+CoarseGridValue	property			454		Defines the distance between two long tick marks in the scale.
+CoarseGridValueX	property			455	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the distance between two long tick marks on the graduation scale of the X-axis.
+CoarseGridValueY	property			455	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the distance between two long tick marks on the graduation scale of the Y-axis.
+CollectValue	property			456	Group Display;ScreenItem Object	Contains the respective status of the active message class in Runtime as the start value.
+ColMove	property	BOOLEAN	read/write	456	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the arrangement of columns can be changed.
+Color	property	LONG	read/write	456	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7)	The "Index" property references a column pair or a trend.
+ColorAlarmHigh	property			457	Bar;ScreenItem Object	Defines or returns the bar color for the "AlarmHigh" limit value.
+ColorAlarmLow	property			457	Bar;ScreenItem Object	Defines or returns the bar color for the "AlarmLow" limit value.
+ColorBottom	property	LONG	read/write	457		Defines or returns the color for the bottom/right stop of the slider object.
+ColorChangeType	property	BOOLEAN	read/write	458	Bar;ScreenItem Object	TRUE, if the change of color should occur segment by segment in the case of a color change (e.g.
+ColorLimitHigh4	property			458	Bar;ScreenItem Object	Defines or returns the color for the "Reserve 4" upper limit value.
+ColorLimitHigh5	property			458		Defines or returns the color for the "Reserve 5" upper limit value.
+ColorLimitLow4	property			459	Bar;ScreenItem Object	Defines or returns the color for the "Reserve 4" lower limit value.
+ColorLimitLow5	property			459	Bar;ScreenItem Object	Defines or returns the color for the "Reserve 5" lower limit value.
+ColorState1Good	attribute			459		Specifies the color of the status "Good" of diagnostic objects.
+ColorState2Maintenance	attribute			460	SVG object	Specifies the color of the status "Maintenance" of diagnostic objects.
+ColorState3Error	attribute			460	SVG object	Specifies the color of the status "Error" of diagnostic objects.
+ColorStateXUncertain	attribute			460		Specifies the color of the status "Uncertain" of diagnostic objects.
+ColorToleranceHigh	property			461	Bar;ScreenItem Object	Defines or returns the color for the "ToleranceHigh" upper limit value.
+ColorToleranceLow	property			461	Bar;ScreenItem Object	Defines or returns the color for the "ToleranceLow" lower limit value.
+ColorTop	property	LONG	read/write	462	Slider;ScreenItem Object	Defines or returns the color for the top/left stop of the slider object.
+ColorWarningHigh	property			462	Bar;ScreenItem Object	Defines or returns the color for the "WarningHigh" upper limit value.
+ColorWarningLow	property			462	Bar;ScreenItem Object	Defines or returns the color for the "WarningLow" lower limit value.
+ColTitle	property			463	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the columns in the message window should have a title bar.
+ColWidth	property	BOOLEAN	read/write	463	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when it should be possible to change the widths of the columns in the message window.
+Command	property			463	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	TRUE, when updating of the values displayed in the control should be forced.
+Comment	attribute			464	Alarms object (list)	Reads or sets the Alarm object comment.
+Comment	attribute	STRING	read	464		Reads the tag comment.
+CommonTime	property	BOOLEAN	read/write	465	WinCC Online Table Control (before WinCC V7);ScreenItem Object	TRUE, when a common time column is to be used in the table window.
+CommonX	property	BOOLEAN	read/write	465	WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the trends in the trend window should be displayed with a common X-axis.
+CommonY	property	BOOLEAN	read/write	465		TRUE, when the trends in the trend window should be displayed with a common Y-axis.
+ComputerName	attribute			466	Alarms object (list)	Returns the name of the computer on which the alarm object was triggered.
+ConnectBarWindows	attribute	BOOLEAN		466		Connected diagram window - ConnectBarWindows Specifies whether the configured diagram windows are connected.
+ConnectTrendWindows	attribute	BOOLEAN		467		Connect tr end windows - ConnectTrendWindows Enables the connection of trend windows configured.
+Context	attribute			467	Alarms object (list)	Reads or sets the alarm object server prefix.
+ContinuousChange	attribute			468	WinCC Slider Control;ScreenItem Object	The attribute determines how the value set with the slider is transferred in runtime: FALSE The value is trans
+ContrastColor	attribute			468	SVG object	ContrastColor and ContrastColor2 specify the contrasting colors of the object.
+CornerRadiusMode	attribute			469	Rounded rectangle	Defines or returns the corner radius mode of the RoundRectangle object.
+Count	attribute	INTEGER	read	469		Supplies the number of elements in a list.
+Count	attribute			470		Count Specifies the number of rows of the row listing object of a table control.
+ConveyorBasicColor	attribute			470		Specifies the color of the conveyor belt.
+ConveyorContrastColor	attribute			471	SVG object	Specifies the contrast color of the conveyor belt.
+ColumnAdd	attribute	STRING		471		Apply - ColumnAdd Copies the selected column from the list of existing columns to the list of selected columns
+ColumnAlias	attribute	STRING		471		ColumnAlias Defines the alias specified in the user archive for the column name.
+ColumnAlign	attribute	LONG		472		Alignment - ColumnAlign Specifies t he mode of alignment of a selected column.
+ColumnAutoPrecisions	attribute	BOOLEAN		472		Decimal places automatic - ColumnAutoPrecisions Enables automatic setting of the decimal precision.
+ColumnCaption	attribute	STRING		472		Caption - ColumnCaption Sets the caption for a selected column.
+ColumnCount	attribute	LONG		473		ColumnCount Defines t he number of columns configured.
+ColumnDateFormat	attribute	STRING		473		Date format (ColumnDateFormat) Defines the date format for visualization.
+ColumnDMVarName	attribute	STRING		473		ColumnDMVarName Defines the name of the tag you assigned to the column in the user archive.
+ColumnExponentialFormat	attribute	BOOLEAN		474		Exponential no tation - ColumnExponentialFormat Sets exponential notation for the display of values of a selec
+ColumnFlagNotNull	attribute			474		ColumnFlagNotNull Specifies whether the user archive field assigned to the column must have a value.
+ColumnFlagUnique	attribute			474		ColumnFlagUnique Specifies whether the user archive field assigned to the column must have a unique value.
+ColumnHideText	attribute	BOOLEAN		475		Cont ent as text - ColumnHideText Defines textual display of the contents of a selected column.
+ColumnHideTitleText	attribute	BOOLEAN		475		Text header - ColumnHideTitleText Sets textual display of the header of a selected column.
+ColumnId	attribute	LONG		475		ColumnId Default assignment of the ID number and column in the WinCC control: The attribute can be assigned dy
+ColumnIndex	attribute	LONG		476		ColumnInde x References a control column.
+ColumnInInspectorView	attribute	BOOLEAN		476		ColumnInInspectorView Specifies whether the diagnostic data in the detail view are displayed in columns instea
+ColumnLeadingZeros	attribute	LONG		476		With leading zeros - ColumnLeadingZeros Enables the display of values with leading zeros for the column select
+ColumnLength	attribute			476		Length in Characters - ColumnLength Specifies the width of a selected column.
+ColumnMaxValue	attribute	STRING		477		ColumnMaxValue Defines the maximum column value specified in the user archive.
+ColumnMinValue	attribute	STRING		477		ColumnMinValue Defines the minimum column value specified in the user archive.
+ColumnName	attribute	STRING		477		ColumnName Defines the name of the column which is referenced by means of "ColumnIndex" attribute.
+ColumnPosition	attribute	LONG		477		ColumnPosition Displays the field position defined in the user archive.
+ColumnPrecisions	attribute	SHORT		478		Decimal places - ColumnPr ecisions Specifies the number of decimal places of the values in the selected column
+ColumnReadAccess	attribute			478		ColumnReadAccess Defines authorizations for read access to the column as specified in the user archive.
+ColumnReadonly	attribute	BOOLEAN		478		Write protected - ColumnReadonly Sets the write protection of a selected column.
+ColumnRemove	attribute			478		Remove - ColumnRemove Cuts selected columns from the list of selected columns and pastes these to the list of 
+ColumnRepos	attribute	LONG		479		Up/Down - ColumnRepos Changes the order of columns.
+ColumnResize	attribute	BOOLEAN		479		Width can be resized - ColumnResize Enables changes to the width of columns.
+ColumnShowDate	attribute	BOOLEAN		480		Display date - ColumnShowDate Specifies if the "Time" block is displayed with time and date in a field.
+ColumnShowIcon	attribute	BOOLEAN		480		Content as icon - ColumnShowIcon Enables the display the contents of a selected column by means of icon.
+ColumnShowTitleIcon	attribute	BOOLEAN		481		Header as icon - ColumnSho wTitleIcon Specifies the display of the header of a selected column by means of ico
+ColumnsMoveable	attribute	BOOLEAN		481		ColumnsMoveable Specifies whether the user can move the columns of the control in runtime.
+ColumnSort	attribute	LONG		481		ColumnSort Defines the sorting order of the user archive column referenced in the "ColumnIndex" attribute.
+ColumnSortIndex	attribute	LONG		482		ColumnSor tIndex Defines the sorting order of the column referenced in "ColumnIndex".
+ColumnStartValue	attribute	STRING		482		ColumnStartValue Defines the column start value specified in the user archive.
+ColumnStringLength	attribute	LONG		482		ColumnStringLength Displays the string length of the column as defined in the user archive.
+ColumnTimeFormat	attribute			482		Time format - ColumnTimeFormat Defines the time format to be used for visualization.
+ColumnTitleAlign	attribute	LONG		483		Column title alignment - ColumnTitleAlign Specifies the type of column title alignment.
+ColumnTitles	attribute	BOOLEAN		483		Show column title - ColumnTitles Enables the display of the column header.
+ColumnType	attribute	LONG		484		Type - ColumnType Displays the data type set in the user archive for a selected column.
+ColumnType	attribute	LONG		484		ColumnType Indicates the associated view of the selected column in the SysDiagControl.
+ColumnVisible	attribute	BOOLEAN		484		ColumnVisible Enables the display of a column referenced by means of "ColumnIndex" attribute.
+ColumnWriteAccess	attribute			484		ColumnWriteAccess Defines authorizations for write access to the column as specified in the user archive.
+CurrentContext	property			485	HMIRuntime Object	In the case of a picture window, the server from which the picture comes and contains the script is read out.
+Cursor	property			485	ScreenItem Object;HMI Symbol Library	Controls the appearance of the cursor in Runtime when positioned over an icon.
+Cursor	attribute	BOOLEAN		486		Mouse point er (Cursor) Specifies whether or not to display the mouse pointer on the icon at runtime.
+CursorControl	property	BOOLEAN	read/write	486	Text list;I/O Field;ScreenItem Object	TRUE, when Alpha Cursor mode is activated, the cursor skips to the next field in the TAB sequence after exitin
+CurveForm	property			486		WinCC Function Trend Control Defines how the measuring points of a trend referenced by the "Index" property sh
+CursorMode	property			487		When the "CursorMode" is set to "yes", you can show all messages from the short-term archive page by page in t
+CursorModePrefetch	property			487		Sets the number of message that you want to display page by page in the long-term archive list out of all mess
+Cutaway	attribute			488	SVG object	Specifies whether the object is displayed as open or closed, such as boiler with flame that can be dynamized.
+DangerColor	property	LONG	read/write	488	WinCC Gauge Control;ScreenItem Object	Defines or returns the color of the danger zone on the scale.
+Danger	property			488		Defines or returns the beginning of the "danger zone".
+DataFormat	property			489	I/O Field;ScreenItem Object	Returns the data type of the I/O field object.
+DataIndex	property			489		Returns the current index of the data of the current trend.
+DataLogs	property			490	DataLogs Object;HMIRuntime Object	Returns an object of type "DataLogs".
+DataSet	property			490	DataSet Object (List);HMIRuntime Object	Returns an object of type "DataSet".
+DataX	property			491	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Inserts a single data record and must be set before calling "InsertData".
+DataXY	property			491	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Inserts several data records as an array with pairs of values and must be set before calling "InsertData".
+DataY	property			492	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Inserts a single data record and must be set before calling "InsertData".
+DefaultMsgFilterSQL	attribute	STRING		492		DefaultMsgFilterSQL Defines an SQL statement for a fixed selection of messages.
+DefaultPrecision	property			492		This attribute defines the number of default decimal places, with which the scale value is specified.
+DefaultRulerPrecision	property			493		This attribute defines the number of decimal places as standard value with which a measured value should be di
+DefaultSort	attribute	LONG		493		Default sorting order - DefaultSort Defines the default sorting order in table columns.
+DefaultSort2	attribute	LONG		493		DefaultSort2 Use this function to define the sorting method in table columns if not using the default "Date/ti
+DefaultSort2Column	attribute	STRING		494		DefaultSort2Column Use this function to define the sorting method in table columns if not using the default "D
+DeleteData	property			494	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Deletes data in the data buffer of the current trend.
+Delta	property			494		Defines or returns the value difference between two main scale graduation marks.
+DesiredCurveColor	property			495	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the color of a setpoint trend which belongs to a trend referenced by the "Index" property.
+DesiredCurveCurveForm	property			495		Defines the form of representation of a setpoint trend which belongs to a trend referenced by the "Index" prop
+DesiredCurveSourceNumberOfUAValues	property			496	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the number of value pairs of a setpoint trend which belongs to a trend referenced by the "Index" prope
+DesiredCurveSourceUAArchive	property			496	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the name of the user archive from which the value of a setpoint trend, which belongs to a trend refere
+DesiredCurveSourceUAArchiveStartID	property			496		Defines the starting point for the value of a setpoint trend, which belongs to a trend referenced by "Index", 
+DesiredCurveSourceUAColumnX	property			497	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the column in the user archive from which the X-values of a setpoint trend, which belongs to a trend r
+DesiredCurveSourceUAColumnY	property			497	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the column in the user archive from which the Y-values of a setpoint trend, which belongs to a trend r
+DesiredCurveVisible	property	BOOLEAN	read/write	497		TRUE, a setpoint trend which belongs to a trend referenced by "Index" should be displayed.
+DiagnosticsContext	property			498		Specifies the diagnostics context.
+Direction	property	BOOLEAN	read/write	498		Defines or returns the bar direction or the position of the slider object.
+DisplayFillLevel	attribute			499	SVG object	Specifies whether the fill level is displayed.
+DisplayFillMode	attribute			499	SVG object	Specifies the display of the fill level (object-dependent): • 0 = Window with level bar • 1 = Fill level in th
+DisplayName	attribute			500		Displa y name (DisplayName) Specifies the user-defined name of the process picture.
+DisplayOptions	attribute	LONG		500		Show messages - DisplayOptions Select the messages to be displayed.
+DisplayOptions	attribute			501		Specifies if a button is assigned to a graphic, text, or both.
+DoubleClickAction	attribute	LONG		501		Action on double-click - DoubleClickAction Sepcifies the action to be executed in Runtime by double-clicking o
+Editable	property	BOOLEAN	read/write	502	WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a pair of columns.
+EditAtOnce	property	BOOLEAN	read/write	502		TRUE, if accessing the field with the <TAB> key permits input immediately and without further action.
+ElectronicSignature	attribute			503	AuthorizedGroups property	Activate electronic signature (ElectronicSignature) The attribute determines whether a signature is required d
+Enabled	property	BOOLEAN	read/write	503		Enables or disables possible operation of an object or issues the corresponding value.
+EnableDelete	attribute	BOOLEAN		504		Delete - EnableDelete Enables deletion of data from the user archive in Runtime.
+EnableEdit	attribute	BOOLEAN		505		Modify - EnableEdit Enables editing of t he data displayed during runtime.
+EnableInsert	attribute	BOOLEAN		505		Add - EnableInsert Enables insertion of data in the user archive in Runtime.
+EnablePopupMenu	attribute	BOOLEAN		505		EnablePopupMenu Specifies if the pop-up menu is enabled in the control.
+EnableUserAutoLogout	attribute	BOOL		506		Automatic user logout - EnableUserAutoLogout Specifies for the WinCC UserAdminControl whether the settings in 
+EnableUserPermissions	attribute	BOOL		506		Operator authorizations of the user - EnableUserPermissions Defines whether user-specific operator authorizati
+EnableUserWebOptions	attribute	BOOL		507		Web options of the user - EnableUserWebOptions Specifies for the WinCC UserAdminControl whether the settings i
+EndAngle	property			507	Pie segment;Circular arc;Ellipse segment;Ellipse arc;ScreenItem Object	Defines or returns the end of the object.
+EndTime	property			508	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	Online Table Control The "Index" attribute references a pair of columns.
+EndValue	property			508	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+EndX	property			509	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the upper limit of the X-axis of a trend referenced with "Index".
+EndY	property			509	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the upper limit of the Y-axis of a trend referenced with "Index".
+ErrorDescription	property	STRING	read	509		Error description of the "LastError" property.
+Exponent	property	BOOLEAN	read/write	511	Bar;ScreenItem Object	TRUE, when the display of numbers should be with exponents (e.g."1.00e+000").
+ExportDirectoryChangeable	attribute	BOOLEAN		511		Directory can be changed - ExportDirectoryChangeable Enables changing of the directory for data export in Runt
+ExportDirectoryname	attribute			511		Directory - ExportDirectoryname Defines the directory to which the exported Runtime data is written.
+ExportFileExtension	attribute	STRING		512		ExportFileExtension Defines the extension of the export file.
+ExportFilename	attribute	STRING		512		File name - ExportFilename Defines the name of the file which is to receive the exported Runtime data.
+ExportFilenameChangeable	attribute	BOOLEAN		512		File can be renamed - ExportFilenameChangeable Enables renaming of the export file in Runtime.
+ExportFormatGuid	attribute	STRING		513		Expor tFormatGuid Default assignment of the ID number and export provider.
+ExportFormatName	attribute	STRING		513		Format - ExportFormatName Defines the export file format.
+ExportParameters	attribute	VARIANT		513		ExportParameters Specifies the parameters of the selected format by means of the properties dialog.
+ExportSelection	attribute			513		Scope of data export - ExportSelection Specifies the control's Runtime data to be exported.
+ExportShowDialog	attribute	BOOLEAN		514		Show dialog - ExportShowDialog Enables the display of the export dialog during runtime.
+ExportXML	attribute			514		ExportXML Only used internally.
+ExtendedOperation	property	BOOLEAN	read/write	514	Slider;ScreenItem Object	TRUE, when the slider regulator is set at the respective end value (minimum/maximum value).
+ExtendedZoomingEnable	property	BOOLEAN	read/write	515	Screen Object	Activates/deactivates the ExtendedZooming properties of a picture.
+FeatureFullscreen	attribute	BOOLEAN		515		FeatureFullscreen Specifies if the "Full screen" function is available in the control.
+FeaturePause	attribute	BOOLEAN		516		FeaturePause Specifies if the "Pause" function is available in the control.
+FeaturePlay	attribute	BOOLEAN		516		FeaturePlay Specifies if the "Play" function is available in the control.
+FeatureStepBackward	attribute	BOOLEAN		516		FeatureStepBackward Specifies if the "Step backward" function is available in the control.
+FeatureStepForward	attribute	BOOLEAN		516		FeatureStepForward Specifies if the "Step forward" function is available in the control.
+FeatureStop	attribute	BOOLEAN		517		FeatureStop Specifies if the "Stop" function is available in the control.
+FeatureVolume	attribute	BOOLEAN		517		FeatureVolume Specifies if the "Volume" function is available in the control.
+FileName	attribute	STRING		517		FileName Specifies the file whose content you want to display or play.
+FillColor	property	LONG	read/write	517		Defines or returns the fill pattern color for the object.
+Filling	property	BOOLEAN	read/write	518	ScreenItem Object	TRUE, when the object can be filled by closed border lines (e.g.
+FillingIndex	property			519	ScreenItem Object	Defines the %age value (related to the height of the object) to which the object with closed border line is to
+FillLevelColor	attribute			519	SVG object	Specifies the color of the fill level.
+FillLevelValue	attribute			519		Specifies the fill level.
+FillStyle	property	LONG	read/write	520		Defines or returns the fill pattern for the object.
+FillStyle2	property			521	Bar;ScreenItem Object	Defines or returns the fill style of the bar.
+FillStyleAlignment	attribute			522		Defines the alignment of the fill pattern for the process picture.
+FilterSQL	attribute	STRING		522		FilterSQL Defines an SQL statement for a selection of data in the user archive.
+FineGrid	property	BOOLEAN	read/write	522	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	TRUE if the value axis is scaled with short distances between the marks.
+FineGridValue	property			523	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Defines the distance between two short tick marks in the scale.
+FineGridValueX	property			523	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the distance between two short tick marks on the X-axes scaling.
+FineGridValueY	property			523	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the distance between two short tick marks on the Y-axes scaling.
+FineGridX	property			524	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the X-axis graduation is scaled by short tick marks.
+FineGridY	property			524	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the Y-axis graduation is scaled by short tick marks.
+FlameBasicColor	attribute			524	SVG object	Specifies the color of the flame.
+FlameBorderColor	attribute			525	SVG object	Specifies the border color of a flame.
+FlameContrastColor	attribute			525	SVG object	Specifies the contrast color of the flame.
+FlameSize	attribute			525	SVG object	Specifies the size of the flame.
+FlashBackColor	property	BOOLEAN	read/write	526	ScreenItem Object	TRUE, when flashing of the background is activated.
+FlashBorderColor	property	BOOLEAN	read/write	526	ScreenItem Object	TRUE, when flashing of the object lines is activated.
+FlashFlashPicture	property	BOOLEAN	read/write	526	Status display;ScreenItem Object	TRUE, when flashing of the flash picture is activated.
+FlashForeColor	property	BOOLEAN	read/write	526		TRUE, when flashing of the text is activated.
+FlashPicReferenced	property			527	Status display;ScreenItem Object	TRUE, when the assigned flash picture should be saved.
+FlashPicTransColor	property			527	ScreenItem Object;Status display	Defines which color of the bitmap object (.bmp, .dib) assigned to the flash picture should be set to "transpar
+FlashPicture	property			528	Status display;ScreenItem Object	Returns the flash picture.
+FlashPicUseTransColor	property	BOOLEAN	read/write	528	Status display;ScreenItem Object	TRUE, when the configured color ("FlashPicTransColor" property) of the bitmap objects assigned to the flash pi
+FlashRate	property			528		Defines or returns the flashing frequency for the object.
+FlashRateBackColor	property			529	ScreenItem Object	Defines or returns the flash frequency for the object background.
+FlashRateBorderColor	property			530	ScreenItem Object	Defines or returns the flash frequency for the lines of the object.
+FlashRateFlashPic	property			530		Defines or returns the flash frequency for the status display.
+FlashRateForeColor	property			531	Static text;Text list;Radio box;Check box	Defines or returns the flash frequency for the object label.
+Flip	attribute	LONG		532		Flip (Flip) Specifies flipping of the icon at runtime.
+Flip	property			532	HMI Symbol Library;ScreenItem Object	Mirrors the icon on the vertical and/or horizontal middle axis of the icon.
+FluidColorHigh	attribute			533	SVG object	Specifies the color of the liquid with the highest value.
+FluidColorLow	attribute			533	SVG object	Specifies the color of the liquid with the lowest value.
+FocusColor	property			533		If the focus is positioned on the control in Runtime, the labeling and position text are identified by a borde
+FocusRect	property	BOOLEAN	read/write	534	WinCC Push Button Control (up to WinCC V7.3);WinCC Digital/Analog Clock;ScreenItem Object	TRUE, when the button should be provided with a selection border, in Runtime, as soon as it receives the focus
+FocusWidth	property	LONG	read/write	534	WinCC Slider Control;ScreenItem Object	If the focus is positioned on the control in Runtime, the labeling and position text are identified by a borde
+Font	property			534		Name - Font Sets the font.
+Font	attribute			535	WinCC Slider Control;WinCC Push Button Control (up to WinCC V7.3);WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);WinCC Digital/Analog Clock;WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines or returns the font.
+FontBold	property			536	WinCC Push Button Control (up to WinCC V7.3);Group Display;Text list;Radio box;Check box;Button;I/O Field;Bar;ScreenItem Object	TRUE, when the text in the object should be assigned the "bold" attribute.
+FontItalic	property			536	WinCC Push Button Control (up to WinCC V7.3);Group Display;Static text;Text list;Radio box;Check box	TRUE, when the text in the object should be assigned the "italic" attribute.
+FontName	property			537	WinCC Push Button Control (up to WinCC V7.3);Group Display;Static text;Text list;Radio box;Check box;Button;I/O Field;Bar;ScreenItem Object	Defines or returns the font name of the text in the object.
+FontPosition	property			537		Returns the font name for the display of the slider position in the bottom part of the object.
+FontSize	property			538	WinCC Push Button Control (up to WinCC V7.3);Group Display;Static text;Text list;Radio box;Check box;Button;I/O Field;Bar;ScreenItem Object	Defines or returns the font size of the text in the object in points.
+FontStrikeThru	property	BOOLEAN	read/write	538	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	TRUE, when the text in the object should be assigned the "strikethrough" attribute.
+FontUnderline	property	BOOLEAN	read/write	539	WinCC Push Button Control (up to WinCC V7.3);Group Display;Static text;Text list;Radio box;Check box;Button;I/O Field;ScreenItem Object	TRUE, when the text in the object should be assigned the "underline" attribute.
+ForeColor	property	LONG	read/write	539	WinCC Slider Control;WinCC Push Button Control (up to WinCC V7.3);WinCC Digital/Analog Clock;HMI Symbol Library;Static text;Text list;Radio box	Defines or returns the color of the font for the text in the object.
+ForeColor	attribute	LONG		540		Foreground color (ForeColor) Specifies the foreground color of the icon in the "Color selection" dialog.
+ForeColorDisabled	attribute			540		Text color for disabled text (ForeColorDisabled) If the object is not active, the font is displayed in this co
+ForeColorDisabledShadow	attribute			540		Text color for disabled text shadow (ForeColorDisabledShadow) If the object is not active, the text shadow is 
+ForeFlashColorOff	property	LONG	read/write	540		Defines or returns the color of the text for flash status "Off".
+ForeFlashColorOn	property	LONG	read/write	541	Static text;Text list;Radio box;Check box;Button;I/O Field;ScreenItem Object	Defines or returns the color of the text for flash status "On".
+FrameColor	property	LONG	read/write	541		Defines or returns the color of the rectangular or square area located on the graduated scale disk.
+FrameColorDown	property	LONG	read/write	542	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Defines or returns the color for the right, bottom part of the 3D frame of the button (button pressed).
+FrameColorUp	property	LONG	read/write	542	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Defines or returns the color for the left, top part of the 3D frame of the button (button not pressed).
+FramePicture	property			542		Returns the picture name of the background picture for the graduated scale disk.
+FrameScale	property			543	WinCC Gauge Control;ScreenItem Object	Defines or returns the diameter of the graduated scale disk in relation to smallest value of the width and hei
+FrameWidth	property			543	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Defines or returns the border width of the button in pixels.
+FreezeProviderConnections	property			543		Enables modification of the data connection properties ("ProviderType", "Source"...), without the change being
+GlobalColorScheme	attribute	BOOLEAN	read/write	544		Defines whether the colors defined for the current design in the global color scheme will be used for this obj
+GlobalShadow	attribute	BOOLEAN	read/write	544		Defines whether the object will be displayed with the shadowing defined in the active design.
+GraphDirection	attribute			545	WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines which edge of the trend window should display the current values.
+GraphDirection	property	LONG		545		Write direction - GraphDirection Defines the direction of the update of axis values.
+Graphiclist	attribute			546		Graphic list (Graphiclist) The graphics list is used for the picture selection when configuring the "status di
+GreenLightOn	attribute			546	SVG object	Specifies whether the green signal lamp lights up.
+GridLineColor	attribute	LONG		546		Color of the row divider / content - GridLineColor Defines the color of row/column dividers in table contents.
+GridLineHorz	property	BOOLEAN	read/write	547	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the message window columns are separated by horizontal dividing lines.
+GridLines	property			547	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the trend window is displayed with grid lines parallel to the X-axis.
+GridlinesValueX	property			547	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the distance between two grid lines on the X-axis.
+GridlinesValueY	property			548	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the distance between two grid lines on the Y-axis.
+GridlinesX	property			548	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the trend window is displayed with grid lines parallel to the X-axis.
+GridlinesY	property			548	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the trend window is displayed with grid lines parallel to the Y-axis.
+GridLineValue	property			549	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Defines the distance between two grid lines.
+GridLineVert	property	BOOLEAN	read/write	549	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the message window columns are separated by vertical dividing lines.
+GridLineWidth	attribute	LONG		549		Width of dividers - GridLineWidth Defines the line weight of the row/column dividers in pixels.
+GridVisible	attribute			549		GridVisible Specifies whether or not the grid is visible in the table of the WinCC UserAdminControl.
+GroupEditMode	attribute	LONG		550		Edit mode groups - GroupEditMode Specifies which editing options the user has in WinCC UserAdminControl regard
+HandFillColor	property	LONG	read/write	550	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the fill color of all the hands in the analog clock.
+Handtype	property			551	WinCC Digital/Analog Clock;ScreenItem Object	Defines the representation of the hands: • 0: The hands are filled in the hand color defined and the edges in 
+HeaderSort	property			551	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Specifies if sorting of messages by message block column header is possible.
+Height	property	LONG	read/write	551		Defines or returns the height of the object in pixels.
+HiddenInput	property	BOOLEAN	read/write	552	I/O Field;ScreenItem Object	TRUE, when the input value should not be displayed when being entered.
+HideTagNames	property	BOOLEAN	read/write	553		TRUE if the archive and tag name in the trend should be hidden via the right mouse button, in the status line 
+HighlightToggle	attribute			553	SVG object	Specifies whether the alternating highlighting is displayed, for example, by two consecutive arrows.
+HitlistColumnAdd	attribute	STRING		553		HitlistColumnAdd Transfers the selected message block from the list of available message blocks to the list of
+HitlistColumnAutoAdjust	attribute			553		HitlistColumnAutoAdjust Automatically optimizes the width of the columns in the hit list in Runtime.
+HitlistColumnCount	attribute	LONG		554		HitlistColumnCount Specifies the number of message blocks displayed in the hitlist in Runtime.
+HitlistColumnIndex	attribute	LONG		554		HitlistColumnIndex References a message block selected for the hitlist.
+HitlistColumnName	attribute	STRING		554		HitlistColumnName Displays the name of the message block of the hitlist which is referenced with attribute "Hi
+HitlistColumnRemove	attribute	STRING		555		Hitlis tColumnRemove Cuts the marked message block from the list of selected message blocks and pastes it to t
+HitlistColumnSort	attribute			555		HitlistColumnSort Defines the sorting order of the message block referenced in "HitlistColumnIndex" for the hi
+HitlistColumnSortIndex	attribute	LONG		556		HitlistColumnSortIndex Defines the sorting order of the message block referenced in "HitlistColumnIndex" in th
+HitlistDefaultSort	attribute			556		HitlistDefaultSort Defines the default sorting order in the table columns of the hitlist.
+HitListMaxSourceItems	attribute	LONG		557		Maximum number of data records - HitListMaxSourceItems Defines the maximum number of data records for statisti
+HitListMaxSourceItemsWarn	attribute	BOOLEAN		557		Warning when maximum is reached - HitListMaxSourceItemsWarn Enables the output of a warning notice after the v
+HitListRelTime	attribute	BOOLEAN		557		Time range for statistics - HitListRelTime Sets a time range for the statistics.
+HitListRelTimeFactor	attribute	LONG		558		Time range - HitListRelTimeFactor Defines the factor for calculating the time range.
+HitListRelTimeFactorType	attribute	LONG		558		Time range - HitListRelTimeFactorType Defines the time unit for calculating the time range.
+HorizontalGridLines	attribute			558		Horizontal - HorizontalGridLines Defines whether horizontal separating lines will be displayed.
+Hotkey	property			559	Button;ScreenItem Object	Returns the function key related to the mouse operation in respect of a button object.
+HourNeedleHeight	property			559	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the length of the hour hand for the analog clock.
+HourNeedleWidth	property			560	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the width of the hour hand for the analog clock.
+Hysteresis	property	BOOLEAN	read/write	560	Bar;ScreenItem Object	TRUE, when the display should appear with hysteresis.
+HysteresisRange	property			560		Defines the hysteresis in % of the displayed value or returns it.
+IconSpace	attribute	LONG		561		IconSpace Defines the spacing between the icons and text in the table cells.
+ImpulsePosition	attribute			561	SVG object	Specifies the position of the wandering pulse.
+IndependentWindow	attribute			561		Defines whether the display of the picture window in Runtime depends on the process picture in which the pictu
+Index	property			562	Status display;WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);Polyline;Polygon;Radio box	Check box, option group Defines or returns the number (0 to 63) of the field whose text is to be defined.
+InnerBevelOffset	property			563	WinCC Slider Control;ScreenItem Object	Defines the distance between the inner and outer bevels.
+InnerBevelStyle	property			563	WinCC Slider Control;ScreenItem Object	Defines the 3D effect for the inner bevel of the object.
+InnerBevelWidth	property			563		Defines the width of the inner bevel in pixels.
+InputValue	attribute	LONG	read/write	564		Defines the value to be entered by the user in the I/O field.
+InsertData	property			564		Inserts data for the current trend.
+Instance	attribute			565	Alarms object (list)	Returns an instance of the alarm object.
+ItemBorderBackColor	property	LONG	read/write	565	Text list;ScreenItem Object	Defines or returns the background color for dividing lines in the selection list of the text list object.
+ItemBorderColor	property	LONG	read/write	565		Defines or returns the color for deviding lines in the selection list of the text list object.
+ItemBorderStyle	property			566	Text list;ScreenItem Object	Defines or returns the color for the dividing line style in the selection list of the text list object.
+ItemBorderWidth	property			566	Text list;ScreenItem Object	Defines or returns the dividing line weight in pixels in the selection list of the text list object.
+ItemProviderClsid	property			567		"ItemProviderCIsid" shows, if the trend referenced using Index in Trend Control is connected with an archive t
+ItemVisible	property	BOOLEAN	read/write	567	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when a trend or a column pair reference by the "Index" property is visible.
+LabelColor	property			568	WinCC Slider Control;ScreenItem Object	Defines the color of the scale label.
+LabelX	property			568		Defines or returns the label on the X-axis for a trend referenced by "Index" according to the value of "TimeAx
+LabelY	property			569	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the label on the Y-axis for a trend referenced by "Index" according to the value of "TimeAx
+LanguageSwitch	property			569	Text list;ScreenItem Object	Returns the value which defines where the language dependent assigned texts are stored.
+Language	property	INTEGER	read/write	570	HMIRuntime Object	Defines the current Runtime language or reads it.
+LastError	property	LONG	read	570		Returns an error code regarding the success of the last operation, e.g.
+Layer	property	LONG	read	572		Returns the layer of the picture in which the object is located.
+Layer00Checked	property			573	3D Bar;ScreenItem Object	TRUE, when limit 0 should be monitored.
+Layer01Checked	property			573	3D Bar;ScreenItem Object	TRUE, when limit 1 should be monitored.
+Layer02Checked	property			573		TRUE, when limit 2 should be monitored.
+Layer03Checked	property			574	3D Bar;ScreenItem Object	TRUE, when limit 3 should be monitored.
+Layer04Checked	property			574	3D Bar;ScreenItem Object	TRUE, when limit 4 should be monitored.
+Layer05Checked	property			574		TRUE, when limit 5 should be monitored.
+Layer06Checked	property			575	3D Bar;ScreenItem Object	TRUE, when limit 6 should be monitored.
+Layer07Checked	property			575	3D Bar;ScreenItem Object	TRUE, when limit 7 should be monitored.
+Layer08Checked	property			575		TRUE, when limit 8 should be monitored.
+Layer09Checked	property			576	3D Bar;ScreenItem Object	TRUE, when limit 9 should be monitored.
+Layer10Checked	property			576	3D Bar;ScreenItem Object	TRUE, when limit 10 should be monitored.
+Layer00Color	property			576		Defines or returns the color for limit 0.
+Layer01Color	property			577	3D Bar;ScreenItem Object	Defines or returns the color for limit 1.
+Layer02Color	property			577	3D Bar;ScreenItem Object	Defines or returns the color for limit 2.
+Layer03Color	property			577		Defines or returns the color for limit 3.
+Layer04Color	property			578	3D Bar;ScreenItem Object	Defines or returns the color for limit 4.
+Layer05Color	property			578	3D Bar;ScreenItem Object	Defines or returns the color for limit 5.
+Layer06Color	property			578		Defines or returns the color for limit 6.
+Layer07Color	property			579	3D Bar;ScreenItem Object	Defines or returns the color for limit 7.
+Layer08Color	property			579	3D Bar;ScreenItem Object	Defines or returns the color for limit 8.
+Layer09Color	property			579		Defines or returns the color for limit 9.
+Layer10Color	property			580	3D Bar;ScreenItem Object	Defines or returns the color for limit 10.
+Layer00FillColor	attribute			580		Bar fill color 0 (Layer00FillColor) The "Layer00FillColor" attribute defines the color with which the bar is f
+Layer01FillColor	attribute			580		Layer01FillColor The "Layer01FillColor" attribute defines the color with which the bar is filled in relation t
+Layer02FillColor	attribute			580		Layer02FillColor The "Layer02FillColor" attribute defines the color with which the bar is filled in relation t
+Layer03FillColor	attribute			581		Layer03FillColor The "Layer03FillColor" attribute defines the color with which the bar is filled in relation t
+Layer04FillColor	attribute			581		Layer04FillColor The "Layer04FillColor" attribute defines the color with which the bar is filled in relation t
+Layer05FillColor	attribute			581		Layer05FillColor The "Layer05FillColor" attribute defines the color with which the bar is filled in relation t
+Layer06FillColor	attribute			581		Layer06FillColor The "Layer06FillColor" attribute defines the color with which the bar is filled in relation t
+Layer07FillColor	attribute			581		Layer07FillColor The "Layer07FillColor" attribute defines the color with which the bar is filled in relation t
+Layer08FillColor	attribute			582		Layer08FillColor The "Layer08FillColor" attribute defines the color with which the bar is filled in relation t
+Layer09FillColor	attribute			582		Layer09FillColor The "Layer09FillColor" attribute defines the color with which the bar is filled in relation t
+Layer10FillColor	attribute			582		Layer10FillColor The "Layer10FillColor" attribute defines the color with which the bar is filled in relation t
+Layer00FillStyle	attribute			582		Layer00FillStyle The "Layer00FillStyle" attribute defines the style of the bar in relation to "Limit 0".
+Layer01FillStyle	attribute			582		Layer01FillStyle The "Layer01FillStyle" attribute defines the style of the bar in relation to "Limit 1".
+Layer02FillStyle	attribute			583		Layer02FillStyle The "Layer02FillStyle" attribute defines the style of the bar in relation to "Limit 2".
+Layer03FillStyle	attribute			583		Layer03FillStyle The "Layer03FillStyle" attribute defines the style of the bar in relation to "Limit 3".
+Layer04FillStyle	attribute			583		Layer04FillStyle The "Layer04FillStyle" attribute defines the style of the bar in relation to "Limit 4".
+Layer05FillStyle	attribute			583		Layer05FillStyle
+Layer06FillStyle	attribute			584		Layer06FillStyle The "Layer06FillStyle" attribute defines the style of the bar in relation to "Limit 6".
+Layer07FillStyle	attribute			584		Layer07FillStyle The "Layer07FillStyle" attribute defines the style of the bar in relation to "Limit 7".
+Layer08FillStyle	attribute			584		Layer08FillStyle The "Layer08FillStyle" attribute defines the style of the bar in relation to "Limit 8".
+Layer09FillStyle	attribute			585		Layer09FillStyle The "Layer09FillStyle" attribute defines the style of the bar in relation to "Limit 9".
+Layer10FillStyle	attribute			585		Layer10FillStyle The "Layer10FillStyle" attribute defines the style of the bar in relation to "Limit 10".
+Layer00Value	property			585	3D Bar;ScreenItem Object	Determines the value for "Limit 0" or returns it.
+Layer01Value	property			585		Determines the value for "Limit 1" or returns it.
+Layer02Value	property			586	3D Bar;ScreenItem Object	Determines the value for "Limit 2" or returns it.
+Layer03Value	property			586	3D Bar;ScreenItem Object	Determines the value for "Limit 3" or returns it.
+Layer04Value	property			586		Determines the value for "Limit 4" or returns it.
+Layer05Value	property			587	3D Bar;ScreenItem Object	Determines the value for "Limit 5" or returns it.
+Layer06Value	property			587	3D Bar;ScreenItem Object	Determines the value for "Limit 6" or returns it.
+Layer07Value	property			587		Determines the value for "Limit 7" or returns it.
+Layer08Value	property			588	3D Bar;ScreenItem Object	Determines the value for "Limit 8" or returns it.
+Layer09Value	property			588	3D Bar;ScreenItem Object	Determines the value for "Limit 9" or returns it.
+Layer10Value	property			588		Determines the value for "Limit 10" or returns it.
+LayerDeclutteringEnable	property	BOOLEAN	read	589	Screen Object	Returns the LayerDecluttering properties of a picture.
+Layers	property			589		Returns an object of type "Layers".
+Left	property	LONG	read/write	590	ScreenItem Object	Defines or returns the X-coordinate of an object (measured from the top left edge of the picture) in pixels.
+LeftComma	property			591	Bar;ScreenItem Object	Defines or returns the number of digits to the left of the decimal point (0 to 20).
+LightEffect	property	BOOLEAN	read/write	591	3D Bar;ScreenItem Object	TRUE, when the light effect should be activated.
+LightOff	attribute			591	SVG object	Specifies whether the signal lamp lights up.
+LimitHigh4	property			592	Bar;ScreenItem Object	Determines the upper limit value for "Reserve 4" or returns it.
+LimitHigh5	property			592	Bar;ScreenItem Object	Determines the upper limit value for "Reserve 5" or returns it.
+LimitLow4	property			592		Determines the lower limit value for "Reserve 4" or returns it.
+LimitLow5	property			593	Bar;ScreenItem Object	Determines the lower limit value for "Reserve 5" or returns it.
+LimitMax	property			593	I/O Field;ScreenItem Object	Determines the upper limit value as an absolute value depending on the data format or returns it.
+LimitMin	property			594	I/O Field;ScreenItem Object	Determines the lower limit value as an absolute value depending on the data format or returns it.
+LineColor	attribute	LONG		594		Color of window dividers - LineColor Specifies the color of the window dividers.
+LineFont	property	BOOLEAN	read/write	594	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the font size should be automatically adapted to the line height.
+LineHeight	property	BOOLEAN	read/write	595	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the line height can be modified.
+LineJoinStyle	attribute			595		Defines the way that corners are displayed in a tube polygon.
+LineTitle	property	BOOLEAN	read/write	595	WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the message window a column with consecutive number contains queued messages.
+LineWidth	attribute			596	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Specifies the line width of the trend referenced by "Index".
+LineWidth	attribute	LONG		596		Line weight of window dividers - LineWidth Defines the line weight of the window dividers in pixels.
+ListType	attribute	LONG		596		List - ListType Specifies which of the following lists is displayed in WinCC UserAdminControl.
+ListType	property			596		Returns the data type displayed in the case of a text list object.
+LoadDataImmediately	attribute	BOOLEAN		597		Load archive data - LoadDataImmediately Defines whether the tag values for the time range to be displayed are 
+LoadDataImmediately	attribute	BOOLEAN	read/write	597		TRUE, when the tag values for the time range to be displayed are loaded from the archives on opening a picture
+LocaleID	property			598	WinCC Slider Control;WinCC Gauge Control;WinCC Digital/Analog Clock;ScreenItem Object	Defines the language to be displayed in the control, e.g.
+LocaleSpecificSettings	property			598		TRUE if a font can be assigned and formatted for each Runtime language.
+LockBackColor	property			599	Group Display;ScreenItem Object	Defines or returns the background color of the button for a locked measuring point.
+LockStatus	property	BOOLEAN	read/write	599	Group Display;ScreenItem Object	TRUE, when a locked measuring point should be displayed.
+LockText	property			599	Group Display;ScreenItem Object	Defines the label of a button for a locked measuring point.
+LockTextColor	property			600	Group Display;ScreenItem Object	Defines or returns the color of the button label for a locked measuring point.
+Logging	property			600	HMIRuntime Object;Logging Object	Returns an object of type "Logging".
+LongStrokesBold	property			600	Bar;ScreenItem Object	TRUE, when the long sections of a scale should be displayed in bold face.
+LongStrokesOnly	property	BOOLEAN	read/write	601	Bar;ScreenItem Object	TRUE, when only the long sections of a scale should be displayed .
+LongStrokesSize	property			601	Bar;ScreenItem Object	Defines or returns the length of the axis section in pixels.
+LongStrokesTextEach	property			601	Bar;ScreenItem Object	Returns the value which defines which sections of the scale displayed should be labeled (1 = every section, 2 
+LongTimeArchiveConsistency	property	BOOLEAN		602		LongT imeArchiveConsistency If "LongTimeArchiveConsistency" is set to "No", 1000 messages are displayed in the
+LongTimeArchiveConsistency	attribute			602		If "LongTimeArchiveConsistency" is set to "No", 1000 messages are displayed in the long- term archive list in 
+LowerLimit	property	BOOLEAN	read/write	602		WinCC Online Trend Control/WinCC Function Trend Control TRUE, when the "LowerLimitColor" specification is to b
+LowerLimitColor	property	LONG	read/write	603	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control/WinCC Function Trend Control Defines the color to be used in order to identify the 
+LowerLimitTagName	property			603		This defines the lower limit of the trend range, which is automatically taken from the variable properties con
+LowerLimitValue	property			604	WinCC Function Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control/WinCC Function Trend Control Tag values (from a trend referenced via "Index") which
+Marker	property	BOOLEAN	read/write	604	Bar;ScreenItem Object	TRUE, when the limit values should be displayed as scale values.
+Max	property			605	Bar;Slider;3D Bar;ScreenItem Object	Defines or returns the absolute value in the case of a full value display.
+MaximizeButton	property			605	Picture Window;Application Window;ScreenItem Object	TRUE, when the object can be maximized in Runtime.
+Maximum	attribute			605		Specifies the maximum displayed value, e.g.
+MCGUBackColorOn	property	LONG	read/write	606	Group Display;ScreenItem Object	Defines or returns the background color for flash status "On" in the case of the "Departed Unacknowledged" sta
+MCGUBackFlash	property	BOOLEAN	read/write	606		TRUE, when the background should flash when a message departs unacknowledged.
+MCGUTextColorOff	property	LONG	read/write	607	Group Display;ScreenItem Object	Defines or returns the color of the text for flash status "Off" in the case of the "Departed Unacknowledged" s
+MCGUTextColorOn	property	LONG	read/write	607	Group Display;ScreenItem Object	Defines or returns the background color of the text for flash status "Off" in the case of the "Departed Unackn
+MCGUTextFlash	property	BOOLEAN	read/write	607		TRUE, when the font should flash when a message departs unacknowledged.
+MCKOBackColorOff	property	LONG	read/write	608	Group Display;ScreenItem Object	Defines or returns the background color for flash status "Off" in the case of the "Arrived" status.
+MCKOBackColorOn	property	LONG	read/write	608	Group Display;ScreenItem Object	Defines or returns the background color for flash status "On" in the case of the "Arrived" status.
+MCKOBackFlash	property	BOOLEAN	read/write	608		TRUE, when the background should flash when a message arrives.
+MCKOTextColorOff	property	LONG	read/write	609	Group Display;ScreenItem Object	Defines or returns the color of the text for flash status "Off" in the case of the "Arrived" status.
+MCKOTextColorOn	property	LONG	read/write	609	Group Display;ScreenItem Object	Defines or returns the background color of the text for flash status "On" in the case of the "Arrived" status.
+MCKOTextFlash	property	BOOLEAN	read/write	609		TRUE, when the font should flash when a message arrives.
+MCKQBackColorOff	property	LONG	read/write	610	Group Display;ScreenItem Object	Defines or returns the background color for flash status "Off" in the case of the "Departed Acknowledged" stat
+MCKQBackColorOn	property	LONG	read/write	610	Group Display;ScreenItem Object	Defines or returns the background color for flash status "On" in the case of the "Departed Acknowledged" statu
+MCKQBackFlash	property	BOOLEAN	read/write	610		TRUE, when the background should flash when a message departs acknowledged.
+MCKQTextColorOff	property	LONG	read/write	611	Group Display;ScreenItem Object	Defines or returns the color of the text for flash status "Off" in the case of the "Departed Acknowledged" sta
+MCKQTextColorOn	property	LONG	read/write	611	Group Display;ScreenItem Object	Defines or returns the background color of the text for flash status "On" in the case of the "Departed Acknowl
+MCKQTextFlash	property			611		TRUE, when the font should flash when a message departs acknowledged.
+MCText	property			612	Group Display;ScreenItem Object	Defines or returns the label for the respective message class.
+MeasurePoints	property			612	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+MenuToolBarConfig	property	STRING	read/write	612		Loads the given configuration file with configured menu and toolbars or returns the name of the configuration 
+MessageBlockAlign	attribute	LONG		613		Alignment - MessageBlockAlign Aligns the contents of a selected message block in the table.
+MessageBlockAutoPrecisions	attribute	BOOLEAN		613		Automatic decimal places - MessageBlockAutoPrecisions Enables automatic setting of the number of decimal place
+MessageBlockCaption	attribute	STRING		614		Label - Mes sageBlockCaption Defines the label of the column title in the message window for the selected mess
+MessageBlockCount	attribute	LONG		614		MessageBlockCount Defines the number of message blocks which are available for the message list and the hitlis
+MessageBlockDateFormat	attribute			614		Date format (MessageBlockDateFormat) Defines the date format for displaying messages.
+MessageBlockExponentialFormat	attribute	BOOLEAN		616		Exponential no tation - MessageBlockExponentialFormat Specifies the exponential notation for visualization of 
+MessageBlockFlashMode	attribute	LONG		616		Flash mode - MessageBlockFlashMode Specifies how the content of the selected message block flashes in Runtime 
+MessageBlockFlashOn	attribute	BOOLEAN		617		Flashing on - Mes sageBlockFlashOn Enables flashing of the selected message block in Runtime after a message w
+MessageBlockHideText	attribute	BOOLEAN		617		Content as text - MessageBlockHideText Enables the textual display of the content of a selected message block.
+MessageBlockHideTitleText	attribute			617		Title as text - MessageBlockHideTitleText Enables the display of the header of a selected message block in tex
+MessageBlockId	attribute	LONG		618		MessageBlockId Default assignment of the ID number and message block in WinCC AlarmControl.
+MessageBlockInvertUseMessageColor	attribute	BOOLEAN		618		MessageBlockInvertUseMessageColor Specifies for the message block whether or not the message colors are displa
+MessageBlockIndex	attribute			618		MessageBlockIndex References an existing message block.
+MessageBlockLeadingZeros	attribute	LONG		619		Number of digits - MessageBlockLeadingZeros Defines the number of leading zeros for the message block content.
+MessageBlockLength	attribute	LONG		619		Length in characters - MessageBlockLength Defines the length of the message block selected based on the number
+MessageBlockName	attribute	STRING		619		Object name - MessageBlockName Displays the object name of the message block selected.
+MessageBlockPrecisions	attribute	SHORT		620		Decimal places - Mes sageBlockPrecisions Specifies the decimal precision of the values of a selected message b
+MessageBlockSelected	attribute	BOOLEAN		620		Available message blocks - MessageBlockSelected The available message blocks are blocks that can be used in Ru
+MessageBlockShowDate	attribute	BOOLEAN		620		Show date - MessageBlockShowDate Enables the display of a date in the "Time" message block in addition to the 
+MessageBlockShowIcon	attribute	BOOLEAN		621		Cont ent as icon - MessageBlockShowIcon Enables the display of the content of a selected message block as icon
+MessageBlockShowTitleIcon	attribute	BOOLEAN		621		Title as icon - MessageBlockShowTitleIcon Enables the display of the title of a selected message block as icon
+MessageBlockTextId	attribute	LONG		621		Text ID - MessageBlockTextId Specifies the caption of the selected message block using a Text ID which was der
+MessageBlockTimeFormat	attribute	STRING		622		MessageBlockTimeFormat Defines which time format or duration format is used for displaying the messages.
+MessageBlockType	attribute			622		MessageBlockType Displays the association of the message block.
+MessageClass	property			623	Group Display;ScreenItem Object	Defines the respective message type (Alarm High, Alarm Low, Warning High, Warning Low, ...) for which the "Dis
+MessageColumnAdd	attribute	STRING		623		MessageColumnAdd Adds the selected message block from the list of existing message blocks to the list of selec
+MessageColumnAutoAdjust	attribute	BOOLEAN		624	MessageColumn object (list);WinCC AlarmControl	MessageColumnAutoAdjust Automatically optimizes the width of the columns in the WinCC AlarmControl in Runtime.
+MessageColumnCount	attribute	LONG		624		MessageColumnCount Specifies the number of message blocks to be displayed in the message list in Runtime.
+MessageColumnIndex	attribute	LONG		624		MessageColumnIndex References a message block selected for the message list.
+MessageColumnName	attribute	STRING		625		MessageColumnName Displays the name of the message block of the message list which is referenced with attribut
+MessageColumnRemove	attribute	STRING		625		MessageColumnRemove Cuts the marked message block from the list of selected message blocks and pastes it to th
+MessageColumnRepos	attribute	LONG		625		Up/Down - MessageColumnRepos/HitlistColumnRepos Resorts the message blocks.
+MessageColumnSort	attribute			625		MessageColumnSort Defines the sorting order of the message block referenced in "MessageColumnIndex" .
+MessageColumnSortIndex	attribute	LONG		626		MessageColumnSortIndex Defines the sorting order of the message block referenced in "MessageColumnIndex".
+MessageColumnVisible	attribute	BOOLEAN		626		Selected message blocks - MessageColumnVisible/HitlistColumnVisible Selected message blocks of message list or
+MessageListType	attribute	LONG		627		Active list on picture call - MessageListType Selection field for defining the active list for picture calls.
+Min	property			627	Slider;Bar	Defines or returns the absolute value in the case of the smallest value display.
+Minimum	attribute			628	SVG object	Specifies the minimum displayed value, e.g.
+MinuteNeedleHeight	property			628	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the length of the minute hand for the analog clock.
+MinuteNeedleWidth	property			629	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the width of the minute hand for the analog clock.
+Moveable	property			629	Picture Window;Application Window;ScreenItem Object	TRUE, when the object can be moved in Runtime.
+Moveable	property			629		Movable Defines whether the control can be moved in Runtime.
+MsgCtrlFlags	attribute			630	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines the sorting sequence in Alarm Control.
+MsgFilterSQL	attribute			630	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines an SQL Statement to the selected messages displayed in the message window.
+MsgFilterSQL	attribute	STRING		631		MsgF ilterSQL Defines one or several SQL statements for the custom selection of messages.
+Name	property	STRING	read	631		of layer and tag object Returns the object name.
+NeedleColor	property	LONG	read/write	632	WinCC Gauge Control;ScreenItem Object	Defines or returns the color of the pointer.
+NormalColor	property	LONG	read/write	633	WinCC Gauge Control;ScreenItem Object	Defines the color of the normal area of the scale.
+NumberLines	property			633	Text list;ScreenItem Object	Text list Defines the number of lines the text list object should contain or returns the value.
+NumItems	property			634	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Returns the number of trends or column pairs (visible and invisible) in the window which have been configured.
+Object	property			634		If a non-WinCC control is used, it is possible that the properties provided by the control have the same names
+ObjectName	property	STRING	read	635		Returns the object name.
+ObjectSizeDeclutteringEnable	property	BOOLEAN	read	636	Screen Object	Returns the ObjectSizeDecluttering properties of a picture.
+ObjectSizeDeclutteringMax	property			636		Using the ObjectSizeDeclutteringMax property, the upper size range of a picture may be read.
+ObjectSizeDeclutteringMin	property	LONG	read	637		Using the ObjectSizeDeclutteringMin property, the lower size range of a picture may be read.
+OffsetLeft	property			638	Picture Window;ScreenItem Object	Defines or returns the distance of the picture from the left edge of the picture window.
+OffsetTop	property			638		Defines or returns the distance of the picture from the top edge of the picture window.
+OneY	property	BOOLEAN	read/write	639		TRUE if only the Y-axis of the trend is displayed in the foreground instead of all Y-axes of the displayed tre
+Online	attribute			639	ScreenItem Object;WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7)	Serves to start or stop updating.
+Online	attribute			639		Starting refresh - Online Enables a refresh of displayed values when calling a picture in Runtime.
+OnTop	property			640	Picture Window;Application Window;ScreenItem Object	TRUE, when the object should remain in the foreground in Runtime.
+OperationMessage	property	BOOLEAN	read/write	640	Slider;Text list;Radio box;Check box;I/O Field	TRUE, if a message should be output upon successful operation.
+OperatorMessageID	attribute	LONG		641		OperatorMessageID Default assignment of the ID number and trigger event in WinCC OnlineTableControl: Value Des
+OperatorMessageIndex	attribute	LONG		641		OperatorMessageIndex References the event of an archive value change for an operator message.
+OperatorMessageName	attribute			641		Object name - OperatorMessageName Displays the name that is referenced with the attribute "OperatorMessageInde
+OperatorMessageNumber	attribute	LONG		642		Message number - OperatorMessageNumber Define a message number for the selected operator message event if you 
+OperatorMessageSelected	attribute	BOOLEAN		642		Operator messages for - OperatorMessageSelected Activate the message events which trigger operator messages in
+OperatorMessageSource1	attribute			642		Source - OperatorMessageSource1 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource2	attribute	STRING		643		Source - OperatorMessageSource2 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource3	attribute	STRING		643		Source - OperatorMessageSource3 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource4	attribute	STRING		644		Sour ce - OperatorMessageSource4 Define the message block of an operated message to be added to "Process value
+OperatorMessageSource5	attribute	STRING		644		Source - OperatorMessageSource5 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource6	attribute			644		Source - OperatorMessageSource6 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource7	attribute	STRING		645		Source - OperatorMessageSource7 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource8	attribute	STRING		645		Source - OperatorMessageSource8 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource9	attribute			645		Source - OperatorMessageSource9 Define the message block of an operated message to be added to "Process value 
+OperatorMessageSource10	attribute	STRING		646		Source - OperatorMessageSource10 Define the message block of an operated message to be added to "Process value
+OperatorMessageSourceType1	attribute	LONG		646		Transfer as - OperatorMessageSourceType1 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType2	attribute	LONG		647		Transfer as - OperatorMessageSourceType2 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType3	attribute	LONG		647		Transfer as - OperatorMessageSourceType3 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType4	attribute			647		Transfer as - OperatorMessageSourceType4 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType5	attribute	LONG		648		Transfer as - OperatorMessageSourceType5 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType6	attribute	LONG		648		Transfer as - OperatorMessageSourceType6 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType7	attribute	LONG		649		Transfer as - OperatorMessageSourceType7 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType8	attribute	LONG		649		Transfer as - OperatorMessageSourceType8 Specifies the format of the source content for the transfer.
+OperatorMessageSourceType9	attribute			649		Transfer as - OperatorMessageSourceType9 Defines the format for transferring the source.
+OperatorMessageSourceType10	attribute	LONG		650		Transfer as - OperatorMessageSourceType10 Specifies the format of the source content for the transfer.
+OperationReport	property			650		Defines whether the reason for an operation should be logged.
+Orientation	property	BOOLEAN	read/write	651		TRUE, when the text in the object should be displayed horizontally.
+OuterBevelStyle	property			652	WinCC Slider Control;ScreenItem Object	Defines the 3D effect for the outer bevel of the object.
+OuterBevelWidth	property			652		Defines the width of the outer bevel in pixels.
+Outline	property	BOOLEAN	read/write	653	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	TRUE, when the button should be given a black border in addition to the 3D border.
+OutputFormat	property			653	I/O Field;ScreenItem Object	Returns the value for the representation of the output value and sets it.
+OutputValue	property			653		Determines the default setting for the value to be displayed or returns it.
+PageMode	attribute	BOOLEAN		654		Enable paging - PageMode Enables paging is in the long-term archive list.
+PageModeMessageNumber	attribute	LONG		654		Messages per page - PageModeMessageNumber Defines the number of messages shown per page when paging the long-t
+Parent	property			655		Returns a reference to the superordinate object.
+PasswordLevel	property			657		Defines the authorization for operation (e.g.
+Path	property			658	Project Object	Returns the path of the current project (without file name).
+PercentageAxis	attribute	BOOLEAN		658		PercentageAxis Specifies whether an axis with percentage scaling will be displayed in addition to the value ax
+PercentageAxisAlign	attribute	LONG		659		PercentageAxisAlign Specifies the alignment of the axis with percentage scaling in the trend window or diagram
+PercentageAxisColor	attribute	LONG		659		PercentageAxisColor Specifies the color of an axis with percentage scaling.
+PersistentRT	attribute			659	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7)	TRUE, when modified window settings should be retained following a change of picture.
+PersistentRTCS	attribute	BOOLEAN	read/write	660	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when modified settings should be retained following a change of picture and applied in the configuration
+PersistentRTCSPermission	attribute			660	WinCC Alarm Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the operator permission which is necessary in order to modify settings related to persistence.
+PersistentRTPermission	attribute			661	WinCC Alarm Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object;Round Button	Defines the operator permission which is necessary in order to modify settings related to the persistency in R
+PicDeactTransparent	property			662	Round Button;ScreenItem Object	Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "Disabled" status should be s
+PicDeactUseTransColor	property	BOOLEAN	read/write	662	Round Button;ScreenItem Object	TRUE, when the transparent color defined by the "PicDeactTransparent" property for the "Disable" status should
+PicDownReferenced	property			662	Round Button;ScreenItem Object	TRUE, when the picture assigned for the "On" status is to be saved.
+PicDownTransparent	property			663	Round Button;ScreenItem Object	Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "On" status should be set to 
+PicDownUseTransColor	property	BOOLEAN	read/write	663	Round Button;ScreenItem Object	TRUE, when the transparent color defined by the "PicDownTransparent" property for the "On" status should be us
+PicReferenced	property			663	Graphic Object;ScreenItem Object	TRUE, when the assigned picture is references the object and is not saved in it.
+PictAlignment	attribute	LONG	read/write	664		Defines or returns the picture alignment of the picture on the button or round button.
+PicTransColor	property			664	Graphic Object;ScreenItem Object	Defines or returns which color of the assigned bitmap object (.bmp, .dib) should be set to "transparent".
+Picture	property			664	WinCC Digital/Analog Clock;ScreenItem Object	Returns the picture name of the background picture for the rectangular background for both the analog and digi
+PictureBack	property			664		Returns the picture name of the picture for the object background.
+PictureDeactivated	property			665	Round Button;ScreenItem Object	Defines the picture to be displayed in the "Disable" status or returns the picture name.
+PictureDirectory	attribute			665		Directory for pictures (PictureDirectory) Specifies the name of the subdirectory that is created in the "GraCS
+PictureDown	property			665		Defines the picture to be displayed in the "On" status or returns the picture name.
+PictureName	property			666	Graphic Object;ScreenItem Object	Defines the picture to be displayed in the graphic object in Runtime or returns the picture name.
+PictureSelected	property			666	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Returns the picture name of the picture displayed in the "On" status.
+PictureSizeMode	attribute	LONG		667		Pictur eSizeMode Specifies the size adjustment between picture and control.
+PictureThumb	property			667	WinCC Slider Control;ScreenItem Object	Returns the picture name of the background picture for the slider.
+PictureUnselected	property			667	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	Returns the picture name of the picture displayed in the "Off" status.
+PictureUp	property			668	Round Button;Button;ScreenItem Object	Defines the picture to be displayed in the "Off" status or returns the picture name.
+PicUpReferenced	property			668	Round Button;ScreenItem Object	TRUE, when the picture assigned for the "Off" status should be saved in the object.
+PicUpTransparent	property			668		Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "Off" status should be set to
+PicUpUseTransColor	property	BOOLEAN	read/write	669	Round Button;ScreenItem Object	TRUE, when the transparent color defined by the "PicUpTransparent" property for "Off" status should be used.
+PicUseTransColor	property	BOOLEAN	read/write	669	Graphic Object;ScreenItem Object	TRUE, when the transparent color defined by the "PicDeactTransparent" property for the "Disable" status should
+PipeColor	attribute			669		Specifies the color of the pipe.
+PlayEndless	attribute	BOOLEAN		670		PlayEndless Specifies if movies are played endlessly in the control.
+PointCount	property			670	Polyline;Polygon;ScreenItem Object	Defines or returns the number of corner points.
+Position	property			670		Defines the presetting for the position of the slider.
+Position	attribute			671	SVG object	Specifies the position of the dynamic element, e.g.
+Precisions	property			671	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control The "Index" property references a pair of columns.
+PrecisionX	property			672	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the number of decimal places with which the scale value for the X-axis should be specified.
+PrecisionY	property			672	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the number of decimal places with which the scale value for the Y-axis should be specified.
+PredefinedAngles	property			672		Defines or returns the depth of the display of the 3DBarGraph object.
+PreferredTarget	attribute			673		Preferred picture target (PreferredTarget) The "Preferred picture target" attribute specifies where the pictur
+Pressed	property	BOOLEAN	read/write	673	Round Button;ScreenItem Object	TRUE, when the Button or RoundButton object is pressed.
+PrintBackgroundColor	property	BOOLEAN	read/write	673		TRUE, if the defined background color is also printed while printing the controls.
+PrintJob	property			674	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Defines or reads out which print layout should be used for the printed output.
+PrintJobName	attribute	STRING		674		Current print job view - PrintJobName Defines the print job triggered by the print function of the "Print" too
+Process	property			674	Slider;Radio box;Check box;Bar	Defines or returns presetting for the value to be displayed.
+ProcessValue	attribute			675	Alarms object (list)	Returns an object of type "ProcessValue".
+ProjectPath	property			675	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Contains the path and name of the associated project.
+ProviderClsid	property			675		The "Index" property references a trend.
+ProviderType	property			676	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the type of values to be displayed in a trend referenced by "Index".
+QualityCode	property	SHORT	read	676		Defines a standard for the quality of a tag value after being read.
+Radius	property			677	Pie segment;Circular arc;Circle	Defines or returns the radius in pixels.
+RadiusHeight	property			678	Ellipse segment;Ellipse arc;Ellipse;ScreenItem Object	Defines or returns the vertical radius in pixels (0 to 5000).
+RadiusWidth	property			678	Ellipse segment;Ellipse arc;Ellipse;ScreenItem Object	Defines or returns the horizontal radius in pixels (0 to 5000).
+RangeMax	property			678		Defines the maximum absolute value for the value display.
+RangeMin	property			679	WinCC Slider Control;ScreenItem Object	Defines the minimum absolute value for the value display.
+Rectangular	property	BOOLEAN	read/write	679	ScreenItem Object;WinCC Gauge Control	Defines or returns the side ratio of the rectangular background of the gauge.
+RedLightOn	attribute			680	SVG object	Specifies whether the red signal lamp lights up.
+ReferenceRotationLeft	property			680	Line;Polyline;Polygon;ScreenItem Object	Defines or returns the X-coordinate of the reference point about which the object should be rotated in Runtime
+ReferenceRotationTop	property			680		Defines or returns the Y-coordinate of the reference point about which the object should be rotated in Runtime
+RelayCurves	property	BOOLEAN	read/write	681	WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the trends should be displayed staggered.
+Relevant	property	BOOLEAN	read/write	681	Group Display;ScreenItem Object	TRUE, when the object will be taken into account when forming the group display.
+Replacement	property	BOOLEAN	read/write	682	WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+ReplacementColor	property			682	WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+RestrictedCursorMovement	attribute			683		Limit ed cursor movement (RestrictedCursorMovement) The "Limited cursor movement" attribute specifies whether 
+RightComma	property			683	Bar;ScreenItem Object	Defines or returns the number of decimal places (0 to 20).
+Rotation	attribute			683		Rotation (Rotation) Specifies anticlockwise rotation around the icon center.
+RotationAngle	property			684		Standard objects Defines or returns the rotation angle in degrees.
+RoundCornerHeight	property			685	Rounded rectangle;ScreenItem Object;CornerRadiusMode property	Defines or returns the "Corner Radius X".
+RoundCornerWidth	property			685		Defines or returns the "Corner Radius Y".
+RowNumber	attribute			686		RowNumber Specifies the row number of the Row object of a Table Control.
+RowScrollbar	attribute	LONG		686		Row scroll bars - RowScrollbar Enables the display of row scroll bars.
+RowTitleAlign	attribute			686		Row label alignment - RowTitleAlign Specifies the type of row label alignment.
+RowTitles	attribute	BOOLEAN		687		Show row labels - RowTitles Enables the display of row labels.
+RTPersistence	attribute			687		Online configuration at the next picture change - RTPersistence Enables retention of the online configurations
+RTPersistencePasswordLevel	attribute	LONG		688		Operator authorization for online configuration - RTPersistencePasswordLevel Displays the authorization for on
+RTPersistenceType	attribute			688		Online configuration - RTPersistenceType Defines how to retain online configurations of WinCC.
+RulerFont	property			688		This attribute defines the font of the table of the tag values, which is displayed by the key function "Displa
+RulerPrecisions	property			689	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Defines the number of decimal places to which a measured value should be displayed when it is determined using
+RulerPrecisionX	property			689	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the number of decimal places used by the "Display value at this position" to display the X-coordinate 
+RulerPrecisionY	property			689	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the number of decimal places used by the "Display value at this position" to display the Y-coordinate 
+RulerType	attribute	LONG		690		Window - RulerType Specifies window to be displayed during runtime.
+RunningPosition	attribute			690	SVG object	Specifies the position of the alternating highlighting of fields.
+SavedTrend	property			691		Displays the name of the last saved trend that was exported in WinCC Online Trend Control using the Save Repor
+ScaleColor	property	LONG	read/write	691	Bar;ScreenItem Object	Defines or returns the color of the scale.
+ScaleTicks	property			692	Bar;ScreenItem Object	Defines the number of segments into which the bar will be subdivided by large tick marks of the scale: 0-100: 
+Scaling	property	BOOLEAN	read/write	692	Bar;ScreenItem Object	TRUE, when a scale should also be used to represent a value.
+ScalingType	property			692		of Bar Scaling Defines or returns the type of bar scaling.
+ScalingTypeX	property			693	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the type of scaling of the X-axis of a trend referenced with "Index".
+ScalingTypeY	property			694	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the type of scaling of the Y-axis of a trend referenced with "Index".
+ScreenName	property			694	Picture Window;ScreenItem Object	Defines the picture to be displayed in the picture window in Runtime or returns the picture name.
+Screens	property			694		Returns an object of type "Screens".
+ScreenItems	property			695	ScreenItems Object (List);HMIRuntime Object	Returns an object of type "ScreenItems".
+ScrollBars	property			696	Picture Window;ScreenItem Object	TRUE, when the object is equipped with a scroll bar in Runtime.
+ScrollPositionX	property			696	ScreenItem Object;Picture Window	Specifies the horizontal positioning of the scroll bar in a picture window with slider, or returns its value.
+ScrollPositionY	property			696		Specifies the vertical positioning of the scroll bar in a picture window with slider, or returns its value.
+SecondNeedleHeight	property			697	ScreenItem Object;WinCC Digital/Analog Clock	Defines or returns the length of the second hand for the analog clock.
+SecondNeedleWidth	property			698	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the width of the second hand for the analog clock.
+SelBGColor	property			698	Text list;ScreenItem Object	Defines or returns the background color of the selected entry in a text list object.
+SelectArchiveName	attribute	BOOLEAN		698		SelectArchiveName Opens the dialog for selecting the user archive.
+SelectedCellColor	attribute	LONG		699		Background color of selected cell - SelectedCellColor Specifies the background color of a selected cell.
+SelectedCellForeColor	attribute	LONG		699		Font color of the selected cell - SelectedCellForeColor Specifies the font color of the selected cell.
+SelectedRowColor	attribute	LONG		699		Background color of the selected row - SelectedRowColor Specifies the background color of the selected line.
+SelectedRowForeColor	attribute	LONG		699		Font color of the selected row - SelectedRowForeColor Specifies the font color of the selected row.
+SelectedTitleColor	attribute	LONG		700		Background selection color - SelectedTitleColor Specifies the background color of a selected table header.
+SelectedTitleForeColor	attribute	LONG		700		Font selection color - SelectedTitleForeColor Specifies the font color of the table header selected.
+SelectedTrend	property			700		This property brings a trend to the foreground via its name.
+SelectionColoring	attribute			700		Selection colors for - SelectionColoring Enables the use of selection colors for cells or rows.
+SelectionMode	property			701	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Specifies whether and how a message line can be selected.
+SelectionRect	attribute			701		Selection border- SelectionRect Enables the use of a selection border for selected cells or rows.
+SelectionRectColor	attribute			702	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Specifies the color of the rectangle in the message window if SelectionType equals "1".
+SelectionRectColor	attribute	LONG		702		Color of the selection border - SelectionRectColor Specifies the color of the selection border.
+SelectionRectWidth	attribute			702		Specifies the line weight of the rectangle in the message window if SelectionType equals "1".
+SelectionRectWidth	attribute	LONG		703		Line weight of the selection border - SelectionRectWidth Defines the line weight of the selection border in pi
+SelectionType	attribute			703	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Specifies if the selected message in the message window should be optically emphasized by color change or rect
+SelectionType	attribute	LONG		704		Select able rows - SelectionType Defines the number of lines you can select.
+SelIndex	attribute			704		Defines and returns the index of which the associated text is highlighted in the combobox or list box.
+SelText	attribute			704		Shows the text defined with the "Selected field" (SelIndex) attribute which is highlighted in the combobox or 
+SelTextColor	property	LONG	read/write	704		Defines or returns the color of the text of the selected entry in the text list object.
+ServerData	property			705	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	The attribute can only be modified using the "Properties of WinCC Online Trend Control" dialog.
+ServerNames	attribute	STRING		707		Server selection - ServerNames Defines from which servers within a distributed system the message window obtai
+ServerNames	attribute			707	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines the server in a distributed system to which the data in the message window should relate.
+ShareSpaceWithSourceControl	attribute	BOOLEAN		708		ShareSpaceWithSourceControl Defines whether the size of the source control in the picture window is adapted so
+ShowBar	property	BOOLEAN	read/write	708		TRUE, when the bar should be displayed.
+ShowBarIcon	attribute	BOOLEAN		709		ShowBarIcon Enables the display of an icon below the value axes.
+ShowDanger	property	BOOLEAN	read/write	709	WinCC Gauge Control;ScreenItem Object	Controls the display of the "danger zone" on the instrument scale.
+ShowDecimalPoint	property	BOOLEAN	read/write	709		TRUE, when the labeling of the scale section should be with decimal numbers (decimal point and one decimal pla
+ShowMilliseconds	attribute	BOOLEAN		710		ShowMilliseconds Specifies whether milliseconds are displayed in the diagnostic buffer view.
+ShowNormal	property	BOOLEAN	read/write	710	WinCC Gauge Control;ScreenItem Object	Controls the display of the "normal zone" on the instrument scale.
+ShowPeak	property	BOOLEAN	read/write	710		Defines the display of a drag pointer to display the maximum value.
+ShowPosition	property	BOOLEAN	read/write	711	WinCC Slider Control;ScreenItem Object	TRUE, when the slider position is to be displayed.
+ShowRuler	attribute	BOOLEAN		711		Show ruler - ShowRuler Enables the display of a ruler for scanning the coordinate points on picture calls.
+ShowRulerImmediately	property	BOOLEAN	read/write	711		TRUE, when the ruler for determining the coordinate values should be displayed when opening a picture.
+ShowRulerInAxis	attribute	BOOLEAN		712		ShowRulerInAxis Enables the display of rulers in the time axis.
+ShowScrollbars	attribute	LONG		712		Scroll bars - ShowScrollbars Enables the display of scroll bars.
+ShowSlider	attribute	BOOLEAN		713		ShowSlider Specifies if a time slider is displayed in the control.
+ShowSortButton	attribute	BOOLEAN		713		Use sorting button - ShowSortButton Enables the display of a sorting button above the vertical scroll bar.
+ShowSortIcon	attribute	BOOLEAN		713		Show sorting icon - ShowSortIcon Enables the display of the sorting icon.
+ShowSortIndex	attribute	BOOLEAN		714		Show sorting index - ShowSortIndex Enables the display of a sorting icon.
+ShowSpanNames	property	BOOLEAN	read/write	714		TRUE, if a section name is also to be displayed in the Value column of Trend Control apart from the measured v
+ShowStatisticRuler	attribute	BOOLEAN		714		ShowStatisticRuler Enables the display of rulers in the statistics field on picture calls.
+ShowThumb	property	BOOLEAN	read/write	714		TRUE, when the slider is to be displayed.
+ShowTitle	attribute	LONG		715		Window title - ShowTitle Defines representation the Control window header.
+ShowToolbar	attribute	BOOLEAN		715		ShowToolbar Specifies if a toolbar is displayed in the control.
+ShowTrendIcon	attribute	BOOLEAN		715		ShowTrendIcon Enables the display of an icon below the value axes.
+ShowValuesExponentialX	property	BOOLEAN	read/write	716	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the X-coordinate of a measured value determined via the "Display value at this position" function i
+ShowValuesExponentialY	property	BOOLEAN	read/write	716	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when the Y-coordinate of a measured value determined via the "Display value at this position" function i
+ShowWarning	property	BOOLEAN	read/write	716		Controls the display of the "warning zone" on the instrument scale.
+SignificantMask	property			717	Group Display;ScreenItem Object	Is required in Runtime to display the active message class with the highest priority.
+Size	attribute			717	SVG object	Specifies the size.
+Sizeable	attribute	BOOLEAN		718		Sizeable Enables r esizing of the control during runtime.
+SkinName	attribute	STRING		718		Style - SkinName Specify the style in which the control is displayed.
+SmallChange	property			719	Slider;ScreenItem Object	Defines how many steps the controller can be moved with one mouse click or returns the value.
+SmartTag	attribute			719	SmartTags Object	Returns an object of type "SmartTag".
+SortOrder	property			719		Defines the sort sequence of the message blocks in the message window.
+SortSequence	attribute			719		Sorting order by mouse click - SortSequence Specifies how to change the sorting order by mouse click.
+SourceBeginTime	property			720	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	In the case of online tags and archive tags ("ProviderType" = -1), it defines the starting time of the time ra
+SourceControl	attribute	STRING		720		Source - SourceControl Defines the control to be interconnected with WinCC RulerControl.
+SouceControlType	attribute	LONG		721		Type - SourceControlType Defines the type of control that is interconnected with the WinCC RulerControl in the
+SourceEndTime	property			721	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	In the case of online tags and archive tags ("ProviderType" = -1), it defines the stopping time of the time ra
+SourceNumberOfUAValues	property			722	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	For values from the user archives ("ProviderType" = -2) it defines the number of values which should be loaded
+SourceNumberOfValues	property			722	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceTagNameX	property			723	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceTagNameY	property			723	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceTagProviderDataX	property			723		The attribute can only be modified using the "Properties of WinCC Function Trend Control" dialog.
+SourceTagProviderDataY	property			724	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The attribute can only be modified using the "Properties of WinCC Function Trend Control" dialog.
+SourceTimeRange	property			724	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceUAArchive	property			725	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceUAArchiveStartID	property			725	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceUAColumnX	property			726	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SourceUAColumnY	property			726	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+SplittedViewRatio	attribute	DOUBLE		727		Splitt edViewRatio With a split display, this specifies the portion of the "Diagnostic overview" area is shown
+SquareExtent	property	BOOLEAN	read/write	727	WinCC Digital/Analog Clock;ScreenItem Object	TRUE, when the size of the clock should be adjustable to any side ratio by dragging the marking points with th
+StartAngle	property			727	Pie segment;Circular arc;Ellipse segment	Defines or returns the start of the object.
+State	attribute			728	Alarms object (list)	Returns the status of a message.
+State	attribute			728	SVG object	Specifies the value of the linked system tag, for example, connection status or diagnostics tag.
+Statusbar	property	BOOLEAN	read/write	729	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when the status line is to be displayed.
+StatusbarAlignment	attribute	LONG		729		Alignment - StatusbarAlignment Specifies the alignment of the status bar in the control.
+StatusbarBackColor	attribute			729		Background color - StatusbarBackColor Defines the background color of the status bar.
+StatusbarElementAdd	attribute	STRING		730		New - StatusbarElementAdd Defines a new, user-defined status bar element.
+StatusbarElementAutoSize	attribute	BOOLEAN		730		Automatic - StatusbarElementAutoSize Enables autosizing of the width of a status bar element selected.
+StatusbarElementCount	attribute	LONG		730		StatusbarElementCount Defines the number of configurable status bar elements.
+StatusbarElementIconId	attribute	LONG		731		StatusbarElementIconId Default assignment of the ID number and icon of a status bar element.
+StatusbarElementID	attribute	LONG		731		Object ID - StatusbarElementID Unique ID of the status bar element selected.
+StatusbarElementIndex	attribute	LONG		731		StatusbarElementIndex References a status bar element.
+StatusbarElementName	attribute	STRING		731		Object name - StatusbarElementName Displays the object name of the status bar element selected.
+StatusbarElementRemove	attribute	STRING		732		Remove - StatusbarElementRemove Removes the selected status bar element.
+StatusbarElementRename	attribute	STRING		732		StatusbarElementRename Renames a custom status bar element which is referenced by means of "StatusbarElementIn
+StatusbarElementRepos	attribute	LONG		732		Up/Down - StatusbarElementRepos Changes the sorting order of button functions.
+StatusbarElementText	attribute	STRING		732		StatusbarElementText Defines the text to be displayed for the status bar element.
+StatusbarElementTooltipText	attribute	STRING		733		StatusbarElementTooltipText Defines the tooltip text for the custom status bar element.
+StatusbarElementVisible	attribute	BOOLEAN		733		Status bar elements - StatusbarElementVisible Activate the elements in the list of status bar elements for the
+StatusbarElementUserDefined	attribute	BOOLEAN		733		StatusbarElementUserDefined Indicates whether the project engineer has added the status bar element as a new c
+StatusbarElementWidth	attribute	LONG		734		Width in pixels - StatusbarElementWidth Shows the width of the status bar element selected in pixels.
+StatusbarFontColor	attribute	LONG		734		Font color - StatusbarFontColor Defines the color of the text in the status bar.
+StatusbarPanes	property			734	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines the elements to be displayed in the status bar.
+StatusbarShowTooltips	attribute			734		Tooltips - StatusbarShowTooltips Enables the display of tooltips for the status bar elements in Runtime.
+StatusbarText	attribute	STRING		735		StatusbarText Default text in the status bar.
+StatusbarUseBackColor	attribute	BOOLEAN		735		Display background color - StatusbarUseBackColor Sets a background color for the status bar.
+StatusbarVisible	attribute	BOOLEAN		735		Show status bar - StatusbarVisible Enables the display of the status bar of a control.
+StepSeconds	attribute	LONG		736		StepSeconds Specifies the interval for step forward or step backward in movies.
+Stretch	property	BOOLEAN	read/write	736	HMI Symbol Library;ScreenItem Object	Defines whether the side ratio is retained or adjustable on changing the icon size.
+StripsBasicColor	attribute			736	SVG object	Specifies the color of the strips.
+StripsContrastColor	attribute			737	SVG object	Specifies the contrast color of the strips.
+SymbolAppearance	attribute	LONG		737		Foreground mode (SymbolAppearance) Specifies the appearance of the icon.
+TableColor	attribute	LONG		738		Row background color 1 - TableColor Defines the background color of the rows.
+TableColor2	attribute	LONG		738		Row background color 2 - TableColor2 Specifies the background color of "Row color 2".
+TableFocusOnButtonCommand	property			738		Defines whether the focus is set to the table of the control when a button in a script is clicked.
+TableForeColor	attribute			738		Row font color 1 - TableForeColor Specifies the font color of the rows.
+TableForeColor2	attribute	LONG		739		Row font color 2 - TableForeColor2 Specifies the font color of "Row color 2".
+TableStyle	attribute	LONG		739		TableStyle Specifies the appearance of the fields in the table in WinCC UserAdminControl.
+TagName	property			739		The "Index" property references a trend.
+TagPrefix	property			740	Picture Window;ScreenItem Object	Defines or returns the tag prefix which is prefixed to all tags contained in the picture window object.
+Tags	property			740		Returns an object of type "Tags".
+TagProviderClsid	property			741	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	The "Index" property references a trend.
+TemperatureValue	attribute			741		Specifies the temperature.
+Template	property			742		Returns the template for displaying the window content of the "Application Window" object.
+Text	property			743	Radio box;Check box;Button;Static text;ScreenItem Object	Defines or returns the labeling for an object.
+TextListSort	attribute			744	Text list	Sorting of the text list When you use a text list from the "Text and graphics list" editor, you can specify th
+ThumbBackColor	property			744		Defines the color of the slider.
+TicColor	property	LONG	read/write	745	WinCC Gauge Control;ScreenItem Object	Defines the color of the scale tick marks.
+TicFont	property			745	WinCC Gauge Control;ScreenItem Object	Controls the display of the scale division labeling.
+TicTextColor	property			746	WinCC Gauge Control;ScreenItem Object	Defines the color of the labeling of the scale tick marks.
+TicTextOffset	property			746		Defines the diameter of the imaginary circle on which the labeling of the scale tick marks is set.
+TicWidth	property			747	ScreenItem Object;WinCC Gauge Control	Defines the length of the long tick marks for the scaling.
+Ticks	property	BOOLEAN	read/write	747	WinCC Digital/Analog Clock;ScreenItem Object	TRUE, when the numbered face is displayed.
+TicksColor	property	LONG	read/write	748	WinCC Digital/Analog Clock;ScreenItem Object	Defines or returns the color of the hour markings on the face of the analog clock.
+TickStyle	property			748	WinCC Slider Control;ScreenItem Object	This attribute defines the appearance of the scale.
+TimeAxis	property			748		Defines whether a common time axis should be used for all trends in the trend window.
+TimeAxisActualize	attribute	BOOLEAN		749		Refresh - TimeAxisActualize Enables refreshing of the time axis selected.
+TimeAxisAdd	attribute	STRING		749		New - TimeAxisAdd Creates a new time axis.
+TimeAxisAlign	attribute			749		Alignment - TimeAxisAlign Specifies the mode of alignment of a selected time axis.
+TimeAxisBarWindow	attribute	STRING		750		Diagram window - TimeAxisBarWindow Specifies the diagram window in which the selected time axis will be used.
+TimeAxisBeginTime	attribute	DATE		750		Start time - TimeAxisBeginTime Defines the start of the time range for a selected time axis.
+TimeAxisColor	attribute	LONG		750		Time axis color - TimeAxisColor Specifies the color of the time axis.
+TimeAxisCount	attribute	LONG		751		TimeAxisCount Defines the number of time axes configured.
+TimeAxisDateFormat	attribute	STRING		751		Date format (TimeAxisDateFormat) Defines the date format for displaying the time axis.
+TimeAxisEndTime	attribute	DATE		751		End time - TimeAxisEndTime Defines the end of the time range of a selected time axis.
+TimeAxisFormat	property			752	WinCC Online Trend Control (before WinCC V7);ScreenItem Object	Defines the format of the information along the time axis.
+TimeAxisInBarColor	attribute	BOOLEAN		752		In diagram color - TimeAxisInBarColor Specifies whether the selected time axis will be displayed in the diagra
+TimeAxisIndex	attribute	LONG		753		TimeAxisIndex References a configured time axis.
+TimeAxisInTrendColor	attribute	BOOLEAN		753		Use trend color - TrendAxisInTrendColor Sets a trend color for displaying the time axis selected.
+TimeAxisLabel	attribute	STRING		753		Label - TimeAxisLabel Defines the label text for a time axis.
+TimeAxisMeasurePoints	attribute	LONG		754		Number of measurement points - TimeAxisMeasurePoints Defines the number of measurement points to be displayed 
+TimeAxisName	attribute	STRING		754		Object name - TimeAxisName Displays the name of the selected time axis.
+TimeAxisRangeType	attribute	LONG		754		Time range setting - TimeAxisRangeType Specifies the time range for the time axis selected.
+TimeAxisRemove	attribute			754		Remove - TimeAxisRemove Removes the selected time axis from the list.
+TimeAxisRename	attribute	STRING		755		TimeAxisRename Renames a time axis which is referenced by means of "TimeAxisIndex" attribute.
+TimeAxisRepos	attribute	LONG		755		Up/Down - TimeAxisRepos Changes the order of the time axes.
+TimeAxisShowDate	attribute	BOOLEAN		755		Show date - TimeAxisShowDate Enables the display of the date and time at the time axis selected.
+TimeAxisTimeFormat	attribute	STRING		756		Time format - TimeAxisTimeFormat Defines the time format for visualizing a selected time axis.
+TimeAxisTimeRangeBase	attribute	LONG		756		Time range - TimeAxisTimeRangeBase Defines the time unit for calculating the time range.
+TimeAxisTimeRangeFactor	attribute	SHORT		757		Time range - TimeAxisTimeRangeFactor Defines the factor for calculating the time range.
+TimeAxisTrendWindow	attribute	STRING		757		Trend window - TimeAxisTrendWindow Specifies the trend window for displaying the time axis selected.
+TImeAxisVisible	attribute	BOOLEAN		757		Time axis - TimeAxisVisible The list shows all time axes you created.
+TimeAxisX	property	BOOLEAN	read/write	758	WinCC Function Trend Control (before WinCC V7);ScreenItem Object	TRUE, when a common axis should be used for all trends in the trend window.
+TimeBase	attribute	LONG		758		Time base - TimeBase This selection field is used to define the time base for the time stamp in the control.
+TimeColumnActualize	attribute			758		TimeColumnActualize Enables the update of values in the selected column.
+TimeColumnAdd	attribute	STRING		759		New - TimeColumnAdd Creates a new time column.
+TimeColumnAlign	attribute	LONG		759		Alignment - TimeColumnAlign Defines the mode of alignment of the time column selected.
+TimeColumnAlignment	property			759		The "Index" property references a pair of columns.
+TimeColumnBackColor	attribute	LONG		760		Background color - TimeColumnBackColor Specifies the background color of the time column selected.
+TimeColumnBeginTime	attribute	DATE		760		Start time - TimeColumnBeginTime Defines the start of the time range for a selected time column.
+TimeColumnCaption	attribute	STRING		760		Caption - TimeColumnCaption Defines the caption of the time column.
+TimeColumnCount	attribute	LONG		761		TimeColumnCount Defines the number of time columns configured.
+TimeColumnDateFormat	attribute	STRING		761		Date format - TimeColumnDateFormat Defines the date format used for the display of the selected time column.
+TimeColumnEndTime	attribute	DATE		762		End time - T imeColumnEndTime Defines the end of the time range of a selected time column.
+TimeColumnForeColor	attribute	LONG		762		Font color - TimeColumnForeColor Specifies the font color of the time column selected.
+TimeColumnHideText	attribute	BOOLEAN		763		TimeColumnHideText Sets text format for displaying the content of a time column.
+TimeColumnHideTitleText	attribute	BOOLEAN		763		TimeColumnHideTitleText Sets text format for displaying the time column header.
+TimeColumnIndex	attribute	LONG		763		TimeColumnIndex References a configured time column.
+TimeColumnLength	attribute	LONG		764		Lengt h in characters - TimeColumnLength Specifies the width of a selected time column.
+TimeColumnMeasurePoints	attribute	LONG		764		Number of measurement points - TimeColumnMeasurePoints Defines the number of measurement points to be displaye
+TimeColumnName	attribute	STRING		764		Object name - TimeColumnName Specifies the name of a selected time column.
+TimeColumnRangeType	attribute			764		Time range setting - TimeColumnRangeType Defines the time range setting for the time column selected.
+TimeColumnRemove	attribute	STRING		765		Remove - TimeColumnRemove Removes the selected time column from the list.
+TimeColumnRename	attribute	STRING		765		TimeColumnRename Renames a time column which is referenced by means of "TimeColumnIndex" attribute.
+TimeColumnRepos	attribute	LONG		765		Up/Down - TimeColumnRepos Repositions the order of time columns and of corresponding value columns.
+TimeColumnShowDate	attribute	BOOLEAN		766		Show date - TimeColumnShowDate Enables the display of the date and time in the time column selected.
+TimeColumnShowIcon	attribute	BOOLEAN		766		TimeColumnShowIcon Enables the display of time column contents as icon.
+TimeColumnShowTitleIcon	attribute	BOOLEAN		766		TimeColumnShowTitleIcon Enables display of the time column header as icon.
+TimeColumnSort	attribute	LONG		767		TimeColumnSort Defines the sorting order of the time column referenced in "TimeColumnIndex" .
+TimeColumnSortIndex	attribute	LONG		767		TimeColumnSortIndex Defines the sorting order of the time column referenced in "TimeColumnIndex".
+TimeColumnTimeFormat	attribute			767		Time format - TimeColumnTimeFormat Defines the time format for visualizing a selected time column.
+TimeColumnTimeRangeBase	attribute	LONG		768		Time range - TimeColumnTimeRangeBase Defines the time unit for calculating the time range.
+TimeColumnTimeRangeFactor	attribute	SHORT		768		Time range - TimeColumnTimeRangeFactor Defines the factor for calculating the time range.
+TimeColumnUseValueColumnColors	attribute	BOOLEAN		769		Use v alue column colors - TimeColumnUseValueColumnColors Defines whether the selected time column will be dis
+TimeColumnVisible	attribute	BOOLEAN		769		Time columns - TimeColumnVisible The list shows the time columns you created.
+TimeFormat	property			769		Defines the format of the time specification.
+TimeJump	property			770	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control The "Index" property references a trend.
+TimeJumpColor	property	LONG	read/write	770		WinCC Online Trend Control The "Index" property references a trend.
+TimeOverlap	property			771	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	WinCC Online Trend Control The "Index" property references a trend.
+TimeOverlapColor	property			771		WinCC Online Trend Control The "Index" property references a trend.
+TimeRange	property			772	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a column pair or a trend.
+TimeRangeBase	property			772		The "Index" property references a column pair or a trend.
+TimeRangeFactor	property			773	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a column pair or a trend.
+TimeStamp	property	DATE	read	773		Reads the time stamp of the last read access of a tag.
+TimeStepBase	attribute	LONG		775		Precision - TimeStepBase Defines the precision of the time stamp displayed in a table.
+TimeStepFactor	attribute	LONG		775		Precision - TimeStepFactor Defines the precision of the time stamp displayed in a table.
+TimeZone	property			776	WinCC Online Trend Control (before WinCC V7);WinCC Online Table Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the time zone used as a basis for displaying time values.
+TitleColor	attribute	LONG		776		Table header background - TitleColor Specifies the background color of the table headers.
+TitleCut	attribute	BOOLEAN		777		Shor ten contents - TitleCut Truncates the content of column headers if the column is insufficient.
+TitleCut	attribute			777	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines whether the content of the fields of a title bar should be shortened if the column width is too small.
+TitleDarkShadowColor	attribute	LONG		777		Dark shading color - TitleDarkShadowColor Specifies the color of the dark side of shading.
+TitleForeColor	attribute	LONG		778		Table header font color - TitleForeColor Specifies the color of the table header.
+TitleGridLineColor	attribute	LONG		778		Color of the divider / header - TitleGridLineColor Defines the color of row/column dividers in the table heade
+TitleLightShadowColor	attribute	LONG		778		Bright shading color - TitleLightShadowColor Specifies the color of the bright side of shading.
+Titleline	property	BOOLEAN	read/write	778		TRUE, when the control has a title bar and it can be moved in Runtime.
+TitleSort	attribute	LONG		779		Sort by column title- TitleSort Defines how to trigger sorting by column title.
+TitleStyle	attribute	LONG		779		Shading color - TitleStyle Specifies whether to set a shading color for the table header.
+Toggle	property	BOOLEAN	read/write	780	Round Button;ScreenItem Object	TRUE, when the button or round button should lock after being operated in Runtime.
+ToleranceHigh	property			780	Bar;ScreenItem Object	Defines or returns the limit value for "Tolerance high".
+ToleranceLow	property			780		Defines or returns the limit value for "Tolerance low".
+Toolbar	property	BOOLEAN	read/write	781	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);WinCC Alarm Control (before WinCC V7);ScreenItem Object	TRUE, when a toolbar is to be displayed.
+ToolbarAlignment	attribute			781	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns the position of the toolbar.
+ToolbarAlignment	property	LONG		782		Alignment - T oolbarAlignment Defines the orientation of the Control toolbar.
+ToolbarBackColor	attribute	LONG		782		Background color - ToolbarBackColor Specifies the background color of the toolbar.
+ToolbarButtonActive	attribute	BOOLEAN		783		Active - ToolbarButtonActive Activates a button function in Runtime.
+ToolbarButtonAdd	attribute	STRING		783		New - ToolbarButtonAdd Creates a new, user-defined button function.
+ToolbarButtonBeginGroup	attribute	BOOLEAN		783		Separator - ToolbarButtonBeginGroup Inserts a leading separator (vertical line) for the selected button functi
+ToolbarButtonCount	attribute	LONG		790		ToolbarButtonCount Defines the number of configurable button functions.
+ToolbarButtonEnabled	attribute	BOOLEAN		790		ToolbarButtonEnabled Enables operation of custom toolbar buttons.
+ToolbarButtonHotKey	attribute	LONG		790		Hotkey - ToolbarButtonHotKey Shows the hotkey for a button function selected.
+ToolbarButtonID	attribute	LONG		790		Object ID - ToolbarButtonID Unique ID number for the selected button function.
+ToolbarButtonIndex	attribute	LONG		791		ToolbarButtonIndex References a button function.
+ToolbarButtonLocked	attribute	BOOLEAN		791		ToolbarButtonLocked Enables/disables the display of the pressed state of a user-defined toolbar button.
+ToolbarButtonName	attribute	STRING		791		Object name - ToolbarButtonName Shows the name for the selected button function.
+ToolbarButtonPasswordLevel	attribute			791		Operator authorization - ToolbarButtonPasswordLevel Shows the authorization for a button function selected.
+ToolbarButtonRemove	attribute	STRING		792		Remove - ToolbarButtonRemove Removes the selected button function from the list.
+ToolbarButtonRename	attribute	STRING		792		ToolbarButtonRename Renames a custom toolbar element which is referenced by means of "ToolbarButtonIndex" attr
+ToolbarButtonRepos	attribute	LONG		792		Up/Down - ToolbarButtonRepos Changes the sorting order of button functions.
+ToolbarButtonSize	attribute			792		Button size in pixels - ToolbarButtonSize Defines the size of the buttons in the toolbar.
+ToolbarButtonTooltipText	attribute	STRING		793		ToolbarButtonTooltipText Specifies the tooltip text for the button.
+ToolbarButtonVisible	attribute	BOOLEAN		794		Button functions - ToolbarButtonVisible Select the button functions to be displayed in the toolbar from the li
+ToolbarButtons	property			794		Defines or returns the buttons contained in the toolbar by setting or resetting the corresponding bits.
+ToolbarHotKeys	property			796	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines or returns hotkeys of the buttons in the toolbar.
+ToolbarShowTooltips	attribute	BOOLEAN		796		Tooltips - ToolbarShowTooltips Enables the display of tooltips for the button functions in Runtime.
+ToolbarUseBackColor	attribute			796		Show background color - ToolbarUseBackColor Enables the display of the background color for a toolbar.
+ToolbarUseHotKeys	attribute	BOOLEAN		797		Hotkeys - ToolbarUseHotKeys Activates the hotkeys for button functions in Runtime.
+ToolbarVisible	attribute	BOOLEAN		797		Show toolbar - ToolbarVisible Enables the display of the Control toolbar.
+ToolTipText	property			797		Defines or returns the text to be displayed as a tooltip when the mouse is positioned over the object.
+Top	property	LONG	read/write	799		Defines or returns the Y-coordinate of an object (measured from the top left edge of the picture) in pixels.
+TopConnectedConnectionPointIndex	property	LONG	read/write	800	Connector;ScreenItem Object	Specifies or sets the index number of the top connecting point.
+TopConnectedObjectName	property			800		Specifies or sets the object name of the object which is docked on at the bottom connecting point.
+Transparency	attribute			801		Defines and returns the percentage transparency of the object.
+Transparent	property	BOOLEAN	read/write	801	WinCC Push Button Control (up to WinCC V7.3);ScreenItem Object	TRUE, when the button appears completely filled in the color specified in "BackColor".
+Trend	property	BOOLEAN	read/write	801		TRUE, when the tendency (rising or falling) of the measuring value being monitored should be displayed by a sm
+TrendActualize	attribute	BOOLEAN		802		Update -TrendActualize Enables the update of a selected trend.
+TrendAdd	attribute	STRING		802		New - TrendAdd Creates a new trend.
+TrendAutoRangeBeginTagName	attribute	STRING		802		TrendAutoRangeBeginTagName This attribute sets the low limit tag for the range of values if the range of value
+TrendAutoRangeBeginValue	attribute	DOUBLE		803		TrendAutoRangeBeginValue This attribute sets the low limit tag for the range of values if the range of values 
+TrendAutoRangeEndTagName	attribute	STRING		803		TrendAutoRangeEndTagName This attribute sets the high limit tag for the range of values if the range of values
+TrendAutoRangeEndValue	attribute	DOUBLE		803		TrendAutoRangeEndValue This attribute sets the high limit tag for the range of values if the range of values i
+TrendAutoRangeSource	attribute	LONG		804		TrendAutoRangeSource Defines the mode for automatic calculation of the range of values of trend data.
+TrendBeginTime	attribute	DATE		804		Start time - TrendBeginTime Defines the start time of the time range for data transfer to the selected trend.
+TrendColor	attribute	LONG		804		Trend color - TrendColor Specifies the trend color.
+LTrendColor	attribute	LONG	read/write	805	Bar;ScreenItem Object	Determines the color of the trend display or returns it.
+TrendCount	attribute	LONG		805		TrendCount Defines the number of configured trends.
+TrendEndTime	attribute	DATE		805		End time - TrendEndTime Defines the end of the time range for data connections of a selected trend.
+TrendExtendedColorSet	attribute	BOOLEAN		806		Extended - TrendExtendedColorSet Enables configuration of the point and fill colors and the display of colors 
+TrendFill	attribute	BOOLEAN		806		Filled - TrendFill Specifies if the area beneath the trend is to be filled.
+TrendFillColor	attribute			806		Fill color - TrendFillColor Specifies the fill color of the trend.
+TrendIndex	attribute	LONG		807		TrendIndex References a configured trend.
+TrendLabel	attribute	STRING		807		Label - TrendLabel Defines the label of the trend selected.
+TrendLineStyle	attribute			807		Line style - TrendLineStyle Defines the line style for trend visualization.
+TrendLineType	attribute	LONG		808		Trend type - TrendLineType Defines how to visualize a trend.
+TrendLineWidth	attribute			808		Line weight - TrendLineWidth Defines the line weight of the line displayed.
+TrendLowerLimit	attribute	DOUBLE		809		TrendLowerLimit Specifies the low limit of a tag.
+TrendLowerLimitColor	attribute	LONG		809		TrendLowerLimitColor Specifies the color of tag values which are less than the value at "TrendLowerLimit".
+TrendLowerLimitColoring	attribute	BOOLEAN		809		TrendLowerLimitColoring Enables the "TrendLowerLimitColor" attribute for identifying tag values which are less
+TrendMeasurePoints	attribute	LONG		810		Number of measurement points - TrendMeasurePoints Defines the number of measurement points for visualization o
+TrendName	attribute	STRING		810		Object name - TrendName Displays the name of the selected trend.
+TrendPointColor	attribute	LONG		810		Point color - TrendPointColor Defines the color of trend points.
+TrendPointStyle	attribute			810		Dot type - TrendPointStyle Defines the dot style for trend visualization.
+TrendPointWidth	attribute	LONG		811		Dot width - TrendPointWidth Sets the dot width in pixels.
+TrendProvider	attribute	LONG		811		Data source - TrendProvider Specifies the data source for a selected trend.
+TrendProviderCLSID_FunctionTrend	attribute	STRING		812		TrendProviderCLSID_FunctionTrend Indicates the data source of the selected trend.
+TrendProviderCLSID_OnlineTrend	attribute	STRING		812		TrendProviderCLSID_OnlineTrend Indicates the data source of the selected trend.
+TrendRangeType	attribute	LONG		813		Time range setting - TrendRangeType Defines the time range for providing data to the selected trend.
+TrendRemove	attribute	STRING		813		Remove - TrendRemove Removes selected trends from the list.
+TrendRename	attribute	STRING		813		TrendRename Renames a trend which is referenced by means of "TrendIndex" attribute.
+TrendRepos	attribute	LONG		814		Up/Down - TrendRepos Repositions the trend in the trend window.
+TrendSelectTagName	attribute	BOOLEAN		814		TrendSelectTagName Opens a dialog for selecting the tag name for the source of Y axis data in WinCC OnlineTren
+TrendSelectTagNameX	attribute	BOOLEAN		814		TrendSelectTagNameX Opens a dialog for selecting the tag name for the source of X axis data in WinCC FunctionT
+TrendSelectTagNameY	attribute			814		TrendSelectTagNameY Opens a dialog for selecting the tag name for the source of Y axis data in WinCC FunctionT
+TrendShowAlarms	attribute	BOOLEAN		815		Show alarms - TrendShowAlarms If you have connected online tags and activate the "Show alarms" option, you can
+TrendState	attribute	LONG		815		TrendState Shows the status of the data link of the selected curve in Runtime.
+TrendTagName	attribute	STRING		815		Tag name - TrendTagName Displays the tag name of the connected tag.
+TrendTagNameX	attribute	STRING		816		Tag Name X / Column X - TrendTagNameX Shows the name of interconnected tags or of the column for the X axis.
+TrendTagNameY	attribute	STRING		816		Tag Name Y / Column Y - TrendTagNameY Shows the name of interconnected tags or of the column for the Y axis.
+TrendTimeAxis	attribute	STRING		816		Time axis - TrendTimeAxis Defines the time axis to be used for the trend selected.
+TrendTimeRangeBase	attribute			816		Time Range - TrendTimeRangeBase Defines the time unit for calculating the time range.
+TrendTimeRangeFactor	attribute	SHORT		817		Time range - TrendTimeRangeFactor Defines the factor for calculating the time range.
+TrendTrendWindow	attribute	STRING		817		Trend window - TrendTrendWindow Defines the trend window for visualizing the trend selected.
+TrendUncertainColor	attribute			817		TrendUncertainColor Value are in uncertain state if the initial value is unknown after runtime has been activa
+TrendUncertainColoring	attribute	BOOLEAN		818		TrendUncertainColoring Value are in uncertain state if the initial value is unknown after runtime has been act
+TrendUpperLimit	attribute	DOUBLE		818		TrendUpperLimit Specifies the high limit of a tag.
+TrendUpperLimitColor	attribute	LONG		818		TrendUpperLimitColor Specifies the color for designating tag values that are above the value of "TrendLowerLim
+TrendUpperLimitColoring	attribute	BOOLEAN		819		TrendUpperLimitColoring Specifies whether the attribute "TrendUpperLimitColor" is used to identify tag values 
+TrendValueAlignment	attribute	LONG		819		Alignment - TrendValueAlignment Specifies the alignment of the displayed values for the trend type "Values".
+TrendValueAxis	attribute	STRING		820		Value axis - TrendValueAxis Defines the value axis to be used for the trend selected.
+TrendValueUnit	attribute	STRING		820	Trend object (list);WinCC OnlineTrendControl	Unit - TrendValueUnit Specifies a unit for the trend type "Values" that is appended to the displayed value, e.
+TrendVisible	attribute			820		Trends - TrendVisible The list shows all trends you created.
+TrendWindowAdd	attribute	STRING		821		New - TrendWindowAdd Creates a new trend window.
+TrendWindowCoarseGrid	attribute	BOOLEAN		821		Main grid lines - TrendWindowCoarseGrid Enables the display of grid lines for the main scale.
+TrendWindowCoarseGridColor	attribute	LONG		821		Color of main scale - TrendWindowCoarseGridColor Specifies the grid color of the main scale.
+TrendWindowCount	attribute	LONG		822		TrendWindowCount Defines the number of configured trend views.
+TrendWindowFineGrid	attribute	BOOLEAN		822		Secondary grid lines - TrendWindowFineGrid Enables the display of grid lines for the secondary scale.
+TrendWindowFineGridColor	attribute	LONG		822		Color of secondary scale - TrendWindowFineGridColor Specifies the grid color of the main scale.
+TrendWindowForegroundTrendGrid	attribute	BOOLEAN		823		Only for foreground trend - TrendWindowForegroundTrendGrid Enables the display of grid lines only for the fore
+TrendWindowGridInTrendColor	attribute	BOOLEAN		823		Use trend color - TrendWindowGridInTrendColor Sets the trend color for the visualization of the grid lines for
+TrendWindowHorizontalGrid	attribute	BOOLEAN		823		For X axis - TrendWindowVerticalGrid Enables the display of horizontal grid lines.
+TrendWindowIndex	attribute	LONG		824		TrendWindowIndex References a configured trend view.
+TrendWindowName	attribute	STRING		824		Object name - TrendWindowName Defines the name of the trend window selected.
+TrendWindowRemove	attribute	STRING		824		Remove - TrendWindowRemove Removes the selected trend window from the list.
+TrendWindowRename	attribute	STRING		824		TrendWindowRename Renames a trend view which is referenced by means of "TrendWindowIndex" attribute.
+TrendWindowRepos	attribute	LONG		825		Up/Down - TrendWindowRepos Changes the sorting order of the trend windows.
+TrendWindowRulerColor	attribute	LONG		825		Ruler color - TrendWindowRulerColor Specifies the ruler color.
+TrendWindowRulerLayer	attribute	LONG		825		Ruler layer - TrendWindowRulerLayer Defines the representation layer of a ruler in the trend window.
+TrendWindowRulerStyle	attribute	LONG		826		Ruler - TrendWindowRulerStyle Defines the appearance of the ruler.
+TrendWindowRulerWidth	attribute	LONG		826		Ruler width - TrendWindowRulerWidth Defines the width of the ruler in pixels.
+TrendWindowSpacePortion	attribute	LONG		826		Proportional area - TrendWindowSpacePortion Specifies the proportion of the trend widow to be used for the sel
+TrendWindowStatisticRulerColor	attribute	LONG		827		Color of ruler f or statistics area - TrendWindowStatisticRulerColor Specifies the color of the ruler for the 
+TrendWindowStatisticRulerStyle	attribute	LONG		827		Ruler for statistics area - TrendWindowStatisticRulerStyle Enables the display of a ruler for defining the sta
+TrendWindowStatisticRulerWidth	attribute	LONG		827		Width of ruler for statistics area - TrendWindowStatisticRulerWidth Defines the width of the ruler for the sta
+TrendWindowVerticalGrid	attribute	BOOLEAN		828		for Y axis - TrendWindowVerticalGrid Enables the display of vertical grid lines.
+TrendWindowVisible	attribute	BOOLEAN		828		Trend window - TimeAxisTrendWindow The list shows all trend windows you created.
+TrendXAxis	attribute	STRING		828		X axis - TrendXAxis Defines the X axis to be used for the trend selected.
+TrendYAxis	attribute	STRING		829		Y axis - T rendYAxis Defines the Y axis to be used for the trend selected.
+Type	property			829		Reads out the object type, e.g.
+TypeAlarmHigh	property			831	ScreenItem Object;Bar	TRUE, when the upper limit value, at which an alarm is triggered, should be evaluated as a percentage.
+TypeAlarmLow	property			832	Bar;ScreenItem Object	TRUE, when the lower limit value, at which an alarm is triggered, should be evaluated as a percentage.
+TypeLimitHigh4	property	BOOLEAN	read/write	832	Bar;ScreenItem Object	TRUE, when the "Reserve 4" upper limit value should be evaluated as a percentage.
+TypeLimitHigh5	property	BOOLEAN	read/write	832	Bar;ScreenItem Object	TRUE, when the "Reserve 5" upper limit value should be evaluated as a percentage.
+TypeLimitLow4	property	BOOLEAN	read/write	833	Bar;ScreenItem Object	TRUE, when the "Reserve 4" lower limit value should be evaluated as a percentage.
+TypeLimitLow5	property	BOOLEAN	read/write	833	Bar;ScreenItem Object	TRUE, when the "Reserve 5" lower limit value should be evaluated as a percentage.
+TypeToleranceHigh	property	BOOLEAN	read/write	833	Bar;ScreenItem Object	TRUE, when the "Tolerance high" lower limit value should be evaluated as a percentage.
+TypeToleranceLow	property	BOOLEAN	read/write	834	Bar;ScreenItem Object	TRUE, when the "Tolerance low" lower limit value should be evaluated as a percentage.
+TypeWarningHigh	property	BOOLEAN	read/write	834	Bar;ScreenItem Object	TRUE, when the "Warning high" lower limit value should be evaluated as a percentage.
+TypeWarningLow	property	BOOLEAN	read/write	834	Bar;ScreenItem Object	TRUE, when the "Warning low" lower limit value should be evaluated as a percentage.
+UnitColor	property	LONG	read/write	835	WinCC Gauge Control;ScreenItem Object	Defines the text color for the names of the unit of measurement.
+UnitFont	property			835	WinCC Gauge Control;ScreenItem Object	Controls the display of the labeling for the unit of measurement.
+UnitText	property			836	WinCC Gauge Control;ScreenItem Object	Defines the text for the unit of measurement.
+UnselBGColor	property	LONG	read/write	836		Defines or returns the background color of entries in the text list object which are not selected.
+UnselTextColor	property	LONG	read/write	837	Text list;ScreenItem Object	Defines or returns the color of the text for entries in the text list object which are not selected.
+UpdateCycle	property			837	Picture Window;ScreenItem Object	Returns the type and frequency of updating the picture window in Runtime.
+UpperLimit	property	BOOLEAN	read/write	837		TRUE, when the "UpperLimitColor" specification is to be used in order to identify the tag values (from a trend
+UpperLimitColor	property	LONG	read/write	838	WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7);ScreenItem Object	Defines the color to be used in order to identify the tag values (from a trend referenced via "Index") which l
+UpperLimitTagName	property			838		This defines the upper limit of the trend range, which is automatically taken from the variable properties con
+UpperLimitValue	property			839	ScreenItem Object;WinCC Online Table Control (before WinCC V7);WinCC Online Trend Control (before WinCC V7);WinCC Function Trend Control (before WinCC V7)	Tag values (from a trend referenced via "Index") which lie above the value defined by "UpperLimitValue" are id
+UseColumnBackColor	attribute	BOOLEAN		839		Use column color / background - UseColumnBackColor Specifies the settings to be activated for the background c
+UseColumnForeColor	attribute	BOOLEAN		840		Use column color / f ont - UseColumnForeColor Defines the active font color settings for the columns.
+UseForeColorDisabled	attribute	BOOLEAN		840		Apply text color for disabled text (UseForeColorDisabled) Prevents taking over of text color for disabled text
+UseHeaderFont	attribute	BOOLEAN		840		UseHeaderFont Specifies whether the font defined in the "HeaderFont" attribute is used for the table header of
+UseMessageColor	attribute	BOOLEAN		841		Show message colors - UseMessageColor Sets the outputs of messages with colors as agreed by handshake.
+UseOnlineTags	property			841		This defines whether or not the variable properties configured in PCS 7 are applied as trend parameters.
+UseRangeSubstitutes	property	BOOLEAN	read/write	841		TRUE, if a separate scaling of the value axis is displayed for the trends of the trend control.
+UserData	attribute			841		User data (UserData) Text field for any user-defined information.
+UserData	attribute	STRING	read/write	842		Contains the value that is to be transferred to the VB script while running a customized menu item or icon.
+UserEditMode	attribute	LONG		842		Edit mode user - UserEditMode Specifies whic h editing options the user has in WinCC UserAdminControl regardin
+UserName	attribute			843	Alarms object (list)	Returns the name of the user who triggered the alarm object.
+UserValue1	property			843	ScreenItem Object;Group Display	Defines or returns a value.
+UserValue3	property			844	Group Display;ScreenItem Object	Defines or returns a value.
+UserValue4	property			844	Group Display;ScreenItem Object	Defines or returns a value.
+UseSelectedTitleColor	attribute			844		Selection color - UseSelectedTitleColor Specifies whether to use a selection color for the headers of selected
+UseSourceBackColors	attribute	BOOLEAN		845		Apply background colors - UseSourceBackColors Sets the background color derived from the control defined in th
+UseSourceForeColors	attribute	BOOLEAN		845		Apply font colors - UseSourceForeColors Sets the font colors derived from the control defined in the "Source" 
+UseTableColor2	attribute	BOOLEAN		846		Row Color 2 - UseTableColor2 Specifies whether to use a second row color for the representation of the table.
+UseTrendNameAsLabel	attribute	BOOLEAN		846		UseTrendNameAsLabel Sets the "TrendName" or "TrendLabel" attribute for labeling the trend in Runtime.
+Value	property			846		Displays the value of the tags at the last read access or the value written or to be written.
+ValueAxisAdd	attribute	STRING		848		New - ValueAxisAdd Creates a new value axis.
+ValueAxisAlign	attribute	LONG		848		Alignment - ValueAxisAlign Specifies the mode of alignment of a selected value axis.
+ValueAxisAutomaticGridSpacing	attribute			848		ValueAxisAutomaticGridSpacing
+ValueAxisAutoPrecisions	attribute	BOOLEAN		849		Decimal places automatic - ValueAxisAutoPrecisions Enables automatic setting of the decimal precision.
+ValueAxisAutoRange	attribute	BOOLEAN		849		Value range automatic - ValueAxisAutoRange Enables automatic calculation of the range of values.
+ValueAxisBarWindow	attribute	STRING		850		Diag ram window - ValueAxisBarWindow Specifies the diagram window in which the selected value axis will be use
+ValueAxisBeginValue	attribute	DOUBLE		850		Value range from - ValueAxisBeginValue Specifies the start value of the value axis selected.
+ValueAxisCoarseGridValue	attribute	DOUBLE		850		ValueAxisCoarseGridValue Spacing between major tick marks of the value axis.
+ValueAxisColor	attribute			850		Value axis color - ValueAxisColor Specifies the color of the time axis.
+ValueAxisCount	attribute	LONG		851		ValueAxisCount Defines the number of value axes configured.
+ValueAxisEndValue	attribute	DOUBLE		851		Value range to - ValueAxisEndValue Specifies the end value of the value axis selected.
+ValueAxisExponentialFormat	attribute	BOOLEAN		851		Exponential notation - ValueAxisExponentialFormat Sets exponential notation for the display of values of a val
+ValueAxisFineGridValue	attribute			851		ValueAxisFineGridValue Spacing between minor tick marks of the value axis.
+ValueAxisInBarColor	attribute	BOOLEAN		852		In diagram color - ValueAxisInBarColor Specifies whether the selected value axis will be displayed in the diag
+ValueAxisIndex	attribute	LONG		852		ValueAxisIndex References a value axis.
+ValueAxisInTrendColor	attribute	BOOLEAN		853		Use tr end color - ValueAxisInTrendColor Sets the trend color for displaying the value axis selected.
+ValueAxisInTrendColor	attribute	BOOLEAN		853		Use trend color - ValueAxisInTrendColor Sets the trend color for displaying the value axis selected.
+ValueAxisLabel	attribute			853		Label - ValueAxisLabel Specifies the label of a value axis selected.
+ValueAxisName	attribute	STRING		854		Object name - ValueAxisName Displays the name of the selected value axis.
+ValueAxisPrecisions	attribute	SHORT		854		Decimal places - ValueAxisPrecisions Specifies the decimal precision for displaying the value axis selected.
+ValueAxisRemove	attribute	STRING		854		Remove - ValueAxisRemove Removes the selected value axis from the list.
+ValueAxisRename	attribute			854		ValueAxisRename Renames a value axis which is referenced by means of "ValueAxisIndex" attribute.
+ValueAxisRepos	attribute	LONG		855		Up/Down - ValueAxisRepos Changes the order of value axes.
+ValueAxisScalingType	attribute	LONG		855		Scaling - ValueAxisScalingType Specifies the scaling mode for a selected value axis.
+ValueAxisTrendWindow	attribute			855		Trend window - ValueAxisTrendWindow Specifies the trend window for displaying the value axis selected.
+ValueAxisVisible	attribute	BOOLEAN		856		Value axes - ValueAxisVisible The list shows all value axes you created.
+ValueColumnAdd	attribute	STRING		856		New - ValueColumnAdd Creates a new value column.
+ValueColumnAlign	attribute			856		Alignment - ValueColumnAlign Defines the mode of alignment of a selected value column.
+ValueColumnAlignment	property			857	WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a pair of columns.
+ValueColumnAutoPrecisions	attribute	BOOLEAN		857		Automatic - ValueColumnAutoPrecisions Enables automatic setting of the decimal precision.
+ValueColumnBackColor	attribute	LONG		858		Background color - ValueColumnBackColor Specifies the background color of the value column selected.
+ValueColumnCaption	attribute	STRING		858		- ValueColumnCaption Defines the label of the value column selected.
+ValueColumnCount	attribute	LONG		858		ValueColumnCount Defines the number of value columns configured.
+ValueColumnExponentialFormat	attribute			858		Exponential notation - ValueColumnExponentialFormat Sets exponential notation for the display of values of a v
+ValueColumnForeColor	attribute	LONG		859		Font color - ValueColumnForeColor Specifies the font color of the value column selected.
+ValueColumnHideText	attribute	BOOLEAN		859		ValueColumnHideText Sets text format for displaying the content of a value column.
+ValueColumnHideTitleText	attribute			859		ValueColumnHideTitleText Sets text format for displaying the value column header.
+ValueColumnIndex	attribute	LONG		860		ValueColumnIndex References a configured value column.
+ValueColumnLength	attribute	LONG		860		Length in characters - ValueColumnLength Specifies the width of a selected value column.
+ValueColumnName	attribute	STRING		860		Object name - ValueColumnName Specifies the name of a selected value column.
+ValueColumnPrecisions	attribute	SHORT		861		Decimal places - V alueColumnPrecisions Specifies the decimal precision for displaying the data of a value col
+ValueColumnProvider	attribute	LONG		861		Data source - ValueColumnProvider Specifies the data source for a selected value column.
+ValueColumnProviderCLSID	attribute	STRING		861		ValueColumnProviderCLSID Indicates the data source of the selected value column.
+ValueColumnRemove	attribute	STRING		862		Remove - ValueColumnRemove Removes the selected value column from the list.
+ValueColumnRename	attribute	STRING		862		ValueColumnRename Renames a value column which is referenced by means of "ValueColumnIndex" attribute.
+ValueColumnRepos	attribute	LONG		862		Up/Down - ValueColumnRepos Changes the sorting order of the value columns.
+ValueColumnSelectTagName	attribute	BOOLEAN		863		ValueColumnSelectTagName Opens a dialog for selecting the tag name for the data source of the value column in 
+ValueColumnShowIcon	attribute	BOOLEAN		863		ValueColumnShowIcon Enables the display of value column contents as icon.
+ValueColumnShowTitleIcon	attribute	BOOLEAN		863		ValueColumnShowTitleIcon Enables display of the value column header as icon.
+ValueColumnSort	attribute	LONG		864		ValueColumnSort Defines the sorting order of the value column referenced in "ValueColumnIndex" .
+ValueColumnSortIndex	attribute	LONG		864		ValueColumnSortIndex Defines the sorting order of the value column referenced in "ValueColumnIndex".
+ValueColumnState	attribute	LONG		864		ValueColumnState Displays the data connection status of a selected value column in Runtime.
+ValueColumnTagName	attribute	STRING		865		Tag name - ValueColumnTagName Displays the name of connected tags.
+ValueColumnTimeColumn	attribute	STRING		865		Time column - ValueColumnTimeColumn Specifies the time column for displaying the value column selected.
+ValueColumnVisible	attribute	BOOLEAN		865		Value columns - ValueColumnVisible The list shows all value columns you created.
+ValueMax	property			865		Defines the value at the end of the scale.
+ValueMin	property			866	WinCC Gauge Control;ScreenItem Object	Defines the value at the start of the scale.
+Variable	property			866	WinCC Online Table Control (before WinCC V7);ScreenItem Object	The "Index" property references a pair of columns.
+VerticalGridLines	attribute			866		Vertical - VerticalGridLines Enables the display of vertical dividers.
+Visible	property	VARIANT_BOOL	read/write	867	ScreenItem Object;Layer Object;HMIRuntime Object	witches an object visible or invisible or issues a corresponding value: • TRUE : Object is visible • FALSE : O
+Warning	property			868	WinCC Gauge Control;ScreenItem Object	Defines the start of the "Warning zone" as a scale value.
+WarningColor	property	LONG	read/write	868	WinCC Gauge Control;ScreenItem Object	Defines the color of the "Warning zone" o the scale.
+WarningHigh	property			868		Defines or returns the upper limit value for "Warning High".
+WarningLow	property			869	Bar;ScreenItem Object	Defines or returns the lower limit value for "Warning Low".
+Width	property			869		Sets or outputs the width of an object in pixels.
+WinCCStyle	attribute			870		Defines the style in which the object is displayed.
+WindowBorder	property			871	Picture Window;Application Window;ScreenItem Object	TRUE, when the window is displayed with borders in Runtime.
+WindowPositionMode	attribute			871		Defines the position and scaling of the picture window on the screen.
+WindowsStyle	attribute			871		Defines whether the object is displayed in the Windows style of WinCC version 6.2.
+WindowsStyle	property	BOOLEAN	read/write	872	Slider;Button;ScreenItem Object	TRUE, when the object complies with the general Windows style (e.g.
+WindowType	property			872	WinCC Alarm Control (before WinCC V7);ScreenItem Object	Defines the use of the message window.
+WithAxes	property	BOOLEAN	read/write	873	WinCC Slider Control;ScreenItem Object	TRUE, when the scale should be displayed.
+WithLabels	property	BOOLEAN	read/write	873	WinCC Slider Control;ScreenItem Object	TRUE, when the scale labels should be displayed.
+XAxisColor	attribute	LONG	read/write	873		Use this attribute to define the color for the common X-axis.
+AxisTrendWindow	attribute	STRING		881		Trend window - X/YAxisTrendWindow Specifies the trend window for a selected axis.
+XAxisCount	attribute	LONG		881		XAxisCount Defines the number of X axes configured.
+XAxisIndex	attribute	LONG		882		X AxisIndex References a configured X axis.
+XAxisRename	attribute	STRING		882		XAxisRename Renames the X axis which is referenced by means of "XAxisIndex" attribute.
+YAxisCount	attribute	LONG		882		YAxisCount Defines the number of Y axes configured.
+YAxisIndex	attribute			882		YAxisIndex References a configured Y axis.
+YAxisRename	attribute	STRING		883		YAxisRename Renames the Y axis which is referenced by means of "YAxisIndex" attribute.
+YellowLightOn	attribute			883	SVG object	Specifies whether the yellow signal lamp lights up.
+ZeroPoint	property			883	ScreenItem Object;Bar	Defines or returns the position of the zero point of the bar graph.
+ZeroPointValue	property			884	Bar;3D Bar;ScreenItem Object	Defines the value of the zero point of the scale indicator.
+Zoom	property			884	Picture Window;Screen Object	Sets the zoom factor within a picture or picture window or reads it out.
+Activate	method			887		Activates the specified picture and picture element, respectively.
+ActivateDynamic	method			888		Dynamically activates a trigger for the defined property and with the defined cycle during runtime.
+Add	method			889		Adds a tag to the list.
+AttachDB	method			891		Executes the "Connect backup" key function of the control.
+CalculateStatistic	method			891		Executes the "Calculate statistics" key function of the OnlineTrendControl and OnlineTableControl.
+ClosePopup	method			892		Closes a popup screen Syntax ClosePopup (PictureWindowName As BSTR) Expression Not required.
+CopyRows	method			893		Executes the "Copy lines" key function of the control.
+Create	method			893	Alarms object (list)	Creates a new Alarm object.
+CreateTagSet	method			894	TagSet Object (List);Tags Object (List)	Creates a new TagSet object.
+CutRows	method			894		Executes the "Cut lines" key function of the UserArchiveControl.
+DeactivateDynamic	method			895		Deactivates the trigger used with the "ActivateDynamic" method for the defined property during runtime.
+DeleteRows	method			895		Executes the "Delete Rows" key function of the UserArchiveControl.
+DetachDB	method			896		Executes the "Disconnect backup" key function of the control.
+Edit	method			896		Executes the "Edit" key function of the OnlineTableControl.
+Export	method			897		Executes the "Export archive" or "Export data" key function of the control.
+GetColumn	method			897		Returns the name or index designated column object of the WinCC UserArchiveControl as type "ICCAxUAColumn".
+GetColumnCollection	method			898		Returns the list of all column objects of the WinCC UserArchiveControl as type "ICCAxCollection".
+GetHitlistColumn	method			900		Returns the name or index designated column object of the hitlist of the WinCC AlarmControl as type "ICCAxMess
+GetHistlistColumnCollection	method			901		Returns the list of all column objects of the WinCC AlarmControl hitlist as type "ICCAxCollection".
+GetMessageBlock	method			902		Returns the name or index designated message block object of the WinCC AlarmControl as type "ICCAxMessageBlock
+GetMessageBlockCollection	method			903		Returns the list of all message block objects of the WinCC AlarmControl as type "ICCAxCollection".
+GetMessageColumn	method			905		Returns the name or index designated column object of the WinCC AlarmControl as type "ICCAxMessageColumn".
+GetMessageColumnCollection	method			906		Returns the list of all column objects of the WinCC AlarmControl as type "ICCAxCollection".
+GetOperatorMessage	method			907		Returns the name or index designated operator message object of the WinCC AlarmControl as type "ICCAxOperatorM
+GetOperatorMessageCollection	method			908		Returns the list of all operator message objects of the WinCC AlarmControl as type "ICCAxCollection".
+GetPaletteColorFromIndex	method			909		Reads the color value that is defined for an index value of the central color palette.
+GetRow	method			910		Returns the row number designated row object of the table-based controls as type "ICCAxDataRow".
+GetRowCollection	method			912		Returns the list of all row objects of the table-based controls type "ICCAxDataRowCollection".
+GetRulerBlock	method			913		Returns the Block object designated as name or index of the WinCC RulerControl as type "ICCAxRulerBlock".
+GetRulerBlockCollection	method			914		Returns the list of all Block objects of the WinCC RulerControl as type "ICCAxCollection".
+GetRulerColumn	method			916		Returns the Column object designated as name or index of the WinCC RulerControl as type "ICCAxRulerColumn".
+GetRulerColumnCollection	method			917		Returns the list of all Column objects of the WinCC RulerControl as type "ICCAxCollection".
+GetRulerData	method			918		Returns the value of the called trend at the ruler position.
+GetSelectedRow	method			919		Returns the selected row object of the table-based controls as type "ICCAxDataRow".
+GetSelectedRows	method			920		Returns the selected row objects of the table-based controls as type "ICCAxDataRow"for multiple selection.
+GetStatisticAreaColumn	method			922		Returns the name or index designated Column object of the WinCC RulerControl statistics area window as type "I
+GetStatisticAreaColumnCollection	method			923		Returns the list of all column objects of the WinCC RulerControl statistics area window as type "ICCAxCollecti
+GetStatisticResultColumn	method			924		Returns the name or index designated Column object of the WinCC RulerControl statistics window as type "ICCAxR
+GetStatisticResultColumnCollection	method			925		Returns the list of all Column objects of the WinCC RulerControl statistics window as type "ICCAxCollection".
+GetStatusbarElement	method			927		Returns the element of the control status bar designated as name or index as type "ICCAxStatusbarElement".
+GetStatusbarElementCollection	method			928		Returns the list of all status bar elements of the control as type "ICCAxCollection".
+GetTimeAxis	method			929		Returns the time axis object designated as name or index of the WinCC OnlineTrendControl as type "ICCAxTimeAxi
+GetTimeAxisCollection	method			930		Returns the list of all time axis objects of the WinCC OnlineTrendControl as type "ICCAxCollection".
+GetTimeColumn	method			933		Returns the time column object designated as name or index of the WinCC OnlineTableControl as type "ICCAxTimeC
+GetTimeColumnCollection	method			934		Returns the list of all time column objects of the WinCC OnlineTableControl as type "ICCAxCollection".
+GetToolbarButton	method			935		Returns the name or index designated toolbar button function of the control as type "ICCAxToolbarButton".
+GetToolbarButtonCollection	method			936		Returns the list of all toolbar button functions of the control as type "ICCAxCollection".
+GetTrend	method			938		Returns the trend object designated as name or index of the WinCC OnlineTrendControl or WinCC FunctionTrendCon
+GetTrendCollection	method			939		Returns the list of all trend objects of the WinCC OnlineTrendControl or WinCC FunctionTrendControl as type "I
+GetTrendWindow	method			940		Returns the trend window object designated as name or index of the WinCC OnlineTrendControl or WinCC FunctionT
+GetTrendWindowCollection	method			942		Returns the list of all trend window objects of the WinCC OnlineTrendControl or WinCC FunctionTrendControl as 
+GetValueAxis	method			943		Returns the value axis object designated as name or index of the WinCC OnlineTrendControl as type "ICCAxValueA
+GetValueAxisCollection	method			944		Returns the list of all value axis objects of the WinCC OnlineTrendControl as type "ICCAxCollection".
+GetValueColumn	method			946		Returns the column object designated as name or index of the WinCC OnlineTableControl as type "ICCAxValueColum
+GetValueColumnCollection	method			947		Returns the list of all value column objects of the WinCC OnlineTableControl as type "ICCAxCollection".
+GetXAxis	method			948		Returns the X axis object designated as name or index of the WinCC FunctionTrendControl as type "ICCAxValueAxi
+GetXAxisCollection	method			950		Returns the list of all X axis objects of the WinCC FunctionTrendControl as type "ICCAxCollection".
+GetYAxis	method			951		Returns the Y axis object designated as name or index of the WinCC FunctionTrendControl as type "ICCAxValueAxi
+GetYAxisCollection	method			953		Returns the list of all Y axis objects of the WinCC FunctionTrendControl of type "ICCAxCollection".
+HideAlarm	method			954		Executes the "Hide messages" key function of the AlarmControl.
+InsertData	method			955		Adds data to the called trend.
+Item	method			956		Retrieves an object from a collection and enables access to it via Index.
+LockAlarm	method			957		Executes the "Lock Alarm" key function of the AlarmControl.
+MoveAxis	method			958		Executes the "Move axis" key function of the OnlineTrendControl and FunctionTrendControl.
+MoveToFirst	method			961		Executes the "First line" key function of the control.
+MoveToFirstLine	method			961		Executes the "First message" key function of the AlarmControl.
+MoveToFirstPage	method			962		Executes the "First page" key function of the AlarmControl.
+MoveToLast	method			962		Executes the "Last data record" key function of the control.
+MoveToLastLine	method			963		Executes the "Last message" key function of the AlarmControl.
+MoveToLastPage	method			963		Executes the "Last page" key function of the AlarmControl.
+MoveToNext	method			964		Executes the "Next data record" key function of the control.
+MoveToNextLine	method			964		Executes the "Next message" key function of the AlarmControl.
+MoveToNextPage	method			964		Executes the "Next page" key function of the AlarmControl.
+MoveToPrevious	method			965		Executes the "Previous data record" key function of the control.
+MoveToPreviousLine	method			965		Executes the "Previous message" key function of the AlarmControl.
+MoveToPreviousPage	method			966		Executes the "Previous page" key function of the AlarmControl.
+NextColumn	method			966		Executes the "Next column" key function of the OnlineTableControl.
+NextTrend	method			967		Executes the "Next curve" key function of the OnlineTrendControl and FunctionTrendControl.
+OneToOneView	method			967		Executes the "Original view" key function of the OnlineTrendControl and FunctionTrendControl.
+OpenScreeninPopup	method			968		for tag object Opens a process picture as a popup screen.
+PasteRows	method			969		Executes the "Paste Rows" key function of the UserArchiveControl.
+PreviousColumn	method			970		Executes the "Previous column" key function of the OnlineTableControl.
+PreviousTrend	method			970		Executes the "Previous curve" key function of the OnlineTrendControl and FunctionTrendControl.
+Print	method			971		Executes the "Print" key function of the control.
+QuitHorn	method			971		Executes the "Acknowledge central signaling devices" key function of the AlarmControl.
+QuitSelected	method			972		Executes the "Single acknowledgment" key function of the AlarmControl.
+QuitVisible	method			972		Executes the "Group acknowledgment" key function of the AlarmControl.
+Read	method			973		Reads out the status of a tag (tag object) shortly after the moment it was called.
+Refresh	method			978		Drawing all visible pictures again.
+Remove	method			979		Removes a tag from the TagSet list.
+RemoveAll	method			984		Deletes all tags from a TagSet list.
+RemoveData	method			985		Deletes the data of the called trend.
+Restore	method			986		of objects Logging, AlarmLogs, DataLogs The method adds swapped archive segments to the Runtime project.
+SelectedStatisticArea	method			991		Executes the "Set statistic area" key function of the OnlineTableControl.
+ServerExport	method			992		Executes the "Export archive" key function of the UserArchiveControl.
+ServerImport	method			992		Executes the "Import archive" key function of the UserArchiveControl.
+SetOperationLock	method			993		Temporarily switches off the operability of a screen window.
+ShowColumnSelection	method			994		Executes the "Select columns" key function of the OnlineTableControl.
+ShowComment	method			994		Executes the "Comments dialog" key function of the AlarmControl.
+ShowDisplayOptionsDialog	method			995		Executes the "Display options dialog" key function of the AlarmControl.
+ShowEmergencyQuitDialog	method			995		Executes the "Emergency acknowledgment" key function of the AlarmControl.
+ShowHelp	method			996		Executes the "Help" key function of the control.
+ShowHideList	method			996		Executes the "List of messages to be hidden" key function of the AlarmControl.
+ShowHitList	method			997		Executes the "Hitlist" key function of the AlarmControl.
+ShowInfoText	method			997		Executes the "Info text dialog" key function of the AlarmControl.
+ShowInsertValueDialog	method			997		Executes the "Create archive value" key function of the OnlineTableControl.
+ShowLockDialog	method			998		Executes the "Lock dialog" key function of the AlarmControl.
+ShowLockList	method			998		Executes the "Lock list" key function of the AlarmControl.
+ShowLongTermArchiveList	method			999		Executes the "Long-term archive list" key function of the AlarmControl.
+ShowMessageList	method			999		Executes the "Message list" key function of the AlarmControl.
+ShowPercentageAxis	method			999		Executes the "Relative axis" key function of the OnlineTrendControl.
+ShowPropertyDialog	method			1000		Executes the "Configuration dialog" key function of the control.
+ShowSelectArchive	method			1000		Executes the "Select data connection" key function of the UserArchiveControl.
+ShowSelection	method			1001		Executes the "Selection dialog" key function of the UserArchiveControl.
+ShowSelectTimeBase	method			1001		Executes the "Time base dialog" key function of the UserArchiveControl.
+ShowSelectionDialog	method			1002		Executes the "Selection dialog" key function of the AlarmControl.
+ShowShortTermArchiveList	method			1002		Executes the "Short-term archive list" key function of the AlarmControl.
+ShowSort	method			1002		Executes the "Sort dialog" key function of the UserArchiveControl.
+ShowSortDialog	method			1003		Executes the "Sort dialog" key function of the AlarmControl.
+ShowSystemOverlay	method			1003		Hides or shows the Runtime system dialog.
+ShowTagSelection	method			1004		Executes the "Select data connection" key function of the control.
+ShowTimebaseDialog	method			1005		Executes the "Time base dialog" key function of the AlarmControl.
+ShowTimeSelection	method			1005		Executes the "Select time range" key function of the control.
+ShowTrendSelection	method			1006		Executes the "Select trends" key function of the OnlineTrendControl and FunctionTrendControl.
+StartStopUpdate	method			1006		Executes the "Start" or "Stop" key function of the control.
+Stop	method			1007	HMIRuntime Object	Terminates WinCC Runtime.
+Trace	method			1007		Displays messages in the diagnostics window.
+UnhideAlarm	method			1008		Executes the "Unhide alarm" key function of the AlarmControl.
+UnlockAlarm	method			1008		Executes the "Unlock alarm" key function of the AlarmControl.
+Write	method			1010		Writes a value synchronously or asynchronously in a tag.
+WriteTags	method			1015		Executes the "Write tags" key function of the UserArchiveControl.
+ZoomInOutTime	method			1016		Executes the "Zoom time axis +/-" key function of the OnlineTrendControl.
+ZoomInOutX	method			1017		Executes the "Zoom X axis +/-" key function of the FunctionTrendControl.

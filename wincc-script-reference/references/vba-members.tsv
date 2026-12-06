@@ -1,0 +1,793 @@
+name	kind	qualifier	page	section	syntax	type	access	vba_name	objects	examples	summary
+Activated	event		2225	events	Document_Activated(CancelForwarding As Boolean)					VBA76	Occurs when a picture is activated in the Graphics Designer.
+BeforeClose	event		2226	events	Document_BeforeClose(Cancel As Boolean, CancelForwarding As Boolean)					VBA77	Occurs immediately before a picture is closed.
+BeforeDocumentClose	event		2227	events	objGDApplication_BeforeDocumentClose(Document As HMIDocument, Cancel As Boolean)					VBA78	Occurs immediately before the picture is closed.
+BeforeDocumentSave	event		2228	events	objGDApplication_BeforeDocumentSave(Document As HMIDocument, Cancel As Boolean)					VBA79	Occurs immediately before the picture is saved.
+BeforeHMIObjectDelete	event		2229	events	BeforeHMIObjectDelete(ByVal HMIObject As IHMIObject, Cancel As Boolean, CancelForwarding As Boolean)					VBA80	Occurs immediately before an object in a picture is deleted.
+BeforeLibraryFolderDelete	event		2230	events	objGDApplication_BeforeLibraryFolderDelete(LibObject As HMIFolderItem, Cancel As Boolean)					VBA81	Occurs immediately before a folder in the components library is deleted.
+BeforeLibraryObjectDelete	event		2232	events	objGDApplication_BeforeLibraryObjectDelete(LibObject As HMIFolderItem, Cancel As Boolean)					VBA82	Occurs immediately before an object in the components library is deleted.
+BeforeQuit	event		2233	events	objGDApplication_BeforeQuit(Cancel As Boolean)					VBA83	Occurs immediately before the Graphics Designer is closed.
+BeforeSave	event		2234	events	Document_BeforeSave(Cancel As Boolean, CancelForwarding As Boolean)					VBA84	Occurs immediately before a picture is saved.
+BeforeVisibleFalse	event		2235	events	Document_BeforeVisibleFalse(Cancel As Boolean, CancelForwarding As Boolean)						Occurs immediately before the Graphics Designer application is set from Visible to Invisible.
+ConnectionEvent	event		2236	events	ConnectionEvent(eConnEventType, HMIConnector, HMIConnectedObject, CancelProcess, CancelForwarding)						Occurs when two objects are connected via the connector.
+DataLanguageChanged	event		2236	events	objGDApplication_DataLanguageChanged(lCID As Long)					VBA87	Occurs when the project language has been changed.
+DesktopLanguageChanged	event		2238	events	objGDApplication_DesktopLanguageChanged(lCID As Long)					VBA88	Occurs when the user interface language has been changed.
+DocumentActivated	event		2239	events	objGDApplication_DocumentActivated(Document As HMIDocument)					VBA89	Occurs when a picture is activated in the Graphics Designer.
+DocumentCreated	event		2240	events	objGDApplication_DocumentCreated(Document As HMIDocument)					VBA90	Occurs when a new picture has been created in the Graphics Designer.
+DocumentOpened	event		2241	events	objGDApplication_DocumentOpened(Document As HMIDocument)					VBA91	Occurs when a picture has been opened.
+DocumentSaved	event		2242	events	objGDApplication_DocumentSaved(Document As HMIDocument)					VBA92	Occurs when a picture has been saved in the Graphics Designer.
+DocumentPropertyChanged	event		2244	events	Document_DocumentPropertyChanged(ByVal Property As IHMIProperty, CancelForwarding As Boolean)					VBA93	Occurs when a picture property is changed.
+HMIObjectAdded	event		2245	events	Document_HMIObjectAdded(ByVal HMIObject As IHMIObject, CancelForwarding As Boolean)					VBA94	Occurs when an object is added.
+HMIObjectMoved	event		2246	events	Document_HMIObjectMoved(ByVal HMIObject As IHMIObject, CancelForwarding As Boolean)					VBA95	Occurs when an object is moved.
+HMIObjectPropertyChanged	event		2247	events	Document_HMIObjectPropertyChanged(ByVal Property As IHMIProperty, CancelForwarding As Boolean)					VBA96	Occurs when an object property is changed.
+HMIObjectResized	event		2248	events	Document_HMIObjectResized(ByVal HMIObject As IHMIObject, CancelForwarding As Boolean)					VBA97	Occurs when the size of an object is changed.
+LibraryFolderRenamed	event		2249	events	objGDApplication_LibraryFolderRenamed(LibObject As HMIFolderItem, OldName As String)					VBA98	Occurs when a folder in the components library has been renamed.
+LibraryObjectRenamed	event		2250	events	objGDApplication_LibraryObjectRenamed(LibObject As HMIFolderItem, OldName As String)					VBA99	Occurs when an object in the components library has been renamed.
+LibraryObjectAdded	event		2251	events	HMIObjectPropertyChanged(ByVal Property As IHMIProperty, CancelForwarding As Boolean)					VBA100	Occurs when an object has been added to the components library.
+MenuItemClicked	event		2252	events	<Name>_MenuItemClicked(ByVal MenuItem As IHMIMenuItem)					VBA101	Occurs when an entry in a user-defined menu is clicked.
+NewLibraryFolder	event		2254	events	objGDApplication_NewLibraryFolder(LibObject As HMIFolderItem)					VBA102	Occurs when a folder has been created in the components library.
+NewLibraryObject	event		2255	events	objGDApplication_NewLibraryObject(LibObject As HMIFolderItem)					VBA103	Occurs when an object has been created in the components library.
+Opened	event		2256	events	Document_Opened(CancelForwarding As Boolean)					VBA104	Occurs when a picture is opened.
+Saved	event		2257	events	Document_Saved(CancelForwarding As Boolean)					VBA105	Occurs after a picture has been saved.
+SelectionChanged	event		2257	events	Document_SelectionChanged(CancelForwarding As Boolean)					VBA106	Occurs when the selection has been changed.
+Started	event		2258	events	objGDApplication_Started()					VBA107	Occurs when the Graphics Designer has been started.
+ToolbarItemClicked	event		2260	events	Document_ToolbarItemClicked(ByVal ToolbarItem As IHMIToolbarItem)					VBA108	Occurs when an icon in a user-defined toolbar has been clicked 说明 This e vent is both application-specific and
+ViewCreated	event		2261	events	Document_ViewCreated(ByVal pView As IHMIView, CancelForwarding As Boolean)					VBA109	Occurs when a copy of a picture has been created.
+WindowStateChange	event		2262	events	objGDApplication_WindowStateChanged()					VBA110	Occurs when the window size is changed (e.g.
+Activate	method		2263	methods	Expression.Activate()				View;Application	VBA111	Activates the specified object.
+Add	method		2264	methods							Adds another element to a listing.
+Add	method	AnalogResultInfos Listing	2265	methods	Expression.Add(RangeTo, ResultValue)				AnalogResultInfos	VBA112	Adds a new, analog value range in the Dynamic dialog.
+Add	method	AnimationNodes listing	2267	methods	Expression.Add(Name)					VBA929	Creates a new animation of a picture object.
+Add	method	CustomToolbars Listing	2268	methods	Expression.Add(Key)				Toolbars	VBA115	Creates a new, user-defined toolbar.
+Add	method	Documents Listing	2270	methods	Expression.Add [HMIOpenDocumentType]				Documents	VBA113	Creates a new picture in the Graphics Designer Expression Necessary.
+Add	method	GroupedObjects Listing	2271	methods	Expression.Add(Index)				GroupedObjects	VBA114	Adds an existing object to the specified group object.
+Add	method	Ranges Listing	2273	methods	Expression.Add(Value)					VBA931	Creates a new range in an animation of a picture object.
+Add	method	TagTriggers Listing	2274	methods	Expression.Add(VarName, Type)				VariableTriggers	VBA69	Creates a new tag trigger.
+Add	method	Views Listing	2275	methods	Expression.Add()				Views	VBA117	Creates a copy of the specified picture.
+AddProperties	method		2276	methods	Expression.AddProperties(Names)					VBA940	Adds several properties to the animation of a picture object.
+AddProperty	method		2277	methods	Expression.AddProperty(Name)					VBA939	Adds a property to the animation of a picture object.
+AddAction	method		2278	methods	Expression.Method(HMIActionCreationType)				Event;Actions	VBA118	Configures an action on an object or property.
+AddActiveXControl	method		2279	methods	Expression.AddActiveXControl("ObjectName", "ProgID")				HMIObjects;ActiveXControl	VBA119	Adds a new ActiveXControl object to the "HMIObjects" listing.
+AddDotNetControl	method		2282	methods	Expression.AddDotNetControl(ObjectName, ControlType, InGAC, AssemblyInfo)					VBA851	Adds a new ".Net-Control" object to the "HMIObjects" listing.
+AddFolder	method		2283	methods	Expression.AddFolder(DefaultName)				SymbolLibrary;FolderItems	VBA120	Creates a new folder in the components library.
+AddFromClipboard	method		2284	methods	Expression.AddFromClipboard(DefaultName)				FolderItems;SymbolLibrary	VBA121	Copies an object from the clipboard to a folder of the component library.
+AddHMIObject	method		2286	methods	Expression.AddHMIObject("ObjectName", "ProgID")				TextList;StatusDisplay;StaticText;RoundRectangle;RoundButton;Rectangle;PolyLine;PictureWindow;OptionGroup;HMIObjects	VBA122	Adds a new standard, smart or Windows object to the "HMIObjects" listing.
+AddItem	method		2288	methods	Expression.Folder.AddItem "DefaultName", pHMIObject				FolderItems;SymbolLibrary	VBA123	Copies an object from the specified picture into a folder in the Components Library.
+AddOLEObject	method		2289	methods	Expression.AddOLEObject(ObjectName, ServerName, [CreationType], [UseSymbol])				HMIObjects	VBA124,VBA805,VBA806	Adds a new OLE Element to the "HMIObjects" listing.
+AddWPFControl	method		2292	methods	Expression.AddWPFControl(ObjectName, ControlType, InGAC, AssemblyInfo)					VBA852	Adds a new "WPF-Control" object to the "HMIObjects" listing.
+AlignBottom	method		2293	methods	Expression.AlignBottom()					VBA125	Aligns the objects selected in the specified picture with In so doing the alignment is oriented on the first o
+AlignLeft	method		2294	methods	Expression.AlignLeft()					VBA126	Left-justifies the objects selected in the specified picture.
+AlignRight	method		2295	methods	Expression.AlignRight()					VBA127	Right-justifies the objects selected in the specified picture.
+AlignTop	method		2297	methods	Expression.AlignTop()					VBA128	Aligns the objects selected in the specified picture with In so doing the alignment is oriented on the first o
+ArrangeMinimizedWindows	method		2298	methods	Expression.ArrangeMinimizedWindows()				Application	VBA129	Arranges all minimized pictures on the lower margin of the Graphics Designer.
+BackwardOneLevel	method		2299	methods	Expression.BackwardOneLevel()					VBA173	Moves the selected objects one level backward within their current layer.
+BringToFront	method		2300	methods	Expression.BringToFront()					VBA198	Brings the selected objects right to the front within their current layer.
+CascadeWindows	method		2301	methods	Expression.Methode(Parameter)				Application	VBA130	Arranges all open pictures in the Graphics Designer in a cascade (i.e.
+CenterHorizontally	method		2302	methods	Expression.CenterHorizontally()					VBA131	Using this method, the objects selected in the specified picture are centered horizontally.
+CenterVertically	method		2303	methods	Expression.CenterVertically()					VBA132	Using this method, the objects selected in the specified picture are centered vertically.
+CheckSyntax	method		2304	methods	Expression.CheckSyntax(CheckOK, Error)				DynamicDialog	VBA941	Checks whether the syntax of the specified C or VB script is correct.
+Close	method		2306	methods					Document;Documents	VBA134,VBA135	Closes the specified picture and removes it from the document listing.
+CloseAll	method		2307	methods	Expression.CloseAll()				Documents	VBA136	Closes all the pictures opened in the Graphics Designer and removes them from the documents listing.
+ConvertToScript	method		2308	methods	Expression.ConvertToScript()					VBA137	Converts the specified Dynamic dialog into a C script.
+ConvertToVBScript	method		2309	methods	Expression.ConvertToVBScript()					VBA908	Converts the specified Dynamic dialog into a VB script.
+ConvertWM	method		2311	methods							Is used internally for PowerCC.
+CopySelection	method		2311	methods	Expression.CopySelection()					VBA138	Copies all objects selected in the picture to the clipboard.
+CopyToClipboard	method		2313	methods	Expression.CopyToClipboard()				SymbolLibrary;FolderItem	VBA139	Copies an object from a folder in the Components Library to the clipboard.
+CreateCustomizedObject	method		2314	methods	Expression.CreateCustomizedObject()				CustomizedObject	VBA140	Creates a customized object from the objects selected in the specified picture.
+CreateDynamicDialog	method		2315	methods	Expression.CreateDynamicDialog([Code as String],iResultType as Long)					VBA820	Dynamizing properties of pictures and objects depending on specific value ranges or variable statuses.
+CreateDynamic	method		2317	methods	Expression.CreateDynamic(DynamicType, [SourceCode])				Property	VBA141	Makes the specified property dynamic.
+CreateGroup	method		2318	methods	Expression.CreateGroup()				Group	VBA142	Creates a group object from the objects selected in the specified picture.
+Delete	method		2320	methods	Expression.Delete()				FolderItem;HMIObject;LanguageText;Menu;MenuItem;ToolbarItem;VariableTrigger;View	VBA143,VBA949,VBA950	Deletes the specified object and removes it from the listing.
+DeleteAll	method		2322	methods	Expression.DeleteAll()					VBA145	Deletes all selected objects in the specified picture and removes them from the "Selection" and "HMIObjects" l
+DeleteDynamic	method		2323	methods	Expression.DeleteDynamic				Property	VBA146	Removes the dynamic characteristic from the specified property.
+DeleteProperty	method		2324	methods	Expression.DeleteProperty(PropName)					VBA951	Deletes the property of an animation of a picture object.
+DeselectAll	method		2325	methods	Expression.DeselectAll()					VBA147	Deselects all selected objects in the specified picture and removes them from the Selection listing.
+Destroy	method		2326	methods	Expression.Destroy()				CustomizedObject		Ungroups the specified customized object.
+DuplicateSelection	method		2327	methods	Expression.DuplicateSelection()				HMIObjects	VBA149	Duplicates the objects selected in the specified picture.
+EvenlySpaceHorizontally	method		2329	methods	Expression.EvenlySpaceHorizontally()					VBA150	Using this method, the objects selected in the specified picture are spaced horizontally at an even distance f
+EvenlySpaceVertically	method		2330	methods	Expression.EvenlySpaceVertically()					VBA151	Using this method, the objects selected in the specified picture are spaced vertically at an even distance fro
+Export	method		2332	methods	Expression.Export(Type, Path)				View;Document	VBA152	Saves the specified picture as an EMF file.
+Find	method		2333	methods	Expression.Find([ObjectType], [ObjectName], [PropertyName])				Property;HMIObjects	VBA153	Searches for objects in the specified picture and returns the search result as a collection object.
+FindByDisplayName	method		2335	methods	Expression.FindByDisplayName(DisplayName)				FolderItem	VBA154	Searches the entire Components Library for the specified object.
+FireConnectionEvents	method		2336	methods							Is used internally by the Graphics Designer.
+FlipHorizontally	method		2337	methods	Expression.FlipHorizontally()					VBA155	Mirrors the selected objects in the specified picture along the horizontal midline.
+FlipVertically	method		2338	methods	Expression.FlipVertically()					VBA156	Mirrors the selected objects in the specified picture along the vertical midline.
+ForwardOneLevel	method		2339	methods	Expression.ForwardOneLevel()					VBA174	Moves the selected objects one level forward within their current layer.
+GetAnimatedPropertyName	method		2341	methods	Expression.GetAnimationPropertyName(Index)					VBA942	Returns the name of the property of an animation as String.
+GetDeclutterObjectSize	method		2342	methods	Expression.GetDeclutterObjectSize(Min, Max)					VBA848	Reads the limits displaying and hiding objects (decluttering) in the specified picture.
+GetItemByPath	method		2343	methods	Expression.GetItemByPath(PathName)				SymbolLibrary;FolderItem	VBA157	Returns a FolderItem object (folder or object) located on the specified internal access path in the Components
+GetPropertyValue	method		2344	methods	Expression.GetPropertyValue(RangeValue, PropName)					VBA942	Returns the value of the property for a range of an animation as variant.
+GetPropertyValueForQualityCode	method		2346	methods	Expression.GetPropertyValueForQualityCode(QualityCode, PropName)					VBA943	Returns the value of the property for a quality code of an animation as variant.
+InsertFromMenuItem	method		2347	methods	Expression.InsertFromMenuItem(Position, Key, pMenuItem, DefaultToolTipText)				ToolbarItems	VBA158	Inserts into an existing, user-defined toolbar a new icon that references an existing menu entry in a user-def
+InsertMenu	method		2350	methods	Expression.InsertMenu(Position, Key, DefaultLabel)				Menus	VBA159	Creates a new, user-defined menu.
+InsertMenuItem	method		2352	methods	Expression.InsertMenuItem(Position, Key, DefaultLabel)				MenuItems;MenuItem	VBA160	Inserts a new entry in a user-defined menu.
+InsertSeparator	method		2354	methods	Expression.InsertSeparator(Position, Key)				ToolbarItems;MenuItems	VBA161	Inserts a dividing line in a user-defined menu or user-defined toolbar.
+InsertSubmenu	method		2355	methods	Expression.InsertSubmenu(Position, Key, DefaultLabel)				MenuItem	VBA162	Inserts a submenu into an existing user-defined menu.
+InsertToolbarItem	method		2357	methods	Expression.InsertToolbarItem(Position, Key, DefaultToolTipText)				ToolbarItems	VBA163	Inserts a new icon in an existing user-defined toolbar.
+IsCSLayerVisible	method		2359	methods	Expression.IsCSLayerVisible(Index)				Document	VBA164	Returns TRUE if the specified CS layer is visible.
+IsRTLayerVisible	method		2360	methods	Expression.IsRTLayerVisible(Index)					VBA165	Returns TRUE if the specified RT layer is visible.
+Item	method		2361	methods	Expression.Item(Index)				VariableStateValues;Views;VariableTriggers;ToolbarItems;Toolbars;SymbolLibraries;Properties;HMIObjects;HMIDefaultObjects;MenuItems	VBA166,VBA167	Returns an element from a listing.
+ItemByLcid	method		2364	methods	Expression.ItemByLcid(LangID)				LanguageFonts	VBA168	Selects the language for which you wish to enter the font settings.
+LoadDefaultConfig	method		2365	methods	Expression.LoadDefaultConfig(FileName)					VBA169	Loads the file in which the default settings for objects are saved.
+MoveOneLayerDown	method		2366	methods	Expression.MoveOneLayerDown()					VBA170	Moves the selected object in the specified picture into the next lowest layer.
+MoveOneLayerUp	method		2367	methods	Expression.MoveOneLayerUp()					VBA171	Moves the selected object in the specified picture into the next highest layer.
+MoveSelection	method		2369	methods	Expression.MoveSelection(PosX, PosY)				Document	VBA172	Moves one or more objects selected in the picture by the specified coordinates.
+Open	method		2371	methods	Expression.Open(FileName, [HMIOpenDocumentType])				Documents	VBA175	Opens an existing picture in the Graphics Designer and adds it to the documents listing.
+PasteClipboard	method		2372	methods	Expression.PasteClipboard()				Document	VBA176	Pastes the content of the clipboard into the specified picture.
+PrintDocument	method		2373	methods	Expression.PrintDocument()				View	VBA177	Prints the specified copy of the picture using the current printer settings.
+PrintProjectDocumentation	method		2374	methods	Expression.PrintProjectDocumentation()					VBA178	Prints out the project documentation for the current picture complete with all the objects it contains and the
+Remove	method		2375	methods	Expression.Remove(Index)				GroupedObjects	VBA179	Removes an object from a selection of objects or from a group object.
+Rotate	method		2378	methods	Expression.Rotate()					VBA180	Rotates the object selected in the specified picture by 90° clockwise.
+SameHeight	method		2379	methods	Expression.SameHeight()					VBA181	Sets the "Height" property for all selected objects in the specified picture to the smallest available value.
+SameWidth	method		2382	methods	Expression.SameWidth()					VBA182	Sets the "Width" property for all selected objects in the specified picture to the smallest available value.
+SameWidthAndHeight	method		2384	methods	Expression.SameWidthAndHeight()					VBA183	Sets the "Height" and "Width" properties for all selected objects in the specified picture to the smallest ava
+Save	method		2386	methods	Expression.Save()				Document	VBA184	Saves the specified picture under its current name.
+SaveAll	method		2386	methods	Expression.SaveAll()				Documents	VBA185	Saves all the open pictures in the Graphics Designer under their current names.
+SaveAs	method		2387	methods	Expression.SaveAs(FileName)				Document	VBA186	Saves the specified picture under a new name.
+SaveDefaultConfig	method		2388	methods	Expression.SaveDefaultConfig(FileName)					VBA187	Saves the default settings for objects to a PDD file.
+SelectAll	method		2389	methods	Expression.SelectAll()					VBA188	Selects all the objects in the specified picture and adds them to the selection listing.
+SendToBack	method		2391	methods	Expression.SendToBack()					VBA197	Sends the selected objects right to the back within their current layer.
+SetCSLayerVisible	method		2392	methods	Expression.SetCSLayerVisible(Index, Val)				Document	VBA189	Shows or hides the specified CS layer.
+SetOpenContext	method		2393	methods	Expression.SetOpenContext (Password)					VBA853	The SetOpenContext method sets the password.
+SetDeclutterObjectSize	method		2394	methods	Expression.SetDeclutterObjectSize(Min, Max)				Document	VBA190	Specifies the size area for fading in and out of objects in the specified picture.
+SetPropertyValue	method		2396	methods	Expression.SetPropertyValue(PropName, RangeValue, PropValue)					VBA944	Specifies the value of the property for a range of an animation.
+SetPropertyValueForQualityCode	method		2397	methods	Expression.SetPropertyValueForQualityCode(QualityCode, PropName, PropValue)					VBA945	Specifies the value of a property for a quality code of an animation.
+SetPropertyValuesForProperty	method		2398	methods	Expression.SetPropertyValuesForProperty(PropName, PropValues)					VBA946	Specifies the values of an individual property for all ranges of an animation.
+SetPropertyValuesForQualityCode	method		2399	methods	Expression.SetPropertyValuesForQualityCode(QualityCode, PropValue)					VBA947	Specifies the values of an individual quality code for all properties of an animation.
+SetPropertyValuesForRange	method		2401	methods	Expression.SetPropertyValuesForRange(RangeValue, PropValues)					VBA948	Specifies the values of an individual range for all properties of an animation.
+SetRTLayerVisible	method		2402	methods	Expression.SetRTLayerVisible(Index, Val)				Document	VBA191	Shows or hides the specified RT layer.
+ShowPropertiesDialog	method		2403	methods	Expression.ShowPropertiesDialog()					VBA192	Opens the "Object Properties" dialog.
+ShowSymbolLibraryDialog	method		2404	methods	Expression.ShowSymbolLibraryDialog()				Application	VBA193	Opens the Components Library.
+ShowTagDialog	method		2405	methods	Expression.ShowTagDialog()					VBA194	Opens the "Tags" dialog.
+TileWindowsHorizontally	method		2406	methods	Expression.Methode()				Application	VBA195	Arranges all open pictures in the Graphics Designer so that they are tiled horizontally.
+TileWindowsVertically	method		2407	methods	Expression.Methode()					VBA196	Arranges all open pictures in the Graphics Designer so that they are tiled vertically.
+TransformDisplayCoordinate	method		2407	methods							Is used internally for PowerCC.
+TransformPixelCoordinate	method		2408	methods							Is used internally for PowerCC.
+Ungroup	method		2408	methods	Expression.Ungroup(Parameter)				Group	VBA199	Ungroups a group object.
+3DBarGraph	object		2410	objects				HMI3DBarGraph			Represents the "3D Bar" object.
+Actions	listing		2415	objects				HMIActions		VBA203	Displays a listing of the actions that are configur ed on an event.
+ActiveXControl	object		2417	objects				HMIActiveX control			Represents the ActiveX control object.
+AdvancedAnalogDisplay	object		2419	objects				HMIAdvancedAnalogDisplay			Represents the "Analog Display (Advanced)" object.
+AdvancedStateDisplay	object		2423	objects				HMIAdvancedStateDisplay			Represents the "State Display (Advanced)" object.
+AnalogResultInfo	object		2426	objects				HMIAnalogResultInfo			Displays an analog value range and associated property value in the Dynamic dialog.
+AnalogResultInfos	listing		2427	objects				HMIAnalogResultInfos		VBA206,VBA207	A listing of AnalogResultInfo objects that contain all the analog value ranges and the associated property val
+AnimationDynamic	object		2429	objects				HMIAnimation			Represents the "Animation" dynamization of a picture object.
+AnimationNode	object		2430	objects				HMIPropertyAnimationNode			Represents an animation of a picture object.
+AnimationNodes	object		2431	objects				HMIPropertyAnimationNodes			A list of AnimationNode objects that represents all the animations of a picture object.
+Application	object		2432	objects				HMIApplication		VBA208	Represents the Graphics Designer editor.
+ApplicationWindow	object		2434	objects				HMIApplicationWindow		VBA209,VBA210,VBA211	Represents the "Application Window" object.
+BarGraph	object		2437	objects				HMIBarGraph			Represents the "Bar" object.
+BinaryResultInfo	object		2442	objects				HMIBinaryResultInfo		VBA215	Displays both the binary (boolean) value ranges and the associated property values in the Dynamic dialog.
+BitResultInfo	object		2443	objects				HMIBitResultInfo		VBA216	Displays both the value ranges for bit set/not set and the associated property values in the Dynamic dialog.
+Button	object		2445	objects				HMIButton			Represents the "Button" object.
+CheckBox	object		2449	objects				HMICheckBox			Represents the "Check Box" object.
+Circle	object		2453	objects				HMICircle		VBA223,VBA224,VBA225	Represents the "Circle" object.
+CircularArc	object		2456	objects				HMICircularArc		VBA226,VBA227,VBA228	Represents the "Circular Arc" object.
+Collection	object		2459	objects							Allows access to a listing of objects of the same type, for example, "Documents" objects.
+ComboBox	object		2460	objects				HMIComboBox		VBA822,VBA850,VBA824	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV &RPER%R[ +0,2EMHFWV Represents the "ComboBox" object.
+ConnectionPoints	listing		2463	objects				HMIConnectionPoints			The listing returns the number of points to which the connector can be appended in the specified object.
+CustomizedObject	object		2466	objects				HMICustomizedObject			Represents the object called "Customized Object".
+DataLanguage	object		2469	objects				HMIDataLanguage		VBA232	Represents the installed project language, which is identified b y its name and language identifier.
+DataLanguages	listing		2470	objects				HMIDataLanguages		VBA233	A listing of the DataLanguage objects that represent all the installed project languages.
+DataSetObj	object		2472	objects				HMIDataSetObj			The "DataSetObj" object serves as a container for the internal storage of data of the user objects or faceplat
+DestLink	object		2473	objects				HMIDestLink		VBA234	Represents the destination for a direct connection.
+DirectConnection	object		2475	objects				HMIDirectConnection		VBA235	Represents a direct connection.
+Document	object		2477	objects				HMIDocument		VBA236,VBA812,VBA237	Displays a picture in Graphics Designer.
+Documents	listing		2481	objects				HMIDocuments		VBA238,VBA239	说明 Use t he "ActiveDocument" property if you wish to refer to the active picture.
+DotNetControl	object		2483	objects				HMIDotNetControl			Represents the "DotNetControl" object.
+DynamicDialog	object		2484	objects				HMIDynamicDialog		VBA240	Represents the Dynamic dialog.
+Ellipse	object		2486	objects				HMIEllipse		VBA241,VBA242,VBA243	Represents the "Ellipse" object.
+EllipseArc	object		2489	objects				HMIEllipseArc		VBA244,VBA245,VBA246,VBA247	Represents the "Ellipse Arc" object.
+EllipseSegment	object		2492	objects				HMIEllipseSegment		VBA248,VBA249,VBA250	Represents the "Ellipse Segment" object.
+Event	object		2496	objects				HMIEvent		VBA251	Represents an event that triggers one or more actions in Runtime (e.g.
+Events	listing		2497	objects				HMIEvents		VBA252	A listing of the Event objects that represent all the events configur ed onto an object.
+ExternalShapeInfo	object		2499	objects							Is used for internal purposes in Graphics Designer.
+FaceplateObject	object		2499	objects				HMIFaceplateObject		VBA826,VBA827,VBA828	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV )DFHSODWH2EMHFW +0,2EMHFWV Represents the "faceplate instance" ob
+FaceplateObjects	object		2501	objects				HMIFaceplateObjects			A listing of the HMIFaceplateObject objects that represent all faceplate objects in the picture.
+FaceplateProperty	object		2502	objects							Represents the property of a faceplate object.
+FolderItem	object		2503	objects				HMIFolderItem			Represents a folder or an object in the component library.
+FolderItems	listing		2505	objects				HMIFolderItems		VBA255,VBA256	A listing of the FolderItem objects that represent all the folders and objects in the Components Library.
+GraphicObject	object		2506	objects				HMIGraphicObject		VBA257,VBA258,VBA259	Represents the object called "Graphic Object".
+Group	object		2510	objects				HMIGroup		VBA260,VBA261	Represents the object called "Group Object".
+GroupDisplay	object		2512	objects				HMIGroupDisplay		VBA262,VBA263,VBA264	Represents the "Group Display" object.
+GroupedObjects	listing		2516	objects				HMIGroupedObjects		VBA265,VBA266	A listing of the HMIObject objects that represent all the objects in the group object.
+HMIDefaultObjects	listing		2517	objects				HMIDefaultObjects		VBA267	A listing of the following HMIObject objects: Object VBA object name Line HMILine Polygon HMIPolygon Polyline 
+HMIObject	object		2521	objects				HMIObject		VBA268,VBA269	Represents an object from the Object Palette of the Graphics Designer.
+HMIObjects	listing		2523	objects				HMIObjects		VBA270,VBA271,VBA272	A listing of the HMIObject objects that represent all the objects in the picture.
+IOField	object		2526	objects				HMIIOField		VBA273,VBA274,VBA275,VBA276	Represents the "I/O Field" object.
+LanguageFont	object		2530	objects				HMILanguageFont		VBA277	Contains the font settings for the project language.
+LanguageFonts	listing		2532	objects				HMILanguageFonts		VBA278,VBA279	A listing of the LanguageFont objects that represent all the language-dependent fonts in an object.
+LanguageText	object		2534	objects				HMILanguageText		VBA280	Contains the multilingual labels for an object.
+LanguageTexts	listing		2535	objects				HMILanguageTexts		VBA281	A listing of the LanguageText objects that represent all the multilingual texts in an object.
+Layer	object		2537	objects				HMILayer		VBA282	Represents one of the 32 layers that are available in the picture.
+Layers	listing		2538	objects				HMILayer		VBA283	A listing of the Layer objects that represent the 32 layers in the picture.
+Line	object		2540	objects				HMILine		VBA285,VBA286,VBA287	Represents the "Line" object.
+ListBox	object		2543	objects				HMIListBox		VBA829,VBA830,VBA831	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV /LVW%R[ +0,2EMHFWV Represents the "ListBox" object.
+Menu	object		2546	objects				HMIMenu		VBA288,VBA289	Represents the "User Defined Menu" object.
+Menus	listing		2548	objects				HMIMenus		VBA290,VBA291,VBA292	A listing of the Menu objects that represent all the user -defined menus in the Graphics Designer.
+MenuItem	object		2550	objects				HMIMenuItem		VBA293,VBA294	Represents a menu entry for a user -defined menu in the Graphics Designer.
+MenuItems	listing		2552	objects						VBA295,VBA296	A listing of the MenuItem objects that represent all the entries in a user -defined menu.
+MultiLineEdit	object		2554	objects				HMIMultiLineEdit		VBA832,VBA833,VBA834	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV 0XOWL/LQH(GLW +0,2EMHFWV Represents the "MultiLineEdit" object.
+ObjConnection	object		2557	objects				HMIObjConnection		VBA297	Represents the "Connector" object.
+OLEObject	object		2561	objects				HMIOLEObject		VBA298,VBA299,VBA300	Represents the object called "OLE Element".
+OptionGroup	object		2564	objects				HMIOptionGroup		VBA301,VBA302,VBA303	Represents the "Radio Box" object.
+PictureWindow	object		2568	objects				HMIPictureWindow		VBA304,VBA305,VBA306	Represents the "Picture Window" object.
+PieSegment	object		2572	objects				HMIPieSegment		VBA307,VBA308,VBA309	Represents the "Pie Segment" object.
+Polygon	object		2575	objects				HMIPolygon		VBA310,VBA311,VBA312	Represents the "Polygon" object.
+PolyLine	object		2578	objects				HMIPolyLine		VBA313,VBA314,VBA315,VBA316	Represents the "Polyline" object.
+Properties	listing		2582	objects				HMIProperties		VBA319	A listing of the Property objects that represent all the properties of an object.
+Property	object		2583	objects				HMIProperty		VBA317,VBA318	Represents the property of an object.
+QualityCodeStateValue	object		2585	objects				HMIQualityCodeStateValue			Represents the quality code of a tag which is assigned in the dynamic dialog and used for dynamization.
+QualityCodeStateValues	listing		2587	objects				HMIQualityCodeStateValues			A listing of QualityCodeStateValue objects which contain all quality codes in Dynamic dialog and ar e used for
+Range	object		2591	objects				HMIRange			Represents a range of an animation of a picture object.
+Range	object		2592	objects				HMIRanges			A list of Range objects that represent all ranges of an animation of a picture object.
+Rectangle	object		2593	objects				HMIRectangle		VBA320,VBA321,VBA322	Represents the "Rectangle" object.
+RoundButton	object		2597	objects				HMIRoundButton		VBA323,VBA324,VBA325	Represents the "Round Button" object.
+RoundRectangle	object		2601	objects				HMIRoundRectangle		VBA326,VBA327,VBA328	Represents the "Rounded Rectangle" object.
+ScriptInfo	object		2604	objects				HMIScriptInfo		VBA329,VBA330	Represents a script (C, VB) that is configur ed for adding dynamics to a property or action to an event.
+SelectedObjects	listing		2606	objects				HMISelectedObjects		VBA331,VBA332	A listing of the HMIObject objects that represent all the selected objects in a picture.
+Slider	object		2609	objects				HMISlider		VBA333,VBA334,VBA335	Represents the object called "Slider Object".
+SourceLink	object		2613	objects				HMISourceLink		VBA336	Represents the source for a direct connection.
+StaticText	object		2615	objects				HMIStaticText		VBA337,VBA338,VBA339	Represents the "Static Text" object.
+StatusDisplay	object		2619	objects				HMIStatusDisplay		VBA340,VBA341,VBA342	Represents the "Status Display" object.
+SVGLibraries	object		2622	objects				HMISVGLibraries			$SSOLFDWLRQ 69*/LEUDULHV 69*/LEUDU\ )ROGHU,WHP )ROGHU,WHPV A list of the SVGLibrary objects that represent the
+SVGLibrary	object		2623	objects				HMISVGLibrary			$SSOLFDWLRQ 69*/LEUDULHV 69*/LEUDU\ )ROGHU,WHP )ROGHU,WHPV Represents the "Global SVG Library" or "Project SVG
+SVGObject	object		2625	objects				HMISVGObject			Represents the "SVG object" object.
+SymbolLibraries	listing		2628	objects				HMISymbolLibraries		VBA344	A listing of the SymbolLibrary objects that represent the Components Library.
+SymbolLibrary	object		2629	objects				HMISymbolLibrary		VBA343	Represents the "Global Library" or "Project Library".
+TextList	object		2631	objects				HMITextList		VBA345,VBA346,VBA347	Represents the "Text List" object.
+Toolbar	object		2635	objects				HMIToolbar		VBA348,VBA349	Represents the "User Defined T oolbar" object.
+Toolbars	listing		2637	objects				HMICustomToolbars		VBA350,VBA351,VBA352	A listing of the Toolbar objects that represent all the user -defined toolbars in the Graphics Designer.
+ToolbarItem	object		2639	objects				HMIToolbarItem		VBA353,VBA354	Represents an object (icon or dividing line) in a user -defined toolbar in the GraphicsDesigner.
+ToolbarItems	listing		2641	objects				HMIToolbarItems		VBA355,VBA356	A listing of the ToolbarItem objects that represent all the objects in a user -defined toolbar.
+Trigger	object		2643	objects				HMITrigger		VBA357	Represents the trigger (e.g.
+TubeArcObject	object		2645	objects				HMITubeArcObject		VBA835,VBA836,VBA837	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV 7XEH$UF2EMHFW +0,2EMHFWV Represents the "Tube arc" object.
+TubeDoubleTeeObject	object		2647	objects				HMITubeDoubleTeeObject		VBA838,VBA839,VBA840	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV 7XEH'RXEOH7HH2EMHFW +0,2EMHFWV Represents the "Double T-piece" ob
+TubePolyline	object		2650	objects				HMITubePolyline		VBA841,VBA842,VBA843	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV 7XEH3RO\OLQH +0,2EMHFWV Represents the "TubePolyline" object.
+TubeTeeObject	object		2652	objects				HMITubeTeeObject		VBA844,VBA845,VBA846	0XOWLSOH2EMHFWV 6HOHFWLRQ +0,'HIDXOW2EMHFWV 7XEH7HH2EMHFW +0,2EMHFWV Represents the "T-piece" object.
+VariableStateValue	object		2655	objects				HMIVariableStateValue			Represents the state of a tag, the value of which is assigned in the Dynamic dialog and used
+VariableStateValues	listing		2656	objects				HMIVariableStateValues		VBA358	A listing of VariableStateValue objects containing all tag statuses in Dynamic dialog to be used f or dynamiza
+VariableTrigger	object		2658	objects				HMIVariableTrigger			Represents a tag trigger.
+VariableTriggers	listing		2660	objects				HMIVariableTriggers		VBA360	A listing of the VariableTrigger objects that represent all the tag triggers in use.
+View	object		2661	objects				HMIView		VBA361,VBA362	Represents a copy of a picture.
+Views	listing		2663	objects				HMIViews		VBA363,VBA364	A listing of the View objects that represent a copy of a picture.
+WPFControl	object		2665	objects				HMIWPFControl			Represents the "WPFControl" object.
+Actions	property		2666	properties					Actions	VBA365	Returns the Actions listing.
+ActionType	property		2667	properties							Only used internally.
+ActiveDocument	property		2668	properties					Documents	VBA366	Returns an object of the "Document" type which represents the active picture in the Graphics Designer.
+ActiveLayer	property		2669	properties					View	VBA367	Defines or returns the active layer for the View object.
+ActualPointLeft	property		2669	properties					PolyLine;Polygon;Line	VBA368	Defines or returns the X coordinate of the current corner point by reference to the picture origin (top left) 
+ActualPointTop	property		2670	properties					PolyLine;Polygon;Line	VBA369	Defines or returns the Y coordinate of the current corner point by reference to the picture origin (top left) 
+AdaptBorder	property		2672	properties		BOOLEAN	read/write		OptionGroup;TextList;StaticText;IOField;CheckBox;Button	VBA372	TRUE if the field border is intended to adapt dynamically to the size of the text.
+AdaptPicture	property		2673	properties		BOOLEAN	read/write		PictureWindow	VBA373	TRUE if the picture size is to be adapted to the picture window size.
+AdaptSize	property		2674	properties		BOOLEAN	read/write		PictureWindow	VBA374	TRUE if the picture window size is to be adapted to the picture size.
+AddIns	property		2675	properties					Application		Only used internally.
+AlarmGoneVisible	property		2675	properties							Defines whether an outgoing state is visible.
+AlarmHigh	property		2675	properties					BarGraph	VBA375	Defines the top limit value at which an alarm should be triggered or returned.
+AlarmLow	property		2676	properties					BarGraph	VBA376	Defines the bottom limit value at which an alarm should be triggered or returned.
+Alignment	property		2677	properties					BarGraph	VBA377	Defines or returns the scale display (left/right or top/bottom) depending on the position of the BarGraph obje
+AlignmentLeft	property		2678	properties					TextList;StaticText;OptionGroup;GroupDisplay;IOField;CheckBox;Button	VBA378	Defines or returns the horizontal alignment of the text.
+AlignmentTop	property		2680	properties					TextList;StaticText;OptionGroup;GroupDisplay;IOField;CheckBox;Button	VBA379	Defines or returns the vertical alignment of the text.
+AnalogResultInfos	property		2681	properties					DynamicDialog;AnalogResultInfos		Returns the AnalogResultInfos listing.
+AngleAlpha	property		2681	properties					3DBarGraph	VBA380	Defines or returns depth angle a for the 3D-effect of the "3DBarGraph" object.
+AngleBeta	property		2682	properties					3DBarGraph	VBA381	Defines or returns depth angle b for the 3D-effect of the "3DBarGraph" object.
+AnimatedPropertiesCount	property		2683	properties						VBA933	Returns the number of animated properties of an animation.
+AnimationDynamic	property		2684	properties						VBA929	Returns the "Animation" dynamization of a picture object.
+AnimationNode	property		2685	properties					ScriptInfo	VBA934	Returns the animation of a ScriptInfo object.
+AnimationNodes	property		2686	properties						VBA929	Returns the animations of an AnimationDynamic object.
+Application	property		2686	properties						VBA382	Returns the Graphics Designer application when the application property is used without an object identifier.
+ApplicationDataPath	property		2687	properties					Application	VBA383	Returns the complete path of the active picture in the Graphics Designer.
+AssemblyInfo	property		2688	properties							Displays the information of the object registered in the Global Assembly Cache.
+Assignments	property		2688	properties					TextList		A list which contains the assignments between the output values and the actual output texts to be output.
+AssumeOnExit	property		2689	properties		BOOLEAN	read/write		TextList;IOField	VBA385	TRUE, if the entered text is assumed after exiting the input field (by using the <TAB> key or mouse click, for
+AssumeOnFull	property		2689	properties		BOOLEAN	read/write		IOField	VBA386	TRUE, when the content of the input field is full (specified number of characters have been entered) and shoul
+AutomationName	property		2690	properties					SourceLink;DestLink	VBA387	Depending on the source and destination object types for the direct connection, either defines or returns the 
+AvailableDataLanguages	property		2693	properties						VBA388	Returns a listing of the available project languages.
+Average	property		2695	properties		BOOLEAN	read/write		BarGraph	VBA389	TRUE, if the mean value is calculated based on the last 10 values.
+Axe	property		2695	properties					3DBarGraph	VBA390	Defines or returns the axis for displaying the measured value.
+AxisSection	property		2697	properties					BarGraph	VBA391	Defines or returns the distance between two long axis sections.
+BackBorderWidth	property		2698	properties					RoundButton;GroupDisplay;Button	VBA392	Defines or returns the width of the 3D border in pixels.
+BackColor	property		2699	properties		LONG	read/write		StaticText;TextList;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;GroupDisplay;GraphicObject	VBA393	Defines or returns the background color for the object.
+BackColor2	property		2700	properties		LONG	read/write		BarGraph	VBA394	Defines or returns the bar color for the display of the current value.
+BackColor3	property		2701	properties		LONG	read/write		BarGraph	VBA395	Defines or returns the color of the bar background.
+BackColorBottom	property		2703	properties		LONG	read/write			VBA396	Defines or returns the color for the bottom/right part of the slider.
+BackColorTop	property		2703	properties		LONG	read/write			VBA397	Defines or returns the color for the top/left part of the slider.
+BackFillColor	property		2704	properties							Defines the color with which the background is filled at an advanced analog display.
+BackFillColor_OK	property		2704	properties							Defines the color with which the background is filled at the state "OK".
+BackFillColor_Simulation	property		2705	properties							Defines the color with which the background is filled at the "Simulation" state.
+BackFillStyle	property		2705	properties							Defines the pattern with which the background is filled at an advanced analog display.
+BackFillStyle_OK	property		2705	properties							Defines the pattern with which the background is displayed at the state "OK".
+BackFillStyle_Simulation	property		2706	properties							Defines the pattern with which the background is displayed at the "Simulation" state.
+BackFlashColorOff	property		2706	properties					BarGraph;StaticText;TextList;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;GraphicObject	VBA398	Defines or returns the color of the object background for the flash status "Off".
+BackFlashColorOn	property		2707	properties					RoundButton;StaticText;TextList;RoundRectangle;Rectangle;Polygon;PieSegment;OptionGroup;GraphicObject;IOField	VBA399	Defines or returns the color of the object background for the flash status "On".
+Background	property		2709	properties					3DBarGraph	VBA400	TRUE, when the background of the 3D-bar graph object should be visible.
+BackPictureAlignment	property		2709	properties							As the "Display type" attribute, defines the position and scaling for the background image of the process pict
+BackPictureName	property		2710	properties							Defines or returns the path and name of the file used as the background image in the process picture.
+BarDepth	property		2710	properties					3DBarGraph	VBA401	Defines or returns the depth of the bar in pixels.
+BarHeight	property		2711	properties					3DBarGraph	VBA402	Defines or returns the height of the bar in pixels.
+BarWidth	property		2712	properties					3DBarGraph	VBA403	Defines or returns the width of the bar in pixels.
+BasePicReferenced	property		2712	properties		BOOLEAN	read/write		StatusDisplay	VBA404	TRUE, when the picture assigned in the object status display should be saved.
+BasePicTransColor	property		2713	properties		LONG	read/write		StatusDisplay	VBA405	Defines or returns which color of the assigned bitmap object (.bmp, .dib) should be set to "transparent".
+BasePicture	property		2714	properties					StatusDisplay	VBA406	Defines or returns the basic picture for the Status Display object.
+BasePicture	property		2715	properties							Specifies which picture is to be displayed for the currently selected status.
+BasePicUseTransColor	property		2715	properties		BOOLEAN	read/write		StatusDisplay	VBA407	TRUE, when the configured color ("BasePicTransColor" property) of the bitmap objects should be set to "transpa
+BaseX	property		2716	properties					3DBarGraph	VBA408	Defines or returns for the 3DBarGraph object the horizontal distance in pixels between the right-hand border o
+BaseY	property		2717	properties					3DBarGraph	VBA409	Defines or returns for the 3DBarGraph object the vertical distance in pixels between the lower border of the b
+BinaryResultInfo	property		2717	properties					BinaryResultInfo		Returns the BinaryResultInfo object.
+BitNotSetValue	property		2718	properties					BitResultInfo	VBA410	Defines or returns the value for the dynamic property if the specified bit of a configured tag is not set.
+BitNumber	property		2719	properties					BitResultInfo	VBA411,VBA935	Specifies, or returns, the bit whose status must change in order to trigger a change of value.
+BitResultInfo	property		2720	properties					BitResultInfo		Returns the BitResultInfo object.
+BitSetValue	property		2721	properties					BitResultInfo	VBA412	Defines or returns the value for the dynamic property if the specified bit of a configured tag is set.
+Bold	property		2722	properties		BOOLEAN	read/write		LanguageFont	VBA413	TRUE if the font attribute "Bold" is set for the language-dependent text in the object.
+BorderBackColor	property		2724	properties		LONG	read/write		TextList;StatusDisplay;StaticText;RoundRectangle;RoundButton;Rectangle;PolyLine;OptionGroup;Line;IOField	VBA415	Defines or returns the background color of the line for the object.
+BorderColor	property		2725	properties		LONG	read/write		GraphicObject;TextList;StatusDisplay;StaticText;RoundRectangle;RoundButton;Rectangle;PolyLine;PieSegment;OptionGroup	VBA416	Defines or returns the line color for the object.
+BorderColorBottom	property		2727	properties					RoundButton;Button	VBA417	Defines or returns the color for the bottom right-hand part of the 3D-border.
+BorderColorTop	property		2728	properties		LONG	read/write		RoundButton;Button	VBA418	Defines or returns the color for the top left-hand part of the 3D-border.
+BorderEndStyle	property		2728	properties		LONG	read/write		PolyLine;Line	VBA419	Defines or returns the line end style of the object.
+BorderFlashColorOff	property		2730	properties		LONG	read/write		RoundButton;StatusDisplay;StaticText;TextList;RoundRectangle;Rectangle;PolyLine;Polygon;PieSegment;OptionGroup	VBA420	Defines or returns the color of the object lines for the flashing status "Off".
+BorderFlashColorOn	property		2732	properties		LONG	read/write		StaticText;StatusDisplay;TextList;RoundRectangle;RoundButton;Rectangle;PolyLine;Polygon;PieSegment;OptionGroup	VBA421	Defines or returns the color of the object lines for the flashing status "On".
+BorderStyle	property		2733	properties					IOField;StatusDisplay;StaticText;RoundRectangle;RoundButton;Rectangle;Polygon;PolyLine;TextList;PieSegment	VBA422	Defines or returns the line style for the object.
+BorderWidth	property		2735	properties					IOField;StatusDisplay;StaticText;TextList;RoundRectangle;RoundButton;Rectangle;PolyLine;Polygon;PieSegment	VBA423	Defines or returns the line weight (in pixels) for the object.
+BottomConnectedObjectName	property		2736	properties							Returns the name of the starting object to which the connector is Read only access.
+BottomConnectedConnectionPointIndex	property		2737	properties							Returns the connection point on the object to which the connector is connected.
+BoxAlignment	property		2737	properties		BOOLEAN	read/write		OptionGroup;CheckBox	VBA424	TRUE, when the fields are arranged aligned to the right.
+BoxCount	property		2738	properties					OptionGroup;CheckBox	VBA425	Defines or returns the number of fields.
+BoxType	property		2739	properties					IOField;GroupDisplay	VBA426,VBA427	Defines or returns the field type.
+ButtonColor	property		2741	properties		LONG	read/write			VBA431	Defines or returns the color of the slider for the Slider object.
+Caption	property		2742	properties					PictureWindow;ApplicationWindow	VBA432	TRUE, when the application or picture window has a title bar in Runtime.
+CaptionText	property		2743	properties					PictureWindow	VBA433	Defines or returns the window title that will be displayed for the PictureWindow object in Runtime.
+CBackFlash	property		2745	properties							Specifies for the selected message type and status "Came In" whether the background of the value to be display
+CheckAlarmHigh	property		2745	properties		BOOLEAN	read/write		BarGraph	VBA434	TRUE if the "Alarm High" limit value is being monitored for the BarGraph object.
+CheckAlarmLow	property		2746	properties		BOOLEAN	read/write		BarGraph	VBA435	TRUE if the "Alarm Low" limit value is being monitored for the BarGraph object.
+Checked	property		2747	properties						VBA436	TRUE if a check mark is to appear in front of the user-defined menu entry.
+CheckLimitHigh4	property		2748	properties		BOOLEAN	read/write		BarGraph	VBA437	TRUE if the "Reserve 4" high limit value of the bar graph object is to be monitored.
+CheckLimitHigh5	property		2749	properties		BOOLEAN	read/write		BarGraph	VBA438	TRUE if the "Reserve 5" high limit value of the bar graph object is to be monitored.
+CheckLimitLow4	property		2750	properties		BOOLEAN	read/write		BarGraph	VBA439	TRUE if the "Reserve 4" low limit value of the bar graph object is to be monitored.
+CheckLimitLow5	property		2751	properties		BOOLEAN	read/write		BarGraph	VBA440	TRUE if the "Reserve 5" low limit value of the bar graph object is to be monitored.
+CheckToleranceHigh	property		2752	properties		BOOLEAN	read/write		BarGraph	VBA441	TRUE if the "Tolerance High" limit value is being monitored for the BarGraph object.
+CheckToleranceLow	property		2753	properties		BOOLEAN	read/write		BarGraph	VBA442	TRUE if the "Tolerance Low" limit value is being monitored for the BarGraph object.
+CheckWarningHigh	property		2754	properties		BOOLEAN	read/write		BarGraph	VBA443	TRUE if the "Warning High" limit value is being monitored for the BarGraph object.
+CheckWarningLow	property		2755	properties		BOOLEAN	read/write		BarGraph	VBA444	TRUE if the "Warning Low" limit value is being monitored for the BarGraph object.
+ClearOnError	property		2756	properties		BOOLEAN	read/write		IOField	VBA445	TRUE if the entry in the I/O field is automatically deleted when the input is incorrect.
+ClearOnNew	property		2756	properties		BOOLEAN	read/write		IOField	VBA446	TRUE if the entry in the I/O field is deleted as soon as the I/O field gets the focus.
+CloseButton	property		2757	properties		BOOLEAN	read/write		PictureWindow;ApplicationWindow	VBA447	TRUE if the ApplicationWindow and PictureWindow objects possess a "Close" button in Runtime.
+CollectValue	property		2758	properties							The CollectValue property specifies as an initial value the current status of the active message classes in ea
+ColorAlarmHigh	property		2758	properties		LONG	read/write		BarGraph	VBA449	Defines or returns the bar color for the "Alarm High" limit value.
+ColorAlarmLow	property		2759	properties		LONG	read/write		BarGraph	VBA450	Defines or returns the bar color for the "Alarm Low" limit value.
+ColorBottom	property		2760	properties		LONG	read/write			VBA451	Defines or returns the color for the bottom/right stop of the slider object.
+ColorChangeType	property		2761	properties		BOOLEAN	read/write		BarGraph	VBA452	TRUE if a color change in the BarGraph object (for instance when a limit value is reached) is to take place se
+ColorLimitHigh4	property		2762	properties		LONG	read/write		BarGraph	VBA453	Defines or returns the color for the "Reserve 4" upper limit value.
+ColorLimitHigh5	property		2763	properties		LONG	read/write		BarGraph	VBA454	Defines or returns the color for the "Reserve 5" upper limit value.
+ColorLimitLow4	property		2764	properties		LONG	read/write		BarGraph	VBA455	Defines or returns the color for the "Reserve 4" lower limit value.
+ColorLimitLow5	property		2765	properties		LONG	read/write		BarGraph	VBA456	Defines or returns the color for the "Reserve 5" lower limit value.
+ColorToleranceHigh	property		2766	properties		LONG	read/write		BarGraph	VBA457	Defines or returns the color for the "Tolerance High" high limit value.
+ColorToleranceLow	property		2767	properties		LONG	read/write		BarGraph	VBA458	Defines or returns the color for the "Tolerance Low" low limit value.
+ColorTop	property		2768	properties		LONG	read/write			VBA459	Defines or returns the color for the top/left stop of the slider object.
+ColorWarningHigh	property		2768	properties		LONG	read/write		BarGraph	VBA460	Defines or returns the color for the "Warning High" high limit value.
+ColorWarningLow	property		2769	properties		LONG	read/write		BarGraph	VBA461	Defines or returns the color for the "Warning Low" low limit value.
+CommonVBSCode	property		2771	properties							Defines the higher-level common declaration section of the actions for the active picture or returns it.
+CommonVBSEventArea	property		2771	properties							Defines the "Event" declaration section of the actions for the active picture or returns it.
+CommonVBSPropertyArea	property		2772	properties							Defines the "Property" declaration section of the actions for the active picture or returns it.
+CommandLine	property		2773	properties						VBA462	Returns the start parameter as a string if the application is opened via Start>Execute "Grafexe.exe start para
+Compiled	property		2773	properties					ScriptInfo	VBA463	TRUE if the source code of a C script or VB script was successfully compiled.
+ConfigurationFileName	property		2775	properties					Application	VBA464	Returns the file name and full path of the configuration file of the opened project.
+ConnectionPoints	property		2775	properties						VBA229	Returns the number of connection points of an object.
+ConnectorObjects	property		2776	properties					3DBarGraph;ActiveXControl;ApplicationWindow;BarGraph;Button;CheckBox;Circle;CircularArc;CustomizedObject;Ellipse		Only used internally.
+ConnectorType	property		2778	properties							Defines the type of connector: Automatic Both objects are connected by a polyline made up of horizontal and ve
+ContinuousChange	property		2778	properties							The attribute determines how the value set with the slider is transferred in runtime: FALSE The value is trans
+ControlType	property		2778	properties							Returns the name range of the control.
+CopyPasteSettings	property		2779	properties					Application		Only used internally.
+CornerRadius	property		2779	properties							Defines the rounding radius of the rectangle which enclose objects in the advanced analog display.
+CornerRadiusMode	property		2779	properties					RoundRectangle	VBA702	Defines or returns the corner radius mode of the RoundRectangle object.
+Count	property		2780	properties					VariableTriggers;Views;VariableStateValues;ToolbarItems;Toolbars;SymbolLibraries;Properties;HMIObjects;MenuItems;Menus	VBA465	Returns the number of elements in the specified listing.
+CQBackFlash	property		2783	properties							Specifies for the selected message type and status "Came In Acknowledged" whether the background of the value 
+CQTextFlash	property		2783	properties							Specifies for the selected message type and status "Came In Acknowledged" whether the background of the text t
+CTextFlash	property		2784	properties							Specifies for the selected message type and status "Came In" whether the text of the value to be displayed fla
+CurrentDataLanguage	property		2784	properties		LONG	read/write			VBA466	Defines the project language or returns the language identifier as a decimal value.
+CurrentDesktopLanguage	property		2785	properties					Application	VBA467	Returns the language identifier of the currently set user interface language as a decimal value.
+CursorControl	property		2785	properties		BOOLEAN	read/write		TextList;IOField	VBA468	TRUE, when Alpha Cursor mode is activated, the cursor skips to the next field in the TAB sequence after exitin
+CursorMode	property		2786	properties		BOOLEAN	read/write		Documents	VBA469	TRUE if the "Alpha Cursor" mode is to be activated.
+CustomMenus	property		2787	properties					Menu	VBA470	Returns a listing of the available user-defined menus.
+CustomToolbars	property		2788	properties					Toolbar	VBA471	Returns a listing of the available user-defined toolbars.
+CycleName	property		2789	properties					VariableTrigger		Returns the name of the specified tag trigger.
+CycleTime	property		2790	properties					VariableTrigger		Returns the cycle time of the specified tag trigger.
+CycleType	property		2790	properties					VariableTrigger	VBA474	Defines or returns the cycle type.
+DataFormat	property		2791	properties					IOField	VBA475	Defines or returns the data type of the IOField object.
+DefaultHMIObjects	property		2792	properties					HMIDefaultObjects	VBA476	Returns the HMIDefaultObjects listing.
+DestinationLink	property		2792	properties					DirectConnection	VBA477	Returns the Destination object.
+Direction	property		2794	properties		BOOLEAN	read/write		3DBarGraph	VBA478	Defines or returns the bar direction.
+DisablePerformanceWarnings	property		2795	properties					Application		Only used internally.
+DisableVBAEvents	property		2795	properties		BOOLEAN	read/write			VBA479	TRUE if Event Handling is disabled.
+Display	property		2795	properties							Only used internally.
+DisplayName	property		2796	properties					Property	VBA480	Returns the name of the property attribute.
+DisplayOptions	property		2797	properties					Button	VBA814	Defines the assignment of the "Button" or "Round button" object or returns its value.
+DisplayText	property		2798	properties					ToolbarItem;LanguageText;MenuItem;Menu	VBA481	Returns the value for the "Label" or "TooltipText" property of the following objects (STRING read access): • M
+Documents	property		2799	properties					Application	VBA482	Returns the Documents listing containing all open pictures.
+DrawInsideFrame	property		2799	properties							Defines for all line thicknesses greater than "1" whether the border lines are to be drawn inside the object f
+DropDownListStyle	property		2800	properties							Defines whether the entries in the "TextList" object are displayed in a drop-down list box.
+Dynamic	property		2800	properties					Property	VBA483	Returns the dynamics of a property.
+DynamicStateType	property		2801	properties					ScriptInfo	VBA934	Returns the dynamization of a property.
+EditAtOnce	property		2802	properties		BOOLEAN	read/write		TextList;IOField	VBA484	TRUE, if accessing the field with the <TAB> key permits input immediately and without further action.
+ElseCase	property		2802	properties					AnalogResultInfos;AnalogResultInfo	VBA485	Defines or returns the value for the dynamic property outside of the configured value range.
+Enabled	property		2803	properties		BOOLEAN	read/write		ToolbarItem;MenuItem;Menu	VBA486	TRUE if the menu, the menu entry or the icon is activated and can be selected.
+EnableFlashing	property		2804	properties							Specifies whether the value for status "OK" and "Simulation" appears flashing or not in the advanced analog di
+EndAngle	property		2805	properties					PieSegment;EllipseSegment;EllipseArc;CircularArc	VBA487	Defines or returns the end of the object for the CircularArc, EllipseArc, EllipseSegment and PieSegment object
+EventQuitMask	property		2806	properties							The "Request for Operator Input" and "Measuring Point Disabled" events are not acknowledgeable events in the P
+Events	property		2806	properties					Events	VBA488	Returns the Events listing.
+EventName	property		2809	properties						VBA252	Returns the name of the "Event" object.
+EventType	property		2810	properties					Events	VBA489	Returns the event type that is configured on the specified object.
+Exponent	property		2811	properties		BOOLEAN	read/write		BarGraph	VBA490	TRUE if numbers are to be displayed on the BarGraph object using exponents (e.g.
+ExtendedOperation	property		2812	properties		BOOLEAN	read/write			VBA491	TRUE if the slider on the Slider object is set to the associated end value (minimum value/ maximum value).
+ExtendedZoomingEnable	property		2813	properties		BOOLEAN	read/write			VBA815	TRUE, if the selected process picture in runtime may be zoomed in or out using the mouse wheel.
+Expression	property		2814	properties						VBA930	Specifies, or returns, the expression of the animation of a picture object.
+FaceplateType	property		2814	properties						VBA847	Sets the faceplate type of the faceplate instance and returns its name.
+Family	property		2815	properties					LanguageFont	VBA492	Defines or returns the language-dependent font.
+FillBackColor	property		2817	properties					Document		Only used internally.
+FillColor	property		2817	properties		LONG	read/write		Button;StaticText;TextList;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;GroupDisplay	VBA493	Defines or returns the fill pattern color for the object.
+Filling	property		2819	properties		BOOLEAN	read/write		StaticText;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;GraphicObject;EllipseSegment;Ellipse	VBA494	TRUE if an object with closed frame lines (such as a Circle or Rectangle) can be filled (as in the fill level 
+FillingIndex	property		2820	properties					StaticText;RoundRectangle;RoundButton;Rectangle;Polygon;OptionGroup;GraphicObject;EllipseSegment;Ellipse;Circle	VBA495	Defines the percentage value (relative to the height of the object) to which to fill an object with closed fra
+FillingDirection	property		2821	properties						VBA906	0 = the object enclosed in a frame line is filled from bottom to top.
+FillStyle	property		2822	properties					TextList;StaticText;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;IOField;GraphicObject	VBA496	Defines or returns the fill style for the object.
+FillStyle2	property		2824	properties					BarGraph	VBA497	Defines or returns the fill pattern of the bar for the BarGraph object.
+FillStyleAlignment	property		2826	properties							Defines the alignment of the fill pattern for the process picture.
+FlashBackColor	property		2826	properties		BOOLEAN	read/write		RoundButton;StaticText;TextList;RoundRectangle;Rectangle;Polygon;PieSegment;OptionGroup;GraphicObject;IOField	VBA498	TRUE, when flashing of the background is activated.
+FlashBorderColor	property		2827	properties		BOOLEAN	read/write		StaticText;StatusDisplay;TextList;RoundRectangle;RoundButton;Rectangle;PolyLine;Polygon;PieSegment;OptionGroup	VBA499	TRUE, when flashing of the object lines is activated.
+FlashFlashPicture	property		2829	properties		BOOLEAN	read/write		StatusDisplay	VBA500	TRUE, when flashing of the flash picture is activated.
+FlashForeColor	property		2829	properties		BOOLEAN	read/write		TextList;StaticText;OptionGroup;IOField;CheckBox;Button	VBA501	TRUE, when flashing of the text is activated.
+FlashPicReferenced	property		2830	properties		BOOLEAN	read/write		StatusDisplay	VBA502	TRUE if the Flash Picture assigned in the Status Display object is to be saved.
+FlashPicTransColor	property		2831	properties		LONG	read/write		StatusDisplay	VBA503	Defines which color of the bitmap object (.bmp, .dib) assigned to the flash picture should be set to "transpar
+FlashPicture	property		2832	properties					StatusDisplay	VBA504	Defines or returns the Flash Picture for the Status Display object.
+FlashPicture	property		2833	properties							Specifies which flashing picture is to be displayed for the currently selected status.
+FlashPictureState	property		2833	properties							Only used internally.
+FlashPicUseTransColor	property		2834	properties		BOOLEAN	read/write		StatusDisplay	VBA505	TRUE, when the configured color ("FlashPicTransColor" property) of the bitmap objects assigned to the flash pi
+FlashRate	property		2835	properties					GroupDisplay	VBA506	Defines or returns the flash frequency of the "GroupDisplay", "AdvancedAnalogDisplay" and "AdvancedStateDispla
+FlashRateBackColor	property		2836	properties					StaticText;TextList;RoundRectangle;RoundButton;Rectangle;Polygon;PieSegment;OptionGroup;GraphicObject;IOField	VBA507	Defines or returns the flash frequency for the object background.
+FlashRateBorderColor	property		2837	properties					StatusDisplay;StaticText;TextList;RoundRectangle;RoundButton;Rectangle;PolyLine;Polygon;PieSegment;OptionGroup	VBA508	Defines or returns the flash frequency for the lines of the object.
+FlashRateFlashPic	property		2839	properties					StatusDisplay	VBA509	Defines or returns the flash frequency for the status display.
+FlashRateForeColor	property		2840	properties					TextList;StaticText;OptionGroup;IOField;CheckBox;Button	VBA510	Defines or returns the flash frequency for the object label.
+FlashState	property		2841	properties							Only used internally.
+Folder	property		2841	properties					SymbolLibraries;SymbolLibrary;FolderItems;FolderItem	VBA511	Returns a folder from the components library.
+FolderItems	property		2843	properties					FolderItem;SymbolLibraries;SymbolLibrary;FolderItems	VBA512	Returns a listing containing all the folders in the symbol library.
+FontBold	property		2845	properties					TextList;StaticText;OptionGroup;IOField;GroupDisplay;CheckBox;Button;BarGraph	VBA513	TRUE, when the text in the object should be assigned the "bold" attribute.
+FontItalic	property		2846	properties					StaticText;TextList;OptionGroup;IOField;GroupDisplay;CheckBox;Button;BarGraph	VBA514	TRUE, when the text in the object should be assigned the "italic" attribute.
+FontName	property		2847	properties					CheckBox;TextList;StaticText;OptionGroup;IOField;GroupDisplay;Button;BarGraph	VBA515	Defines or returns the font name of the text in the object.
+FontSize	property		2848	properties					TextList;StaticText;OptionGroup;IOField;GroupDisplay;CheckBox;Button;BarGraph	VBA516	Defines or returns the font size of the text in the object in points.
+FontUnderline	property		2849	properties		BOOLEAN	read/write		TextList;StaticText;OptionGroup;IOField;GroupDisplay;CheckBox;Button;BarGraph	VBA517	TRUE, when the text in the object should be assigned the "underline" attribute.
+ForeColor	property		2849	properties		LONG	read/write		Button;TextList;StaticText;OptionGroup;IOField;GroupDisplay;CheckBox;BarGraph	VBA518	Defines or returns the color of the font for the text in the object.
+ForeFlashColorOff	property		2851	properties		LONG	read/write		CheckBox;TextList;StaticText;OptionGroup;IOField;GroupDisplay;Button;BarGraph	VBA519	Defines or returns the color of the text for flash status "Off".
+ForeFlashColorOn	property		2852	properties		LONG	read/write		TextList;StaticText;OptionGroup;IOField;GroupDisplay;CheckBox;Button;BarGraph	VBA520	Defines or returns the color of the text for flash status "On".
+Format	property		2853	properties							Specifies the format in which the value is displayed in the advanced analog display.
+GNQBackFlash	property		2855	properties							Specifies for the selected message type and status "Went Out Unacknowledged" whether the background of the val
+GNQTextFlash	property		2856	properties					StatusDisplay	VBA910	Specifies for the selected message type and status "Went Out Unacknowledged" whether the text of the value to 
+Grid	property		2857	properties		BOOLEAN	read/write		Document;Application	VBA521	TRUE if the grid is enabled for the active picture.
+GridColor	property		2857	properties		LONG	read/write		Document;Application	VBA522	Defines or returns the color of the grid during the configuration phase.
+GridHeight	property		2858	properties					Document;Application	VBA523	Defines or returns the height (in pixels) of the grid in the current picture during the configuration phase.
+GridWidth	property		2859	properties					Document;Application	VBA524	Defines or returns the width (in pixels) of the grid in the current picture during the configuration phase.
+GroupParent	property		2860	properties					Group;GroupedObjects;Document;Application		Returns the higher-ranking object in the specified group object.
+GroupedHMIObjects	property		2861	properties					Group	VBA526	Returns a listing containing all the objects in the current group.
+Height	property		2862	properties					View;HMIObject;Document	VBA527	Defines or returns the height of the object (Document, View, Object) in pixels.
+Hide	property		2862	properties		BOOLEAN	read/write		Document	VBA802	TRUE if the specified picture is opened as "Visible".
+HiddenInput	property		2863	properties		BOOLEAN	read/write		IOField	VBA528	TRUE, when the input value should not be displayed when being entered.
+HMIObjects	property		2864	properties					Document	VBA529	Returns a listing containing all the objects in the specified picture.
+HMIUdoObjects	property		2865	properties					CustomizedObject		Supplies a collection of HMIObject objects that represent the inner objects of the "CustomizedObjects" object.
+Hotkey	property		2865	properties					Button	VBA530	Defines or returns the function key for a mouse action in the case of the Button object.
+Hysteresis	property		2866	properties		BOOLEAN	read/write		BarGraph	VBA531	TRUE if the display must include hysteresis (deadband) in the case of the BarGraph object.
+HysteresisRange	property		2867	properties					BarGraph	VBA532	Defines or returns the hysteresis (deadband) as a percentage of the display value.
+Icon	property		2867	properties					ToolbarItems;ToolbarItem	VBA533	Defines the icon (*.ICO, full path and file name) or returns the path and file name for a button on a user-def
+IndependentWindow	property		2869	properties							Defines whether the display of the picture window in Runtime depends on the process picture in which the pictu
+Index	property		2869	properties					StatusDisplay;PolyLine;Polygon;OptionGroup	VBA682,VBA534,VBA535	Status display Defines the status (0 to 255) or returns it.
+InheritState	property		2872	properties							Defines whether the "Display" and "Operator Control Enable" properties of the user object can be inherited by 
+InputValue	property		2873	properties							Defines the value to be entered by the user in the I/O field.
+IsActive	property		2873	properties					View	VBA537	Returns TRUE if a copy of the current picture is active.
+IsConnectedToProject	property		2874	properties						VBA538	Returns TRUE if the project connection is available.
+IsDynamicable	property		2875	properties					Property;HMIObject	VBA539	TRUE if a property can be made dynamic.
+IsPublished	property		2876	properties					Property	VBA909	TRUE if a property of an object is assigned to the user project.
+Italic	property		2877	properties		BOOLEAN	read/write		LanguageFont	VBA540	TRUE if the font attribute "Italic" is set for the language-dependent text in the object.
+Item	property		2879	properties					VariableTriggers;VariableStateValues;AnalogResultInfos	VBA541	Returns an element from a listing.
+ItemBorderBackColor	property		2879	properties		LONG	read/write		TextList	VBA542	Defines or returns the background color of the separation lines in the selection list for the TextList object.
+ItemBorderColor	property		2880	properties		LONG	read/write		TextList	VBA543	Defines or returns the color of the separation lines in the selection list for the TextList object.
+ItemBorderStyle	property		2881	properties					TextList	VBA544	Defines or returns the dividing line style in the selection list for the TextList object.
+ItemBorderWidth	property		2882	properties					TextList	VBA545	Defines or returns the weight in pixels of the dividing lines in the selection list for the TextList object.
+Key	property		2883	properties					ToolbarItem;MenuItem	VBA546,VBA547	Returns the name that identifies the entry (menu point or icon) in the user-defined menu or user-defined toolb
+Label	property		2885	properties					MenuItems;MenuItem;Menu	VBA548	Returns the label of the user-defined menu or menu entry in the currently set language.
+LanguageID	property		2886	properties					DataLanguages;DataLanguage	VBA549	Returns the language identifier of the project language as a decimal value.
+LanguageName	property		2886	properties					DataLanguages;DataLanguage	VBA550	Returns the project language.
+LanguageSwitch	property		2887	properties		BOOLEAN	read/write		TextList	VBA551	Defines where the language-dependent assignment texts are stored or returns the value.
+LastChange	property		2888	properties					Document	VBA552	Returns the date on which the current picture was last changed.
+Layer	property		2889	properties		BOOLEAN	read/write		3DBarGraph	VBA553,VBA554,VBA555,VBA556	Defines which layer of the picture an object is located in, or returns that information.
+LayerDecluttering	property		2893	properties		BOOLEAN	read/write			VBA587	TRUE if showing and hiding objects dependent upon the minimum and maximum zoom set for a layer has been enable
+Layers	property		2894	properties					Layers;Layer	VBA588	Returns a listing containing the properties of the layers in the current picture.
+LDAssignments	property		2895	properties							Returns a listing with the (foreign language) assignments of display texts that are displayed depending on the
+LDFonts	property		2896	properties					StaticText;OptionGroup;LanguageFonts;CheckBox;Button	VBA589	Returns a listing containing the language identifiers for the configured fonts.
+LDFontsType	property		2897	properties							Only used internally.
+LDLabelTexts	property		2897	properties					MenuItem;Menu	VBA590,VBA591	Returns a listing containing the multilingual labels of the user-defined menu or menu entry.
+LDNames	property		2898	properties					Layer;LanguageTexts;FolderItem	VBA592	Returns a listing containing the multilingual names of a folder in the Components Library or of a layer.
+LDStatusTexts	property		2899	properties					ToolbarItem;MenuItem;Menu	VBA593,VBA594	Returns a listing containing the multilingual status line texts of a user-defined icon or menu entry.
+LDTexts	property		2901	properties					Button;StaticText;OptionGroup;CheckBox	VBA595	Returns a listing containing the multilingual labels of an object.
+LDTooltipTexts	property		2902	properties					ToolbarItem;HMIObject	VBA596,VBA597	Returns a listing containing the multilingual Tooltip texts for a user-defined icon or for an object.
+Left	property		2904	properties					View;HMIObject	VBA598	Defines or returns the X coordinate of the object (measured from the top left-hand edge of the picture) in pix
+LeftComma	property		2905	properties					BarGraph	VBA599	Defines or returns the number of digits to the left of the decimal point (0 to 20) for the BarGraph object.
+LightEffect	property		2906	properties		BOOLEAN	read/write		3DBarGraph	VBA600	TRUE if the light effect of the 3DBarGraph object is activated.
+LimitHigh4	property		2906	properties					BarGraph	VBA601	Defines or returns the high limit value for "Reserve 4" in the case of the BarGraph object.
+LimitHigh5	property		2907	properties					BarGraph	VBA602	Defines or returns the high limit value for "Reserve 5" in the case of the BarGraph object.
+LimitLow4	property		2908	properties					BarGraph	VBA603	Defines or returns the low limit value for "Reserve 4" in the case of the BarGraph object.
+LimitLow5	property		2909	properties					BarGraph	VBA604	Defines or returns the low limit value for "Reserve 5" in the case of the BarGraph object.
+LimitMax	property		2910	properties					IOField	VBA605	Defines or returns the high limit value as an absolute value dependent on the data format in the case of the I
+LimitMin	property		2911	properties					IOField	VBA606	Defines or returns the low limit value as an absolute value dependent on the data format in the case of the IO
+LineJoinStyle	property		2912	properties							Defines the way that corners are displayed in a tube polygon.
+ListType	property		2913	properties					TextList	VBA607	Defines or returns the list type in the case of the TextList object.
+LockBackColor	property		2913	properties		LONG	read/write		GroupDisplay	VBA608	Defines or returns the background color of the button for a locked measuring point in the case of the GroupDis
+LockedByCreatorID	property		2914	properties					Document	VBA810,VBA811	TRUE, if a picture was created and/or referenced by SIMATIC Manager.
+LockStatus	property		2916	properties		BOOLEAN	read/write		GroupDisplay	VBA609	TRUE if a locked measuring point is to be displayed with the Object GroupDisplay.
+LockText	property		2917	properties					GroupDisplay	VBA610	Defines the button labels for a locked measuring point in the case of the GroupDisplay object.
+LockTextColor	property		2918	properties		LONG	read/write		GroupDisplay	VBA611	Defines or returns the color of the button label for a locked measuring point in the case of the GroupDisplay 
+LongStrokesBold	property		2919	properties		BOOLEAN	read/write		BarGraph	VBA612	TRUE if the long strokes on the scale of the BarGraph object are to be displayed in bold.
+LongStrokesOnly	property		2920	properties		BOOLEAN	read/write		BarGraph	VBA613	TRUE if just the long strokes on the scale of the BarGraph object are to be displayed.
+LongStrokesSize	property		2920	properties					BarGraph	VBA614	The "BarGraphConfiguration()" procedure configures In t his example the length of the axis section strokes wil
+LongStrokesTextEach	property		2921	properties					BarGraph	VBA615	Defines or returns which strokes will be labeled when displaying the scale on the BarGraph object (1 = every s
+Macro	property		2922	properties					ToolbarItem;MenuItem	VBA616	For a user-defined menu entry or icon, defines the VBA macro that will be executed upon selection.
+Marker	property		2923	properties		BOOLEAN	read/write		BarGraph	VBA617	TRUE if the limit values are to be displayed as a scale value in the case of the BarGraph object.
+Max	property		2924	properties					BarGraph;3DBarGraph	VBA618	Defines or returns the absolute value in the case of a full value display.
+MaxIndex	property		2924	properties							Shows the highest index of all configurable alarm and status combinations at the "HMIAdvancedStateDisplay" obj
+MaximizeButton	property		2925	properties		BOOLEAN	read/write		ApplicationWindow	VBA619	TRUE if the ApplicationWindow object can be maximized in Runtime.
+MaxZoom	property		2925	properties		LONG	read/write		Layer;GroupDisplay	VBA620,VBA621	Defines or returns the maximum zoom level for the layer.
+MCGUBackColorOn	property		2927	properties		LONG	read/write		GroupDisplay	VBA622	In the case of the GroupDisplay object, defines or returns the background color for the "Went Out Unacknowledg
+MCGUBackFlash	property		2928	properties		BOOLEAN	read/write		GroupDisplay	VBA623	TRUE if the background to the GroupDisplay object is to flash when a message goes out unacknowledged.
+MCGUTextColorOff	property		2929	properties		LONG	read/write		GroupDisplay	VBA624	In the case of the GroupDisplay object, defines or returns the text color for the "Went Out Unacknowledged" st
+MCGUTextColorOn	property		2930	properties		LONG	read/write		GroupDisplay	VBA625	In the case of the GroupDisplay object, defines or returns the background color to the text for the "Went Out 
+MCGUTextFlash	property		2930	properties		BOOLEAN	read/write		GroupDisplay	VBA626	TRUE if the font for the GroupDisplay object is to flash when a message goes out unacknowledged.
+MCKOBackColorOff	property		2931	properties		LONG	read/write		GroupDisplay	VBA627	In the case of the GroupDisplay object, defines or returns the background color for the "Came In" status when 
+MCKOBackColorOn	property		2932	properties		LONG	read/write		GroupDisplay	VBA628	In the case of the GroupDisplay object, defines or returns the background color for the "Came In" status when 
+MCKOBackFlash	property		2933	properties		BOOLEAN	read/write		GroupDisplay	VBA629	TRUE if the background to the GroupDisplay object is to flash when a message goes out unacknowledged.
+MCKOTextColorOff	property		2934	properties		LONG	read/write		GroupDisplay	VBA630	In the case of the GroupDisplay object, defines or returns the text color for the "Came In" status when the fl
+MCKOTextColorOn	property		2935	properties		LONG	read/write		GroupDisplay	VBA631	In the case of the GroupDisplay object, defines or returns the background color to the text for the "Came In" 
+MCKOTextFlash	property		2935	properties		BOOLEAN	read/write		GroupDisplay	VBA632	TRUE if the font for the GroupDisplay object is to flash when a message goes out unacknowledged.
+MCKQBackColorOff	property		2936	properties		LONG	read/write		GroupDisplay	VBA633	In the case of the GroupDisplay object, defines or returns the background color for the "Went Out Acknowledged
+MCKQBackColorOn	property		2937	properties		LONG	read/write		GroupDisplay	VBA634	In the case of the GroupDisplay object, defines or returns the background color for the "Went Out Acknowledged
+MCKQBackFlash	property		2938	properties		BOOLEAN	read/write		GroupDisplay	VBA635	TRUE if the background to the GroupDisplay object is to flash when a message goes out acknowledged.
+MCKQTextColorOff	property		2939	properties		LONG	read/write		GroupDisplay	VBA636	In the case of the GroupDisplay object, defines or returns the text color for the "Went Out Acknowledged" stat
+MCKQTextColorOn	property		2940	properties		LONG	read/write		GroupDisplay	VBA637	In the case of the GroupDisplay object, defines or returns the background color to the text for the "Went Out 
+MCKQTextFlash	property		2940	properties		BOOLEAN	read/write		GroupDisplay	VBA638	TRUE if the font for the GroupDisplay object is to flash when a message goes out acknowledged.
+MCText	property		2941	properties					GroupDisplay	VBA639	Defines or returns the label for the appropriate message class in the case of the GroupDisplay object.
+MenuItems	property		2942	properties					Menu;MenuItem	VBA640	Returns a listing containing all the menu entries in the user-defined menu.
+MenuItemType	property		2943	properties					MenuItem;Menu	VBA641	Returns the type for a user-defined menu entry.
+MenuToolBarConfig	property		2944	properties		STRING	read/write				Specifies the configuration file with the user-defined menu and toolbars for the "HMIPictureWindow" object or 
+MessageClass	property		2944	properties					GroupDisplay	VBA642	Specifies the respective message type (Alarm High, Alarm Low, Warning High, Warning Low, etc.) for which the a
+Min	property		2945	properties					BarGraph;3DBarGraph	VBA643	Defines or returns the absolute value in the case of the smallest value display.
+MinZoom	property		2946	properties					Layer	VBA644	Defines or returns the minimum zoom level for the layer.
+Modified	property		2947	properties					ScriptInfo;Document	VBA645	TRUE if the source code for a script or picture has been changed.
+Moveable	property		2947	properties		BOOLEAN	read/write		PictureWindow;ApplicationWindow	VBA646	TRUE if the ApplicationWindow and PictureWindow objects can be moved in Runtime.
+Name	property		2948	properties					Trigger;SymbolLibrary;Property;HMIObject;Layer;FolderItem;Document;Application	VBA647	Returns the name of the object.
+Name	property		2950	properties					FolderItem	VBA936,VBA536	Returns the name of the animation.
+NegativeValue	property		2951	properties					BinaryResultInfo	VBA648	Use the BinaryResultInfo property to return the BinaryResultInfo object.
+NibbleSelect	property		2952	properties							Only used internally.
+Number	property		2952	properties					Layer	VBA803	Returns the layer number of a "Layer" type object.
+NumberLines	property		2953	properties					TextList	VBA649	TextList Defines for the "TextList object" how many lines the selection list should contain or returns the val
+ObjectName	property		2954	properties					SourceLink;DestLink	VBA650	Depending on the source and destination object types for the direct connection, either defines or returns the 
+ObjectSizeDecluttering	property		2957	properties		BOOLEAN	read/write			VBA651	TRUE, if objects of the specified picture outside of two configured sizes are to be faded out.
+OffsetLeft	property		2958	properties					PictureWindow	VBA652	Defines or returns the distance of the picture from the left edge of the picture window.
+OffsetTop	property		2959	properties					PictureWindow	VBA653	Defines or returns the distance of the picture from the top edge of the picture window.
+OnTop	property		2959	properties		BOOLEAN	read/write		ApplicationWindow	VBA654	TRUE if the ApplicationWindow object is always in the foreground in Runtime.
+Operation	property		2960	properties		BOOLEAN	read/write		HMIObject;Document	VBA655	TRUE if the object can be used or operated in Runtime.
+OperationMessage	property		2961	properties		BOOLEAN	read/write		TextList;OptionGroup;IOField;CheckBox	VBA656	TRUE, if a message should be output upon successful operation.
+OperationReport	property		2962	properties					TextList;OptionGroup;IOField;CheckBox	VBA657	Defines whether the reason for an operation should be logged.
+Orientation	property		2964	properties		BOOLEAN	read/write		TextList;StaticText;OptionGroup;IOField;CheckBox;Button	VBA658	TRUE, when the text in the object should be displayed horizontally.
+OriginalPropertyName	property		2965	properties							Only used internally.
+OutputFormat	property		2965	properties					IOField	VBA659	Defines how the output value shall be displayed, or returns the set value.
+OutputValue	property		2966	properties					TextList;IOField	VBA660	Defines or returns presetting for the value to be displayed.
+OutputValue	property		2967	properties							Specifies the interconnection with any analog / text tag.
+PaintColor_QualityCodeBad	property		2967	properties							Defines the color in which the grid is shown when a poor status exists, for example, if the connection to the 
+PaintColor_QualityCodeUnCertain	property		2967	properties							Defines the color with which the grid is shown in an uncertain status.
+Parent	property		2968	properties					Toolbars;Menu;Document;Views;View;VariableTriggers;VariableTrigger;VariableStateValues;VariableStateValue;Trigger	VBA661	Returns the higher-ranking object in the specified object.
+ParentCookie	property		2971	properties							Only used internally.
+PasswordLevel	property		2971	properties					HMIObject		Defines the authorization for operation (e.g.
+Path	property		2972	properties						VBA663	Returns the full path of the folder in which the specified picture is stored.
+Pathname	property		2973	properties					FolderItem	VBA664	Returns the internal access path to the Components Library for the specified object of the "FolderItem" type.
+PdlProtection	property		2974	properties		BOOLEAN	read/write		RoundButton	VBA854,VBA855,VBA665	Sets a password for a process picture or faceplate type or deletes the password.
+PicDeactTransparent	property		2975	properties		LONG	read/write		RoundButton	VBA666	Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "Disabled" status should be s
+PicDeactUseTransColor	property		2976	properties		BOOLEAN	read/write		RoundButton	VBA667	TRUE, when the transparent color defined by the "PicDeactTransparent" property for the "Disable" status should
+PicDownReferenced	property		2977	properties		BOOLEAN	read/write		RoundButton	VBA668	TRUE if the picture assigned to the "On" status is to be saved in the RoundButton object.
+PicDownTransparent	property		2978	properties		LONG	read/write		RoundButton	VBA669	Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "On" status should be set to 
+PicDownUseTransColor	property		2979	properties		BOOLEAN	read/write		RoundButton	VBA670	TRUE, when the transparent color defined by the "PicDownTransparent" property for the "On" status should be us
+PicReferenced	property		2979	properties		BOOLEAN	read/write		GraphicObject	VBA671	TRUE if the picture assigned to the GraphicObject object is to be referenced and not saved in the object.
+PictAlignment	property		2980	properties							As the "Picture alignment" attribute, it defines the position and scaling of the picture placed on the button 
+PicTransColor	property		2980	properties		LONG	read/write		GraphicObject	VBA672	Defines or returns which color of the assigned bitmap object (.bmp, .dib) should be set to "transparent".
+PictureDeactivated	property		2981	properties					RoundButton	VBA673	Defines the picture to be displayed in the "Disable" status or returns the picture name.
+PictureDown	property		2982	properties					RoundButton	VBA674	Defines the picture to be displayed in the "On" status or returns the picture name.
+PictureName	property		2983	properties					PictureWindow	VBA675	Defines the picture to be displayed in the picture window in Runtime or returns the picture name.
+PictureUp	property		2984	properties					RoundButton;Button	VBA676	Defines the picture to be displayed in the "Off" status or returns the picture name.
+PicUpReferenced	property		2985	properties		BOOLEAN	read/write		RoundButton	VBA677	TRUE if the picture assigned to the "Off" status is to be saved in the RoundButton object.
+PicUpTransparent	property		2986	properties		LONG	read/write		RoundButton	VBA678	Defines or returns which color of the bitmap object (.bmp, .dib) assigned to the "Off" status should be set to
+PicUpUseTransColor	property		2987	properties		BOOLEAN	read/write		RoundButton	VBA679	TRUE, when the transparent color defined by the "PicUpTransparent" property for "Off" status should be used.
+PicUseTransColor	property		2988	properties		BOOLEAN	read/write		GraphicObject	VBA680	TRUE if the transparent color defined with the "PicTransColor" property is to be used for the "Deactivated" st
+Pinnable	property		2989	properties					PictureWindow		Only used internally.
+Pinned	property		2989	properties					PictureWindow		Only used internally.
+PointCount	property		2990	properties					PolyLine;Polygon	VBA681	Defines or returns the number of corner points in the case of the Polygon and Polyline objects.
+Position	property		2991	properties					ToolbarItem;MenuItem;Menu	VBA683	The value for position determines the sequence, in which menu entries and icons are assigned in user-defined m
+PositiveValue	property		2992	properties					BinaryResultInfo	VBA684	Defines the value for the dynamic property if the configured tag returns a non-zero value, or returns the valu
+PredefinedAngels	property		2993	properties					3DBarGraph	VBA685	Defines or returns the depth of the display of the 3DBarGraph object.
+Pressed	property		2993	properties		BOOLEAN	read/write		RoundButton	VBA686	TRUE, when the Button or RoundButton object is pressed.
+Process	property		2995	properties					OptionGroup;CheckBox;BarGraph;3DBarGraph	VBA687	Defines or returns presetting for the value to be displayed.
+Process	property		2996	properties							Here the first tag is stored that is used for status value calculation for the "HMIAdvancedStateDisplay" objec
+Process1	property		2996	properties							Here the second tag is stored that is used for status value calculation for the "HMIAdvancedStateDisplay" obje
+Process2	property		2996	properties							Here the third tag is stored that is used for status value calculation for the "HMIAdvancedStateDisplay" objec
+Process3	property		2996	properties							Here the fourth tag is stored that is used for status value calculation for the "HMIAdvancedStateDisplay" obje
+ProfileName	property		2997	properties						VBA688	Returns the name of the specified application.
+ProgID	property		2997	properties					ActiveXControl	VBA689	Returns the ProgID of an ActiveX Control.
+ProjectName	property		2998	properties						VBA690	Returns the project name.
+ProjectType	property		2999	properties						VBA691	Returns the project type.
+Properties	property		3000	properties					HMIObject		Returns a Properties listing containing all the properties of the specified object.
+Prototype	property		3001	properties		BOOLEAN	read/write		ScriptInfo	VBA692,VBA816	Returns the function heading of a script.
+QualityCodeStateValues	property		3004	properties					QualityCodeStateValues	VBA817	Returns the QualityCodeStateValues listing.
+Radius	property		3006	properties					RoundButton;PieSegment;CircularArc;Circle	VBA693	Defines or returns the radius in the case of the following objects: • Circle: Radius in pixels (0 to 10000) • 
+RadiusHeight	property		3007	properties					EllipseSegment;EllipseArc;Ellipse	VBA694	Defines or returns the vertical radius in pixels (0 to 5000) in the case of elliptical objects (Ellipse, Ellip
+RadiusWidth	property		3007	properties					EllipseSegment;EllipseArc;Ellipse	VBA695	Defines or returns the horizontal radius in pixels (0 to 5000) in the case of elliptical objects (Ellipse, Ell
+Ranges	property		3008	properties						VBA931,VBA932	Returns the ranges of an animation.
+RangeTo	property		3010	properties					AnalogResultInfos;AnalogResultInfo		Defines or returns the analog value range.
+ReferenceRotationLeft	property		3010	properties					PolyLine;Polygon;Line	VBA696	Defines or returns the X-coordinate of the reference point about which the object should be rotated in Runtime
+ReferenceRotationTop	property		3011	properties					PolyLine;Polygon;Line	VBA697	Defines or returns the Y-coordinate of the reference point about which the object should be rotated in Runtime
+Relevant	property		3012	properties		BOOLEAN	read/write		Group	VBA698	TRUE when the "GroupDisplay", "AdvancedAnalogDisplay" or "AdvancedStateDisplay" object is taken into account w
+ResultType	property		3013	properties						VBA699	Defines or returns the value range evaluation type in the Dynamic dialog.
+ResultType	property		3014	properties						VBA937	Specifies, or returns, the data type of the range of an animation.
+RightComma	property		3014	properties					BarGraph	VBA700	Defines or returns the number of decimal places (0 to 20) for the BarGraph object.
+RotationAngle	property		3015	properties					PolyLine;Polygon;Line	VBA701	StaticText, Line, Polygon and PolyLine Defines or returns the rotation angle of the following objects in degre
+RoundCornerHeight	property		3016	properties					RoundRectangle	VBA702	Defines or returns the "Corner Radius X" of the RoundRectangle object.
+RoundCornerWidth	property		3017	properties					RoundRectangle	VBA703	Defines or returns the "Corner Radius Y" of the RoundRectangle object.
+SameSize	property		3019	properties					GroupDisplay	VBA704	TRUE, when all four buttons of a Group Display object have the same size.
+ScaleColor	property		3019	properties		LONG	read/write		BarGraph	VBA705	Defines or returns the color of the scale.
+ScaleTicks	property		3020	properties					BarGraph	VBA706	Defines or returns the number of scale sections for the BarGraph object.
+Scaling	property		3021	properties		BOOLEAN	read/write		BarGraph	VBA707	TRUE if a scale is also used to display the values in the case of the BarGraph object.
+ScalingMode	property		3022	properties							Defines the size to display the objects of the faceplate instance.
+ScalingType	property		3022	properties					BarGraph	VBA708	Defines or returns the type of bar scaling.
+ScriptType	property		3023	properties					ScriptInfo	VBA709	Returns the script type (C or VBS) which was used to make a property or event dynamic.
+ScrollBars	property		3024	properties		BOOLEAN	read/write		PictureWindow	VBA710	TRUE if the picture window has scroll bars in Runtime.
+ScrollPositionX	property		3025	properties					PictureWindow	VBA808	Specifies the horizontal positioning of the scroll bar in a picture window with slider, or returns its value.
+ScrollPositionY	property		3026	properties					PictureWindow	VBA809	Specifies the vertical positioning of the scroll bar in a picture window with slider, or returns its value.
+ScrollPosX	property		3027	properties					View		Defines or returns the X position of the scroll bars for the View object.
+ScrollPosY	property		3028	properties					View		Defines or returns the Y position of the scroll bars for the View object.
+SelBGColor	property		3029	properties		LONG	read/write		TextList		Defines or returns the background color for the selected entry in the case of the TextList object.
+Selected	property		3030	properties		BOOLEAN	read/write			VBA714	TRUE if an object is selected in the picture.
+Selection	property		3031	properties					Document	VBA715	Returns a listing containing all the objects selected in the specified picture.
+SelIndex	property		3031	properties							Defines or returns the index of which the associated text is highlighted in the combobox or list box.
+SelText	property		3032	properties							Shows the text defined with the "SelIndex" property which is highlighted in the ComboBox or ListBox object.
+SelTextColor	property		3032	properties					TextList	VBA716	Defines or returns the text color for the selected entry in the TextList object.
+ServerName	property		3033	properties					ActiveXControl	VBA717	Returns the name of the specified ActiveX Control or of the embedded object.
+ServerPrefix	property		3033	properties					PictureWindow	VBA718	Defines the server which will hold the picture that is displayed in the picture window in Runtime, or returns 
+ShortCut	property		3034	properties					ToolbarItem;MenuItem	VBA719	Defines or returns a shortcut key sequence for a user-defined menu entry or user-defined icon.
+ShowBadTagState	property		3037	properties							Determines if the object is grayed out when a bad quality code or tag status is detected.
+SignificantMask	property		3037	properties					GroupDisplay		Needed in Runtime for displaying the active message class with the highest priority in the GroupDisplay object
+Simulation	property		3037	properties							Specifies the interconnection with any tag that is used for simulation.
+SimulationBit	property		3037	properties							Shows the bit position of the linked simulation tags that is used for evaluation.
+Size	property		3038	properties					LanguageFont	VBA721	Defines or returns the font size in points for a language-dependent font.
+Sizeable	property		3039	properties		BOOLEAN	read/write		PictureWindow;ApplicationWindow	VBA722	TRUE if the size of the ApplicationWindow and PictureWindow objects can be changed in Runtime.
+SmallChange	property		3040	properties						VBA723	Defines how many steps the controller can be moved with one mouse click or returns the value.
+SnapToGrid	property		3040	properties						VBA724	TRUE if objects in the picture are aligned on the grid (which is invisible).
+SourceLink	property		3041	properties					SourceLink;DirectConnection	VBA725	Returns the Source object.
+SourceCode	property		3043	properties					ScriptInfo	VBA726	Defines or returns the source code of a C script or VB script.
+StartAngle	property		3045	properties					PieSegment;EllipseSegment;EllipseArc;CircularArc	VBA727	Defines or returns the start of the object for the CircularArc, EllipseArc, EllipseSegment and PieSegment obje
+StatusText	property		3045	properties					ToolbarItem;MenuItem	VBA728	Defines or returns the text that will be displayed in the status bar when you point with the mouse to a user-d
+SubMenu	property		3047	properties					MenuItem	VBA730	Returns a MenuItems listing if the specified object is the "SubMenu" type.
+SymbolLibraries	property		3048	properties						VBA731	Returns a SymbolLibraries listing containing objects of the "SymbolLibrary" type.
+TabOrderAlpha	property		3048	properties						VBA734	Defines or returns the position of the object in the TAB sequence for the alpha / tab order cursor.
+TabOrderAllHMIObjects	property		3049	properties		BOOLEAN	read/write		Document	VBA733	TRUE if all the objects in a picture are to be included in the configured TAB sequence.
+TabOrderKeyboard	property		3050	properties		BOOLEAN	read/write		Document	VBA735	TRUE if objects with a keyboard operation event configured to them are to be included in the configured TAB se
+TabOrderMouse	property		3051	properties		BOOLEAN	read/write		Document	VBA736	TRUE if objects with a mouse operation event configured to them are to be included in the configured TAB seque
+TabOrderOtherAction	property		3052	properties		BOOLEAN	read/write		Document	VBA737	TRUE if objects with an event other than a mouse or keyboard operation event configured to them are to be incl
+TabOrderSwitch	property		3053	properties						VBA732	Defines or returns the position of the object in the TAB sequence.
+Tag	property		3054	properties					ToolbarItem;MenuItem	VBA738	Defines or returns information text for a user-defined menu entry or user-defined icon.
+Tag	property		3056	properties						VBA938	Assigns an HMI tag to the animation of a picture object.
+Tag	property		3056	properties							Is used for the "Graphic Object Update Wizard" tool and is not evaluated for the "HMIAdvancedAnalogDisplay" an
+tagname	property		3056	properties							Is used for the "Graphic Object Update Wizard" tool and is not evaluated for the "HMIAdvancedAnalogDisplay" an
+TagPrefix	property		3057	properties					PictureWindow	VBA739	Defines or returns the tag prefix for all the tags contained in the Picture Window object.
+TagScaleParam1	property		3058	properties							Sets the value1 for the value range process.
+TagScaleParam2	property		3058	properties							Sets the value2 for the value range process.
+TagScaleParam3	property		3059	properties							Sets the value3 for the value range process.
+TagScaleParam4	property		3059	properties							Sets the value4 for the value range process.
+TagStartvaluePersistence	property		3059	properties							Defines whether an internal tag is set as persistent.
+tagtype	property		3059	properties							Is used for the "Graphic Object Update Wizard" tool and is not evaluated for the "HMIAdvancedAnalogDisplay" an
+Template	property		3059	properties					ApplicationWindow		Returns the template for displaying the window content of the "ApplicationWindow" object.
+Text	property		3060	properties					Button;StaticText;OptionGroup;CheckBox	VBA740	Defines or returns the labeling for an object.
+TextBiblIDs	property		3061	properties					TextList;OptionGroup;CheckBox	VBA911,VBA912	Only used internally.
+TitleBackColorActiveEnd	property		3063	properties					PictureWindow		Only used internally.
+TitleBackColorActiveStart	property		3064	properties					PictureWindow		Only used internally.
+TitleBackColorInactiveEnd	property		3064	properties					PictureWindow		Only used internally.
+TitleBackColorInactiveStart	property		3064	properties					PictureWindow		Only used internally.
+TitleForeColorActive	property		3064	properties					PictureWindow		Only used internally.
+TitleForeColorInactive	property		3065	properties					PictureWindow		Only used internally.
+Toggle	property		3065	properties		BOOLEAN	read/write		RoundButton	VBA741	TRUE, if the button or round button should lock after being operated in Runtime.
+ToleranceHigh	property		3066	properties					BarGraph	VBA742	Defines or returns the limit value for "Tolerance high".
+ToleranceLow	property		3067	properties					BarGraph	VBA743	Defines or returns the limit value for "Tolerance low".
+ToolbarItems	property		3068	properties					ToolbarItem;Toolbar	VBA744	Returns a listing containing all the elements (icons and separation lines) of a user-defined toolbar.
+ToolbarItemType	property		3068	properties						VBA353	Returns the type of the "HMIToolbarItem" object of a user-defined toolbar as a "string".
+ToolTipText	property		3069	properties					ToolbarItem;HMIObject	VBA745,VBA823	Defines or returns the text that will be displayed as a Tooltip when you run the mouse over an object (HMIObje
+Top	property		3070	properties					View;HMIObject	VBA746	Defines or returns the Y-coordinate of an object (measured from the top left edge of the picture) in pixels.
+TopConnectedObjectName	property		3071	properties							Returns the name of the end object to which the connector is connected.
+TopConnectedConnectionPointIndex	property		3072	properties							Returns the connection point on the object to which the connector is connected.
+Transparency	property		3072	properties						VBA849	Defines the degree of transparency of the object display.
+Trend	property		3073	properties		BOOLEAN	read/write		BarGraph	VBA747	TRUE if the trend or tendency of the measured value being monitored (rising or falling) is to be indicated by 
+trend	property		3073	properties							Is used for the "Graphic Object Update Wizard" tool and is not evaluated for the "HMIAdvancedAnalogDisplay" an
+TrendColor	property		3074	properties		LONG	read/write		BarGraph	VBA748	Defines or returns the color of the trend display.
+Trigger	property		3075	properties					Trigger;ScriptInfo	VBA749	Returns a Trigger object.
+Type	property		3075	properties					Trigger;ToolbarItem;SourceLink;Property;HMIObject;FolderItem;DestLink	VBA750	Returns or defines the type of an object.
+TypeAlarmHigh	property		3076	properties					BarGraph	VBA751	TRUE, when the upper limit value, at which an alarm is triggered, should be evaluated as a percentage.
+TypeAlarmLow	property		3077	properties					BarGraph	VBA752	TRUE, when the lower limit value, at which an alarm is triggered, should be evaluated as a percentage.
+TypeLimitHigh4	property		3078	properties		BOOLEAN	read/write		BarGraph	VBA753	TRUE, when the "Reserve 4" upper limit value should be evaluated as a percentage.
+TypeLimitHigh5	property		3079	properties		BOOLEAN	read/write		BarGraph	VBA754	TRUE, when the "Reserve 5" upper limit value should be evaluated as a percentage.
+TypeLimitLow4	property		3080	properties		BOOLEAN	read/write		BarGraph	VBA755	TRUE, when the "Reserve 4" lower limit value should be evaluated as a percentage.
+TypeLimitLow5	property		3081	properties		BOOLEAN	read/write		BarGraph	VBA756	TRUE, when the "Reserve 5" lower limit value should be evaluated as a percentage.
+TypeToleranceHigh	property		3082	properties		BOOLEAN	read/write		BarGraph	VBA757	TRUE, when the "Tolerance high" lower limit value should be evaluated as a percentage.
+TypeToleranceLow	property		3083	properties		BOOLEAN	read/write		BarGraph	VBA758	TRUE, when the "Tolerance low" lower limit value should be evaluated as a percentage.
+TypeWarningHigh	property		3084	properties		BOOLEAN	read/write		BarGraph	VBA759	TRUE, when the "Warning high" lower limit value should be evaluated as a percentage.
+TypeWarningLow	property		3085	properties		BOOLEAN	read/write		BarGraph	VBA760	TRUE, when the "Warning low" lower limit value should be evaluated as a percentage.
+Underlined	property		3086	properties		BOOLEAN	read/write		LanguageFont	VBA761	TRUE if the font attribute "Underline" is set for the language-dependent text in the object.
+UnselBGColor	property		3088	properties		LONG	read/write		TextList	VBA762	Defines or returns the background color of entries in the text list object which are not selected.
+UnselTextColor	property		3088	properties		LONG	read/write		TextList	VBA763	In the case of the TextList object, defines or returns the color of text in the selection list for entries tha
+UpdateCycle	property		3089	properties					PictureWindow	VBA764	Defines or returns the type and frequency of updates to the picture window in Runtime.
+UseEventState	property		3090	properties							Specifies for the "HMIAdvancedStateDisplay" object whether the group value is evaluated for the representation
+UseGlobalAlarmClasses	property		3092	properties							Defines whether to use globally configured alarm classes to visualize message events.
+UseGlobalSettings	property		3092	properties							Specify whether to use global settings to assign message events to the buttons visualized in the group view.
+UserValue1	property		3093	properties					GroupDisplay	VBA765,VBA766	Defines or returns any value in the case of the GroupDisplay object.
+UserValue3	property		3094	properties					GroupDisplay	VBA767	Defines or returns any value in the case of the GroupDisplay object.
+UserValue4	property		3095	properties					GroupDisplay	VBA768	Defines or returns any value in the case of the GroupDisplay object.
+UseValueText	property		3096	properties							Specifies whether a text tag is used instead of a formatted analog value.
+Value	property		3097	properties					Property	VBA769	Returns or defines the value of an object property.
+VALUE_ACCESS_FAULT	property		3098	properties					VariableStateValue	VBA770	Defines or returns the value that will be assigned to the dynamic property if tag status "Access to tag not pe
+VALUE_ADDRESS_ERROR	property		3100	properties					VariableStateValue	VBA771	Defines or returns the value that will be assigned to the dynamic property if tag status "Addressing error" oc
+VALUE_BAD_COMMLUV	property		3102	properties					QualityCodeStateValue	VBA818	Specifies the value assigned to a dynamized property if quality code "bad, no communication (last usable value
+VALUE_BAD_COMMNUV	property		3105	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad, no communication (last usable value
+VALUE_BAD_CONFERROR	property		3108	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad, no communication, value not accepte
+VALUE_BAD_DEVICE	property		3111	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "bad, device failure" occurs, or returns it
+VALUE_BAD_MISCSTATES	property		3114	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad miscellaneous states" occurs, or ret
+VALUE_BAD_NONSPECIFIC	property		3117	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad, non-specific" occurs, or returns it
+VALUE_BAD_NOTCONNECTED	property		3120	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "bad, not connected" occurs, or returns its
+VALUE_BAD_OUTOFSERV	property		3123	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "bad, out of service" occurs, or returns it
+VALUE_BAD_PROCRELNOM	property		3126	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad, process related, no maintenance" oc
+VALUE_BAD_PROCRELSUB	property		3129	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "bad, process related, substitute value" 
+VALUE_CONVERSION_ERROR	property		3132	properties					VariableStateValue	VBA772	Defines or returns the value that will be assigned to the dynamic property if tag status "Conversion error" oc
+VALUE_HANDSHAKE_ERROR	property		3134	properties					VariableStateValue	VBA773	Defines or returns the value that will be assigned to the dynamic property if tag status "Handshake error" occ
+VALUE_HARDWARE_ERROR	property		3136	properties					VariableStateValue	VBA774	Defines or returns the value that will be assigned to the dynamic property if tag status "No network module" o
+VALUE_HIGHLIMITED	property		3138	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "high limited" occurs, or returns its val
+VALUE_INVALID_KEY	property		3141	properties					VariableStateValue	VBA775	Defines or returns the value that will be assigned to the dynamic property if tag status "Tag not found" occur
+VALUE_LOWLIMITED	property		3143	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "low limited" occurs, or returns its valu
+VALUE_MAX_LIMIT	property		3146	properties					VariableStateValue	VBA776	Defines or returns the value that will be assigned to the dynamic property if tag status "Upper limit exceeded
+VALUE_MAX_RANGE	property		3148	properties					VariableStateValue	VBA777	Defines or returns the value that will be assigned to the dynamic property if tag status "Format upper limit e
+VALUE_MIN_LIMIT	property		3150	properties					VariableStateValue	VBA778	Defines or returns the value that will be assigned to the dynamic property if tag status "Lower limit exceeded
+VALUE_MIN_RANGE	property		3152	properties					VariableStateValue	VBA779	Defines or returns the value that will be assigned to the dynamic property if tag status "Format lower limit e
+VALUE_NOT_ESTABLISHED	property		3154	properties					VariableStateValue	VBA780	Defines or returns the value that will be assigned to the dynamic property if tag status "No check-back messag
+VALUE_SERVERDOWN	property		3156	properties					VariableStateValue	VBA781	Defines or returns the value that will be assigned to the dynamic property if tag status "Server not available
+VALUE_STARTUP_VALUE	property		3158	properties					VariableStateValue	VBA782	Defines or returns the value that will be assigned to the dynamic property if tag status "Start value" occurs.
+VALUE_TIMEOUT	property		3160	properties					VariableStateValue	VBA783	Defines or returns the value that will be assigned to the dynamic property if tag status "No connection" occur
+VALUE_UNCERT_ENGVHIGHLIM	property		3162	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain, engineering unit range violat
+VALUE_UNCERT_ENGVLOWLIM	property		3165	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain, engineering unit range violat
+VALUE_UNCERT_ENGVONLIM	property		3168	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain, engineering unit range violat
+VALUE_UNCERT_INITVAL	property		3171	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "uncertain, initial value" occurs, or retur
+VALUE_UNCERT_LUV	property		3174	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "uncertain, last usable value" occurs, or r
+VALUE_UNCERT_MAINTDEM	property		3177	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "uncertain, maintenance demanded" occurs, o
+VALUE_UNCERT_MISCSTATES	property		3180	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain miscellaneous states" occurs, 
+VALUE_UNCERT_NONSPECIFIC	property		3183	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain, non- specific" occurs, or ret
+VALUE_UNCERT_PROCRELNOM	property		3186	properties					QualityCodeStateValue	VBA770	Specifies the value assigned to a dynamized property if quality code "uncertain, process related, no maintenan
+VALUE_UNCERT_SIMVAL	property		3189	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "uncertain, simulated value" occurs, or ret
+VALUE_UNCERT_SUBSTSET	property		3192	properties					QualityCodeStateValue	VBA770	Specifies a value assigned to a dynamized property if quality code "uncertain, substitute set" occurs, or retu
+VariablesExist	property		3195	properties					DynamicDialog		TRUE when all the tags used in the source code of a DynamicDialog object are defined.
+VariableStateChecked	property		3195	properties		BOOLEAN	read/write			VBA785	TRUE if the status of the specified tag is used in the dynamic dialog for dynamization.
+VariableStateType	property		3197	properties						VBA819	Returns the type of tag monitoring used to dynamize a property or an event: No monitoring, quality code, or ta
+VariableStateValues	property		3197	properties					VariableStateValues;DynamicDialog	VBA786	Returns the VariableStateValues listing.
+VariableTriggers	property		3199	properties					VariableTriggers	VBA787	Returns the VariableTriggers listing.
+VarName	property		3199	properties					VariableStateValue	VBA788	Defines the tag whose status is to be used in the Dynamic dialog for the purpose of dynamics, or returns the n
+VBAVersion	property		3200	properties						VBA789	Returns the VBA version number.
+VBE	property		3201	properties					Application		Returns the VB Extensibility object.
+Version	property		3201	properties						VBA791	Returns the version number of the specified application.
+Views	property		3201	properties					Views	VBA792	Returns the Views listing.
+Visible	property		3202	properties		BOOLEAN	read/write		ToolbarItem;MenuItem;HMIObject;Document;Toolbar;Menu;Application	VBA793	TRUE if the specified object is intended to be visible.
+WarningHigh	property		3203	properties					BarGraph	VBA794	Defines or returns the high limit value "Warning High" in the case of the BarGraph object.
+WarningLow	property		3204	properties					BarGraph	VBA795	Defines or returns the low limit value "Warning Low" in the case of the BarGraph object.
+Width	property		3205	properties						VBA796	Defines or returns the width of an object in pixels.
+WinCCStyle	property		3207	properties							Defines the style in which the object is displayed.
+WindowBorder	property		3207	properties		BOOLEAN	read/write		PictureWindow;ApplicationWindow	VBA797	TRUE if it is intended that the application window or picture window shall be displayed with a border in Runti
+WindowMonitorNumber	property		3208	properties							Defines the monitor on which the picture window is displayed.
+WindowPositionMode	property		3209	properties							Defines the position and scaling of the picture window on the screen.
+WindowsStyle	property		3209	properties							Defines whether the object is displayed in the Windows style of WinCC version 6.2.
+WindowState	property		3210	properties						VBA798	Returns the status of the window containing the specified application.
+ZeroPoint	property		3211	properties					BarGraph	VBA799	Defines or returns the position of the zero point on the bar in the case of the BarGraph object.
+ZeroPointValue	property		3211	properties					BarGraph;3DBarGraph	VBA800	Defines or returns the absolute value for the zero point.
+Zoom	property		3212	properties						VBA801	Defines or returns the zoom factor.

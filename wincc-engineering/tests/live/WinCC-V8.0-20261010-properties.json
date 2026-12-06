@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "picture": {
+    "mode": "active",
+    "name": "NewPdl31"
+  },
+  "operations": [
+    {
+      "action": "update",
+      "name": "skill_live_rect_vbs",
+      "properties": {
+        "Left": 40,
+        "Top": 40,
+        "Width": 160,
+        "Height": 80
+      }
+    },
+    {
+      "action": "create",
+      "name": "skill_live_rect_c",
+      "objectType": "HMIRectangle",
+      "properties": {
+        "Left": 260,
+        "Top": 40,
+        "Width": 160,
+        "Height": 80
+      }
+    },
+    {
+      "action": "create",
+      "name": "skill_live_button",
+      "objectType": "HMIButton",
+      "properties": {
+        "Left": 40,
+        "Top": 160,
+        "Width": 160,
+        "Height": 40
+      },
+      "text": "Live test"
+    },
+    {
+      "action": "create",
+      "name": "skill_live_circle",
+      "objectType": "HMICircle",
+      "properties": {
+        "Left": 260,
+        "Top": 160,
+        "Width": 80,
+        "Height": 80
+      },
+      "borderColorRgb": [20, 130, 80]
+    }
+  ]
+}

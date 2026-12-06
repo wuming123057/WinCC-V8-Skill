@@ -1,0 +1,114 @@
+﻿{
+    "SchemaVersion":  2,
+    "Status":  "Preflighted",
+    "Validation":  "ReadOnlyPreflight",
+    "PictureMode":  "active",
+    "PictureName":  "NewPdl31.PDL",
+    "TargetConfirmation":  "Operator",
+    "Connected":  true,
+    "NewPictureCreated":  false,
+    "Saved":  false,
+    "NeedsReview":  false,
+    "OperationCount":  2,
+    "Succeeded":  0,
+    "Failed":  0,
+    "NotRun":  2,
+    "Results":  [
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_vbs",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "VBS",
+                        "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test\" \u0026 vbCrLf",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "NotRun",
+                        "Change":  null,
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  false,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  false,
+                        "ReadbackVerified":  false,
+                        "Compiled":  null,
+                        "Error":  null
+                    },
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_c",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "C",
+                        "SourceCode":  "printf(\"WinCC skill live C test\\r\\n\");",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "NotRun",
+                        "Change":  null,
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  false,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  false,
+                        "ReadbackVerified":  false,
+                        "Compiled":  null,
+                        "Error":  null
+                    }
+                ],
+    "Error":  null,
+    "ManifestHash":  "d2d3bfd206d175f75ec028a775755d3afcfc347156bff8364a09aaee5adf2741",
+    "SnapshotHash":  "aa3d2d33d1184e2140fc64a77e1b780c9dde57081a8db4c07cbf731d730b04d1",
+    "ResolvedCreationTypes":  {
+                                  "hmiActionCreationTypeVBScript":  1,
+                                  "hmiActionCreationTypeCScript":  0
+                              },
+    "Preflight":  [
+                      {
+                          "Name":  "skill_live_rect_vbs",
+                          "Status":  "Ready",
+                          "Change":  "Create",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_vbs",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+
+                                                       ]
+                                       },
+                          "Error":  null
+                      },
+                      {
+                          "Name":  "skill_live_rect_c",
+                          "Status":  "Ready",
+                          "Change":  "Create",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_c",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+
+                                                       ]
+                                       },
+                          "Error":  null
+                      }
+                  ],
+    "MutationAttempted":  false,
+    "RuntimeVerified":  false,
+    "TagDependenciesVerification":  "NotChecked"
+}

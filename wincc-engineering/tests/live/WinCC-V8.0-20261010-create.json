@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "picture": {
+    "mode": "new"
+  },
+  "operations": [
+    {
+      "action": "create",
+      "name": "skill_live_rect_vbs",
+      "objectType": "HMIRectangle"
+    }
+  ]
+}

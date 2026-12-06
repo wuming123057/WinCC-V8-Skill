@@ -1,0 +1,1185 @@
+page	language	section	titles	apis	ids	code_lines
+29	vbs	1.6 Use of CrossReference		TagName,Tags	VBS1	2
+30	vbs	1.6 Use of CrossReference		ScreenName,BaseScreenName	VBS2	2
+68	vbs	1.10.1 Creating and Editing Actions		BackColor,Item,Tags	VBS143,VBS144,VBS145	10
+88	vbs	1.10.7.2 Animation trigger		Position,Item,Left,ScreenItems		6
+97	vbs	1.12 How to use channel methods		Trace		9
+135	vbs	1.15.2.3 Alarms object (list)		State,UserName,Comment	VBS360	5
+136	vbs	1.15.2.4 AlarmLogs Object		AlarmLogs,Restore,Logging,Trace	VBS187	2
+138	vbs	1.15.2.5 DataItem Object		DataSet,Value,Name,Trace	VBS163,VBS164	5
+140	vbs	1.15.2.7 DataSet Object (List)		DataLogs,Restore,Logging,Trace	VBS188	2
+142	vbs	1.15.2.7 DataSet Object (List)		Remove,DataSet,Value,Trace	VBS162	3
+144	vbs	1.15.2.8 HMIRuntime Object		Stop,Trace	VBS3	2
+145	vbs	1.15.2.10 Layer Object		BackColor,Item	VBS195	1
+146	vbs	1.15.2.10 Layer Object	Parent Object		VBS4	0
+149	vbs	1.15.2.13 ProcessValue Object		Restore,Logging,Trace	VBS189	2
+151	vbs	1.15.2.15 Project Object		Path,ActiveProject,Name,Trace	VBS159	2
+155	vbs	1.15.2.16 ScreenItem Object	Example: How to Read Tag Values (页 1029); Example: Writing tag values (页 1027)	Radius,Item,ScreenItems	VBS5	5
+157	vbs	1.15.2.17 ScreenItems Object (List)	Example: How to Read Tag Values (页 1029)	Control,Count,Item,ScreenItems	VBS196,VBS197,VBS6	14
+159	vbs	1.15.2.18 Screen Object	Parent Object	Screen,Width,BaseScreenName,Screens	VBS7	6
+162	vbs	1.15.2.19 Screens Object (List)		ScreenName,BaseScreenName,Screens	VBS8,VBS9	3
+163	vbs	1.15.2.20 SmartTags Object		BaseScreenName,Screens	VBS10,VBS11,VBS12	3
+164	vbs	1.15.2.20 SmartTags Object			VBS306,VBS307,VBS308	5
+166	vbs	1.15.2.21 Tag Object	Example: Declaration of a VBScript "lngVar" tag:	Value,Tags	VBS13,VBS14	7
+169	vbs	1.15.2.23 TagSet Object (List)	Example: Writing tag values (页 1027)	Tags	VBS15,VBS16	4
+170	vbs	1.15.2.23 TagSet Object (List)		CreateTagSet,Tags	VBS169	2
+171	vbs	1.15.2.23 TagSet Object (List)	Build a Reference to the TagSet Object; Example: How to Read Tag Values (页 1029); Example: Writing tag values (页 1027)	Write,CreateTagSet,Tags	VBS168	3
+173	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS17	3
+175	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS18	3
+177	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS19	3
+179	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS20	3
+181	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS21	3
+183	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS22	3
+185	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS23	3
+187	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS24	3
+189	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS25	3
+191	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS26	3
+193	vbs	1.15.3.2 Standard objects		RoundCornerHeight,Type,Item,Name,Trace,ScreenItems	VBS27	14
+195	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS28	4
+196	vbs	1.15.3.2 Standard objects		RoundCornerHeight,Type,ObjectName,Item,Trace,ScreenItems	VBS29	14
+199	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS30	3
+201	vbs	1.15.3.2 Standard objects		Left,ScreenItems	VBS31	3
+203	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS32	5
+204	vbs	1.15.3.3 Smart objects		Layer00Value,Type,Item,Name,Trace,ScreenItems	VBS148	14
+207	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS33	3
+209	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS34	5
+210	vbs	1.15.3.3 Smart objects		LimitHigh4,Type,Item,Name,Trace,ScreenItems	VBS147	14
+215	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS35	3
+217	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS36	3
+218	vbs	1.15.3.3 Smart objects		Control,ScreenItems	VBS37,VBS38	9
+220	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS39	3
+223	vbs	1.15.3.3 Smart objects	Graphic Object	Left,ScreenItems	VBS309	3
+224	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS40	3
+226	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS21	3
+227	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS21	3
+228	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS21	3
+229	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS41,VBS42	7
+230	vbs	1.15.3.3 Smart objects		ScreenItems	VBS43	6
+232	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS44	3
+235	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS383	3
+237	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS45	3
+240	vbs	1.15.3.3 Smart objects		Left,ScreenItems	VBS46	3
+242	vbs	1.15.3.4 Windows objects		Left,ScreenItems	VBS47	4
+244	vbs	1.15.3.4 Windows objects		Text,Button,Type,ObjectName,Item,Trace,ScreenItems	VBS48	13
+247	vbs	1.15.3.4 Windows objects		Left,ScreenItems	VBS49	3
+249	vbs	1.15.3.4 Windows objects		Left,ScreenItems	VBS50	3
+252	vbs	1.15.3.4 Windows objects		Left,ScreenItems	VBS51	3
+253	vbs	1.15.3.4 Windows objects		Radius,ScreenItem,Text,Button,Type,ObjectName,Item,Trace,ScreenItems	VBS52	18
+256	vbs	1.15.3.4 Windows objects		Left,ScreenItems	VBS53	5
+257	vbs	1.15.3.4 Windows objects		BevelColorUp,Slider,BorderStyle,ScreenItem,Control,Type,ObjectName,Item,Trace,ScreenItems	VBS194	19
+260	vbs	1.15.3.5 Tube objects		Left,ScreenItems	VBS24,VBS21	6
+261	vbs	1.15.3.5 Tube objects		Left,ScreenItems	VBS21	3
+262	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS24	3
+263	vbs	1.15.3.6 Controls		ScreenItems	VBS153,VBS154	8
+264	vbs	1.15.3.6 Controls		DataXY,Control	VBS151	5
+272	vbs	1.15.3.6 Controls		Count,Item,Trace,ScreenItems	VBS371	10
+289	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS64	3
+297	vbs	1.15.3.6 Controls		MsgFilterSQL,GetMessageColumn,Visible,Item,ScreenItems	VBS366	12
+298	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS55	3
+305	vbs	1.15.3.6 Controls		GetYAxisCollection,MeasurePoints,GetXAxisCollection,Color,GetTrendWindowCollection,GetTrendCollection,Item,Name,ScreenItems	VBS363	24
+306	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS58	3
+309	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS60	3
+316	vbs	1.15.3.6 Controls		GetTimeColumn,GetValueColumnCollection,Caption,Trend,TagName,Item,ScreenItems		19
+323	vbs	1.15.3.6 Controls		LineWidth,GetTimeAxisCollection,GetValueAxisCollection,Color,GetTrendWindowCollection,GetTrendCollection,TagName,Item,Name,ScreenItems	VBS361	38
+329	vbs	1.15.3.6 Controls		CalculateStatistic,GetStatisticResultColumnCollection,Item,ScreenItems	VBS364	13
+330	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS63	4
+332	vbs	1.15.3.6 Controls		BevelColorUp,Slider,BorderStyle,ScreenItem,Control,Type,ObjectName,Item,Trace,ScreenItems	VBS193	19
+340	vbs	1.15.3.6 Controls		ServerExport,UserArchiveControl,Print,GetColumn,Item,ScreenItems		17
+341	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS54	3
+344	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS57	3
+349	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS59	3
+352	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS60	3
+357	vbs	1.15.3.6 Controls		Left,ScreenItems	VBS61	5
+358	vbs	1.15.3.6 Controls		Text,Button,Caption,Control,Type,ObjectName,Trace,ScreenItems	VBS62	16
+361	vbs	1.15.3.7 Customized Object		Left,ScreenItems	VBS65	3
+362	vbs	1.15.3.8 Group		Left,ScreenItems	VBS66	3
+363	vbs	1.15.4.1 Properties		Value,Left,ScreenItems	VBS191,VBS192	6
+364	vbs	1.15.4.2 A	AccessPath Property	AccessPath,Screens	VBS67	3
+365	vbs	1.15.4.2 A	ActiveProject Property	Object,Control,ScreenItems		6
+366	vbs	1.15.4.2 A	ActiveScreen Property	Parent,ActiveScreen,ObjectName	VBS68	4
+367	vbs	1.15.4.2 A	ActiveScreenItem Property; Actualize Property	ActiveScreenItem,ObjectName,Screens	VBS69	3
+390	vbs	1.15.4.3 B	BackColor Property; BackColor2 Property	BackColor,Screens	VBS70	4
+464	vbs	1.15.4.4 C		Comment,CreateTagSet,Tags,Trace	VBS376,VBS377	7
+469	vbs	1.15.4.4 C		DataSet,Count,Trace	VBS165	1
+470	vbs	1.15.4.4 C		CreateTagSet,Count,Tags,Trace	VBS177	3
+504	vbs	1.15.4.6 E		Enabled,Screens,Count,ScreenItems	VBS71	9
+510	vbs	1.15.4.6 E		ErrorDescription,Read,CreateTagSet,Tags,Trace	VBS72,VBS179	8
+515	vbs	1.15.4.7 F	ExtendedZoomingEnable Property	ExtendedZoomingEnable,Screens	VBS155	3
+518	vbs	1.15.4.7 F	Filling Property	FillColor,FillStyle,Screens	VBS73	4
+521	vbs	1.15.4.7 F	FillStyle2 Property	FillStyle,ScreenItems	VBS190	3
+535	vbs	1.15.4.7 F		Font,ScreenItems	VBS74	5
+552	vbs	1.15.4.9 H	HiddenInput Property	Circle,Height,Screens,Count,Left,ScreenItems	VBS75	11
+570	vbs	1.15.4.11 L	Language Property; LastError Property	Language	VBS76	1
+571	vbs	1.15.4.11 L		LastError,Read,CreateTagSet,Tags,Trace	VBS77,VBS178	8
+572	vbs	1.15.4.11 L	Layer Property	Screens,Count,ScreenItems	VBS78	10
+589	vbs	1.15.4.11 L	LayerDeclutteringEnable Property; Layers Property	LayerDeclutteringEnable,Screens,Trace	VBS156	3
+590	vbs	1.15.4.11 L	Left Property	Screens,Count,Left,ScreenItems	VBS79	9
+632	vbs	1.15.4.13 N	Description Project Object; Description of DataItem Object; NeedleColor Property	ActiveProject,Name,Trace	VBS160	1
+635	vbs	1.15.4.14 O	ObjectName Property	ActiveScreen,ObjectName,Screens,Count,ScreenItems	VBS80,VBS81	9
+636	vbs	1.15.4.14 O	ObjectSizeDeclutteringEnable Property; ObjectSizeDeclutteringMax Property	ObjectSizeDeclutteringMin,ObjectSizeDeclutteringMax,LayerDeclutteringEnable,Screens,Trace	VBS157	5
+637	vbs	1.15.4.14 O	ObjectSizeDeclutteringMin Property	ObjectSizeDeclutteringMin,ObjectSizeDeclutteringMax,LayerDeclutteringEnable,Screens,Trace	VBS157,VBS157	10
+657	vbs	1.15.4.15 P	PasswordLevel Property	Parent,ObjectName,Screens,Name,ScreenItems	VBS120,VBS82	6
+658	vbs	1.15.4.15 P	Path Property	Path,ActiveProject,Trace	VBS161	1
+677	vbs	1.15.4.17 R	Radius Property	QualityCode,Read,Tags	VBS83	7
+695	vbs	1.15.4.18 S	ScreenItems Property	Screens	VBS84,VBS85	4
+706	vbs	1.15.4.18 S	Example: Editing the start ID	Item,ScreenItems		10
+707	vbs	1.15.4.18 S		Item,ScreenItems		8
+741	vbs	1.15.4.19 T	TagProviderClsid Property	Tags	VBS86	2
+774	vbs	1.15.4.19 T		TimeStamp,Read,Tags	VBS87,VBS88	20
+798	vbs	1.15.4.19 T		ToolTipText,ObjectName,Screens,Count,Name,ScreenItems	VBS89	10
+800	vbs	1.15.4.19 T	TopConnectedConnectionPointIndex Property; TopConnectedObjectName Property	ObjectName,Screens,Count,ScreenItems	VBS90	10
+830	vbs	1.15.4.19 T		ScreenItems	VBS91,VBS92	8
+831	vbs	1.15.4.19 T	TypeAlarmHigh Property	ObjectName,Screens,Count,ScreenItems	VBS93	11
+842	vbs	1.15.4.20 U		BaseScreenName,Item		5
+847	vbs	1.15.4.21 V	Description of DataItem Object	Remove,DataSet,Write,Value,Tags,Trace	VBS94,VBS198	9
+867	vbs	1.15.4.21 V	Visible Property	ObjectName,Visible,Screens,Count,ScreenItems	VBS95	10
+870	vbs	1.15.4.22 W		Button,Width,ObjectName,Screens,Count,Left,ScreenItems	VBS96	12
+884	vbs	1.15.4.23 X - Z	ZeroPointValue Property; Zoom Property	Zoom,Object,Screen,ActiveScreen	VBS97	2
+887	vbs	1.15.5.2 Methods A to E	ctivate Method	Activate,ActiveScreen,ObjectName,Screens	VBS98	5
+888	vbs	1.15.5.2 Methods A to E		ActiveScreenItem,Activate,ActiveScreen,ObjectName,ScreenItems	VBS158	4
+889	vbs	1.15.5.2 Methods A to E	Add Method; Description of TagSet Object	CreateTagSet,Tags	VBS170	2
+890	vbs	1.15.5.2 Methods A to E	Description of DataSet Object	CreateTagSet,Tags	VBS171	5
+891	vbs	1.15.5.2 Methods A to E		DataSet	VBS172	1
+892	vbs	1.15.5.2 Methods A to E			VBS385	0
+894	vbs	1.15.5.2 Methods A to E	CreateTagSet Method	CreateTagSet,Tags	VBS168	2
+898	vbs	1.15.5.3 Get methods		GetColumn,ScreenItems	VBS312	9
+899	vbs	1.15.5.3 Get methods		GetColumnCollection,Caption,Type,Count,Name,Trace,ScreenItems	VBS313	12
+900	vbs	1.15.5.3 Get methods		AlarmControl,Visible,ScreenItems	VBS314	8
+902	vbs	1.15.5.3 Get methods		Index,AlarmControl,Count,Name,Trace,ScreenItems	VBS315	13
+903	vbs	1.15.5.3 Get methods		AlarmControl,ScreenItems	VBS316	9
+904	vbs	1.15.5.3 Get methods		AlarmControl,ScreenItems	VBS317	11
+905	vbs	1.15.5.3 Get methods		GetMessageColumn,AlarmControl,Visible,ScreenItems	VBS318	8
+907	vbs	1.15.5.3 Get methods		Index,AlarmControl,Count,Name,Trace,ScreenItems	VBS319	13
+908	vbs	1.15.5.3 Get methods		AlarmControl,ScreenItems	VBS320	8
+909	vbs	1.15.5.3 Get methods		Index,AlarmControl,Name,Trace,ScreenItems	VBS321	12
+910	vbs	1.15.5.3 Get methods		GetPaletteColorFromIndex,BackColor,Item		5
+911	vbs	1.15.5.3 Get methods		Count,Trace,ScreenItems	VBS356	15
+913	vbs	1.15.5.3 Get methods		GetMessageColumn,AlarmControl,Count,Name,Trace,ScreenItems	VBS357	16
+914	vbs	1.15.5.3 Get methods		Caption,RulerControl,Name,ScreenItems	VBS322	9
+915	vbs	1.15.5.3 Get methods		RulerControl,ScreenItems	VBS323	10
+916	vbs	1.15.5.3 Get methods		GetRulerColumn,RulerControl,Visible,Name,ScreenItems	VBS324	8
+918	vbs	1.15.5.3 Get methods		Index,RulerControl,Count,Name,Trace,ScreenItems	VBS325	13
+919	vbs	1.15.5.3 Get methods		OutputValue,GetTrend,Trend,ScreenItems	VBS326	12
+920	vbs	1.15.5.3 Get methods		ScreenItems	VBS358	15
+921	vbs	1.15.5.3 Get methods		Trace,ScreenItems	VBS359	21
+922	vbs	1.15.5.3 Get methods		GetStatisticAreaColumn,RulerControl,Visible,ScreenItems	VBS327	8
+924	vbs	1.15.5.3 Get methods	AddItem(vName) As Object	GetStatisticAreaColumnCollection,Index,RulerControl,Count,Name,Trace,ScreenItems	VBS328	13
+925	vbs	1.15.5.3 Get methods		GetStatisticResultColumn,Average,RulerControl,Visible,ScreenItems	VBS329	9
+926	vbs	1.15.5.3 Get methods		GetStatisticResultColumnCollection,Index,RulerControl,Count,Name,Trace,ScreenItems	VBS330	12
+927	vbs	1.15.5.3 Get methods		GetStatusbarElement,Width,Visible,ScreenItems	VBS331	8
+929	vbs	1.15.5.3 Get methods		GetStatusbarElementCollection,Text,Width,Count,Item,Name,Trace,ScreenItems	VBS332	13
+930	vbs	1.15.5.3 Get methods		GetTimeAxis,TimeFormat,MeasurePoints,BeginTime,OnlineTrendControl,Label,Visible,ScreenItems	VBS333	14
+932	vbs	1.15.5.3 Get methods		EndTime,BeginTime,GetTimeAxisCollection,GetTrendWindowCollection,OnlineTrendControl,Label,GetTrendCollection,Name,ScreenItems	VBS334	26
+933	vbs	1.15.5.3 Get methods		GetTimeColumn,Visible,ScreenItems	VBS335	8
+935	vbs	1.15.5.3 Get methods		TimeRangeFactor,TimeRangeBase,ForeColor,GetTimeColumnCollection,EndTime,BeginTime,Caption,BackColor,ScreenItems	VBS336	25
+936	vbs	1.15.5.3 Get methods		GetToolbarButton,ShowHelp,Hotkey,Index,Name,Trace,ScreenItems	VBS337	9
+937	vbs	1.15.5.3 Get methods		GetToolbarButtonCollection,PasswordLevel,Hotkey,Count,Name,Trace,ScreenItems	VBS338	11
+938	vbs	1.15.5.3 Get methods		LineWidth,Archive,GetTrend,Trend,OnlineTrendControl,TagName,ScreenItems	VBS339	10
+940	vbs	1.15.5.3 Get methods		Archive,GetTimeAxisCollection,GetValueAxisCollection,GetTrendWindowCollection,Trend,OnlineTrendControl,GetTrendCollection,TagName,Name,ScreenItems	VBS340	19
+941	vbs	1.15.5.3 Get methods		GetTrendWindow,FineGrid,OnlineTrendControl,Visible,ScreenItems	VBS341	9
+943	vbs	1.15.5.3 Get methods		GetTimeAxisCollection,GetValueAxisCollection,GetTrendWindowCollection,OnlineTrendControl,Name,ScreenItems	VBS342	11
+944	vbs	1.15.5.3 Get methods		GetValueAxis,AutoRange,ScalingType,Precisions,OnlineTrendControl,Label,Value,Visible,ScreenItems	VBS343	12
+945	vbs	1.15.5.3 Get methods		GetValueAxisCollection,GetTrendWindowCollection,OnlineTrendControl,Label,GetTrendCollection,Name,ScreenItems	VBS344	20
+946	vbs	1.15.5.3 Get methods		GetValueColumn,Precisions,ScreenItems	VBS345	8
+948	vbs	1.15.5.3 Get methods	AddItem(vName) As Object	GetValueColumnCollection,Archive,Caption,TagName,Value,ScreenItems	VBS346	23
+949	vbs	1.15.5.3 Get methods		GetXAxis,ScalingType,FunctionTrendControl,Precisions,Color,Label,Visible,ScreenItems	VBS347	10
+951	vbs	1.15.5.3 Get methods		GetXAxisCollection,FunctionTrendControl,Label,Count,Name,Trace,ScreenItems	VBS348	18
+952	vbs	1.15.5.3 Get methods		GetYAxis,EndValue,BeginValue,FunctionTrendControl,Precisions,Label,Visible,ScreenItems	VBS349	11
+954	vbs	1.15.5.4 Methods H to M		GetYAxisCollection,GetXAxisCollection,FunctionTrendControl,Label,Count,Name,Trace,ScreenItems	VBS350	17
+956	vbs	1.15.5.4 Methods H to M	Item Method; Description of DataItem Object	GetTrend,Trend,ScreenItems	VBS300	9
+957	vbs	1.15.5.4 Methods H to M		Screens,Count,ScreenItems	VBS99	10
+960	vbs	1.15.5.4 Methods H to M		Item,ScreenItems	VBS367,VBS368,VBS369	12
+961	vbs	1.15.5.4 Methods H to M		Item,ScreenItems	VBS370	5
+969	vbs	1.15.5.5 Methods N to R		OpenScreeninPopup	VBS384	2
+975	vbs	1.15.5.5 Methods N to R		Tags	VBS100	4
+976	vbs	1.15.5.5 Methods N to R	Description of TagSet Object	Tags	VBS101	4
+977	vbs	1.15.5.5 Methods N to R	Example: Writing tag values (页 1027)	Read,CreateTagSet,Value,Tags,Trace	VBS174	5
+978	vbs	1.15.5.5 Methods N to R	Refresh Method	Refresh,Screens	VBS149,VBS150	3
+980	vbs	1.15.5.5 Methods N to R	Description of DataSet Object	Remove,DataSet,CreateTagSet,Tags	VBS175,VBS166	3
+983	vbs	1.15.5.5 Methods N to R	Example: How to Start an Action on the Server (Logging Object) (页 1035)	Logging,Remove,Trace	VBS182,VBS183	3
+984	vbs	1.15.5.5 Methods N to R	RemoveAll Method; Description of TagSet Object; Description of DataSet Object	RemoveAll,CreateTagSet,Tags	VBS176	5
+985	vbs	1.15.5.5 Methods N to R		RemoveAll,DataSet	VBS167	2
+986	vbs	1.15.5.5 Methods N to R	Restore Method	GetTrend,Trend,ScreenItems	VBS310	5
+989	vbs	1.15.5.5 Methods N to R	Example: How to Start an Action on the Server (Logging Object) (页 1035)	DataLogs,AlarmLogs,Restore,Logging,Trace	VBS184,VBS185,VBS186	4
+1007	vbs	1.15.5.6 Methods S to T	Stop Method; Trace Method	Stop,Trace	VBS124	4
+1008	vbs	1.15.5.7 Methods U to Z		Trace	VBS103	1
+1012	vbs	1.15.5.7 Methods U to Z		Write,Value,Tags	VBS104	5
+1013	vbs	1.15.5.7 Methods U to Z	Description of TagSet Object	Value,Tags	VBS105,VBS106,VBS107	10
+1014	vbs	1.15.5.7 Methods U to Z		Write,CreateTagSet,Tags	VBS173	3
+1023	vbs	1.16.2.3 Example: Defining the color of objects		FillColor,Radius,FillStyle,Screens,ScreenItems	VBS121,VBS122	7
+1024	vbs	1.16.2.5 Example: Deactivating Runtime		Language,Stop	VBS123,VBS124	2
+1025	vbs	1.16.2.7 Example: Configuring Change Picture Via Property		BaseScreenName	VBS125	1
+1026	vbs	1.16.2.8 Example: Configuring diagnostics output via Trace		ScreenName,Trace,ScreenItems	VBS126,VBS127	5
+1027	vbs	1.16.2.9 Example: Writing tag values		Write,Read,Value,Tags	VBS128,VBS129,VBS130	8
+1028	vbs	1.16.2.9 Example: Writing tag values		Value,Tags	VBS131,VBS132	5
+1029	vbs	1.16.2.10 Example: How to Read Tag Values		LastError,ErrorDescription,QualityCode,Read,Tags,Trace	VBS133	10
+1030	vbs	1.16.2.10 Example: How to Read Tag Values		Picture,Write,Read,Value,Tags,Trace	VBS134,VBS135,VBS136	10
+1031	vbs	1.16.2.10 Example: How to Read Tag Values		QualityCode,LastError,ErrorDescription,Read,Value,Tags,Trace	VBS137,VBS138	11
+1032	vbs	1.16.2.11 Example: Writing Object Properties		BackColor,ScreenItems	VBS139	1
+1033	vbs	1.16.2.11 Example: Writing Object Properties		Screen,BackColor,Screens,Item,ScreenItems	VBS140,VBS199	9
+1034	vbs	1.16.2.11 Example: Writing Object Properties		BackColor,Screens,ScreenItems	VBS141,VBS142	9
+1035	vbs	1.16.2.12 Example: How to Start an Action on the Server (Logging Object)		Item	VBS146	2
+1036	vbs	1.16.2.12 Example: How to Start an Action on the Server (Logging Object)		Path,ActiveProject,Restore,Logging,Remove,Write,Read,Tags,Left	VBS180	19
+1037	vbs	1.16.2.13 Example: You connect or disconnect a database backup with VBS		Write,Tags	VBS181	4
+1039	vbs	1.16.2.13 Example: You connect or disconnect a database backup with VBS		Command,Item,Trace	VBS372	24
+1040	vbs	1.16.2.13 Example: You connect or disconnect a database backup with VBS		Value,Count,Trace		22
+1041	vbs	1.16.2.14 Dynamization of Controls		Trace		9
+1042	vbs	1.16.2.14 Dynamization of Controls		GetTrend,Trend,ScreenItems	VBS300,VBS301	18
+1043	vbs	1.16.2.14 Dynamization of Controls		DataX,DataY,InsertData,DataXY,ScreenItems	VBS111,VBS152	20
+1044	vbs	1.16.2.14 Dynamization of Controls		Refresh,Stop,ScreenItems	VBS112	8
+1046	vbs	1.16.2.14 Dynamization of Controls		Visible,ScreenItems	VBS302	3
+1047	vbs	1.16.2.14 Dynamization of Controls	Example: How to add elements to an empty WinCC OnlineTrendControl	Parent,Visible,ScreenItems	VBS303,VBS304	16
+1049	vbs	1.16.2.14 Dynamization of Controls		Color,GetTrendCollection,TagName,Name,ScreenItems	VBS305	32
+1051	vbs	1.16.2.14 Dynamization of Controls		GetTimeAxisCollection,GetValueAxisCollection,Color,GetTrendWindowCollection,GetTrendCollection,Name,ScreenItems	VBS352	26
+1052	vbs	1.16.2.14 Dynamization of Controls		GetTimeAxisCollection,GetValueAxisCollection,Color,GetTrendCollection,Name		15
+1054	vbs	1.16.2.14 Dynamization of Controls		Process,GetTimeColumnCollection,GetValueColumnCollection,TagName,BackColor,Name,ScreenItems	VBS351	23
+1055	vbs	1.16.2.14 Dynamization of Controls	Example: Scripts for WinCC AlarmControl	MsgFilterSQL,Trace,ScreenItems	VBS353	9
+1056	vbs	1.16.2.14 Dynamization of Controls		Remove,Trace,ScreenItems	VBS354	13
+1057	vbs	1.16.3.1 General examples for VBScript		GetMessageColumn,Count,Name,ScreenItems	VBS355	12
+1058	vbs	1.16.3.2 Example: Configuring a Database Connection with VBS	Example: Starting an external application (页 1062); Example: Using the MS Automation interface (页 1061); Example: Calling Methods of an ActiveX Control (页 1041)			4
+1059	vbs	1.16.3.2 Example: Configuring a Database Connection with VBS		Command,Read,Tags	VBS108	16
+1060	vbs	1.16.3.2 Example: Configuring a Database Connection with VBS		Command,Write,Tags,Trace		25
+1061	vbs	1.16.3.3 Example: Using the MS Automation interface		Application,OutputValue,Value,Visible,ScreenItems	VBS113	8
+1062	vbs	1.16.3.4 Example: Starting an external application		Application,Height,Width,Visible,Left	VBS114,VBS115	14
+1063	vbs	1.16.3.4 Example: Starting an external application			VBS117	2
+1077	c	2.9 Use of Global C-Tags				7
+1079	c	2.10 Use of DLLs in Functions and Actions				10
+1105	c	2.12.3 How to Write Function Code		SetLeft,lpszPictureName		4
+1111	c	2.12.8 How to Compile and Save a Function				4
+1118	c	2.13.2 WinCC Coding Rule		GetTagDWord,OpenPicture,SetPictureName		7
+1151	c	2.15.2.2 Alarm		AckMsgInstComForce		8
+1159	c	2.15.2.2 Alarm		SysAckNuisanceMsg,lpszPictureName		6
+1166	c	2.15.2.3 Graphics		Registry2		5
+1185	c	2.15.2.6 UserArc				6
+1186	c	2.15.2.6 UserArc				4
+1207	c	2.15.2.6 UserArc		uaArchiveGetName		5
+1216	c	2.15.2.6 UserArc		uaArchiveSetFieldValueFloat		4
+1223	c	2.15.2.6 UserArc		uaArchiveGetFieldValueLong,uaGetLastError,uaGetLastHResult,uaArchiveGetFilter,Error		13
+1235	c	2.15.2.9 SplitScreenManager		ALGAcxAddPermissionFilter,ALGAcxAddPermissionFilterShow,lpszPictureName		4
+1239	c	2.15.2.9 SplitScreenManager		reset_hoer,SetASVarIndex,SetMessageClassToVar,SFCLoopInAlarm		4
+1256	c	2.15.2.9 SplitScreenManager		SSMGetScreen,SSMGetServer,SSMGetServerEx,SSMGetWorkFieldCoordinates,lpszPictureName		4
+1261	c	2.15.2.9 SplitScreenManager		SSMMCActualButton,SSMMCActualButtonEx,SSMMCCalcCSIG,SSMMCCalcCSIGEx,SSMMCChangeArea,SSMMCChangeAreaEx,SSMMCChangeServer,SSMMCShowTree,SSMMCShowTreeEx,lpszPictureName		9
+1274	c	2.15.2.9 SplitScreenManager		SSMShowTree,SSMShowTreeEx,SSMStartProcessInAllowedArea,SSMStoreCurrentFields,lpszPictureName		5
+1277	c	2.15.2.9 SplitScreenManager		SSMUnload,PTN_CSIG_LDown,PTN_CSIG_LDownEx,PTN_CSIG_RUP,PTN_OpenPath,lpszPictureName		9
+1278	c	2.15.2.9 SplitScreenManager		PTN_PICT_CHANGE,GetAreaPermissionSQLString,GetAreaPermissionSQLStringShow,lpszPictureName		5
+1489	c	2.15.3.4 graphics		Get_Focus,GetText,lpszPictureName		5
+1494	c	2.15.3.4 graphics		GetFontSize,lpszPictureName		4
+1497	c	2.15.3.4 graphics		GetLayer,lpszPictureName		4
+1514	c	2.15.3.4 graphics		GetAssignments,GetText,lpszPictureName		4
+1520	c	2.15.3.4 graphics		GetInputValueChar,GetText,lpszPictureName		5
+1523	c	2.15.3.4 graphics		GetOutputFormat,GetText,lpszPictureName		5
+1524	c	2.15.3.4 graphics		GetOutputValueChar,GetOutputValueDouble,GetText,lpszPictureName		6
+1571	c	2.15.3.4 graphics		GetLastChange,GetText,lpszPictureName		5
+1582	c	2.15.3.4 graphics		GetServerName,GetText,lpszPictureName		5
+1584	c	2.15.3.4 graphics		GetTagPrefix,GetText,lpszPictureName		5
+1585	c	2.15.3.4 graphics		GetTextList,GetText,lpszPictureName		5
+1601	c	2.15.3.4 graphics		GetPictureDown,GetText,lpszPictureName		5
+1602	c	2.15.3.4 graphics		GetPictureUp,GetText,lpszPictureName		7
+1611	c	2.15.3.4 graphics		GetBasePicture,GetText,lpszPictureName		4
+1615	c	2.15.3.4 graphics		GetFlashPicture,GetFlashPicUseTransColor,GetText,lpszPictureName		6
+1668	c	2.15.3.4 graphics		SetFlashForeColor,lpszPictureName		4
+1690	c	2.15.3.4 graphics		SetPointCount,lpszPictureName		4
+1697	c	2.15.3.4 graphics		SetRoundCornerWidth,lpszPictureName		4
+1708	c	2.15.3.4 graphics		SetOutputValueChar,lpszPictureName		4
+1717	c	2.15.3.4 graphics		SetCheckToleranceHigh,lpszPictureName		4
+1732	c	2.15.3.4 graphics		SetLimitLow4,lpszPictureName		4
+1738	c	2.15.3.4 graphics		SetTypeAlarmHigh,lpszPictureName		4
+1758	c	2.15.3.4 graphics		SetHysteresis,lpszPictureName		4
+1762	c	2.15.3.4 graphics		SetOffsetTop,lpszPictureName		4
+1826	c	2.15.3.5 tag		GetTagCharStateWait,GetText,lpszPictureName		5
+1837	c	2.15.3.5 tag		GetTagCharState,GetText,lpszPictureName		5
+1847	c	2.15.3.5 tag		GetTagDoubleStateQCWait,GetText,lpszPictureName		6
+1860	c	2.15.3.5 tag		GetTagCharStateQC,GetText,lpszPictureName		5
+1872	c	2.15.3.5 tag		GetTagDoubleWait,GetText,lpszPictureName		5
+1882	c	2.15.3.5 tag		GetTagDateTime,GetText,lpszPictureName		5
+1945	c	2.15.3.6 WinCC				4
+1951	c	2.15.4.1 Examles - A to G	AcknowledgeMessage example	AcknowledgeMessage,GetTagWord,strcpy		19
+1952	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	DeactivateRTProject example; inCC example; GetAlarmHigh example	DeactivateRTProject,ExitWinCC,GetAlarmHigh,lpszPictureName		10
+1953	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetBackColor example; GetBorderStyle example	GetBackColor,GetBorderStyle,lpszPictureName		8
+1954	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFilling example	GetFilling,lpszPictureName		9
+1955	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFillingIndex example; GetFillStyle example	GetFillingIndex,GetFillStyle,lpszPictureName		8
+1956	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFlashBackColor example	GetFlashBackColor,lpszPictureName		9
+1957	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFlashBackColorOn example; GetFlashRateFlashPic example	GetBackFlashColorOn,GetFlashRateFlashPic,lpszPictureName		8
+1958	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFocus example	Get_Focus,strncpy		9
+1959	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetFontBold example; GetFontSize example	GetFontBold,GetFontSize,lpszPictureName		13
+1960	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetHeight example	GetHeight,lpszPictureName		4
+1961	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetHiddenInput example; GetLanguage example	GetHiddenInput,GetLanguage,lpszPictureName		13
+1962	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetLeft example	GetLeft,lpszPictureName		4
+1963	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetLink example	GetLink,lpszPictureName		4
+1964	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetLinkedVariable example	GetLinkedVariable,strcmp,strncpy		11
+1965	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetLocalPicture example	GetLocalPicture,strncpy,lpszPictureName		9
+1966	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetMarker example; GetOutputValueDouble example	GetMarker,GetOutputValueDouble,lpszPictureName		13
+1967	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetParentPicture example	GetParentPicture,strncpy,lpszPictureName		9
+1968	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetPictureDown example	GetPictureDown,strncpy,lpszPictureName		9
+1969	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetPictureName example	GetPictureName,strncpy,lpszPictureName		9
+1970	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetPictureUp example	GetPictureUp,strncpy,lpszPictureName		9
+1971	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetPosition example; GetPropBOOL example	GetPosition,GetPropBOOL,lpszPictureName		13
+1972	c	2.15.4.2 Examples - GetAlarmHigh to GetPropChar	GetPropChar example	GetPropChar,strncpy,lpszPictureName		9
+1973	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetRangeMax example; GetRangeMin example	GetRangeMax,GetRangeMin,lpszPictureName		8
+1974	c	2.15.4.3 Examples - GetRangeMax to GetWidth		GetScaling,lpszPictureName		9
+1976	c	2.15.4.3 Examples - GetRangeMax to GetWidth		strlen,string,GetServerTagPrefix,memset		30
+1977	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetServerTagPrefix example	GetServerTagPrefix		8
+1978	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagBit example	GetTagBit		9
+1979	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagBitStateQC example	GetTagBitStateQCWait		12
+1980	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagBitStateWait example	GetTagBitStateWait		11
+1981	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagChar example	GetTagChar,strncpy		9
+1982	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagCharStateQCWait example	GetTagCharStateQCWait,strncpy		12
+1983	c	2.15.4.3 Examples - GetRangeMax to GetWidth		GetTagCharStateWait,strncpy		12
+1984	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagFloat example; GetTagFloatStateQCWait example	GetTagFloat,GetTagFloatStateQCWait		11
+1985	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagFloatStateWait example	GetTagFloatStateWait		6
+1986	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagMultiStateQCWait example	GetTagMultiStateQCWait		11
+1988	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagMultiStateWait example	GetTagMultiStateWait		10
+1989	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagMultiWait example	GetTagMultiWait		8
+1990	c	2.15.4.3 Examples - GetRangeMax to GetWidth		GetTagPrefix,strncpy,lpszPictureName		9
+1991	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagRaw example; GetTagRawStateQCWait example	GetTagRaw,GetTagRawStateQCWait		13
+1992	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagRawStateWait example	GetTagRawStateWait		8
+1993	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagSByte example; GetTagSByteStateQCWait example	GetTagSByte,GetTagSByteStateQCWait		11
+1994	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagSByteStateWait example	GetTagSByteStateWait		6
+1995	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagWord example; GetTagWordStateQCWait example	GetTagWordStateQCWait,GetTagWord		11
+1996	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetTagWordStateWait example	GetTagWordStateWait		6
+1997	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetText example; GetTop example	GetTop,strncpy,GetText,lpszPictureName		13
+1998	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetVisible example	GetVisible,lpszPictureName		9
+1999	c	2.15.4.3 Examples - GetRangeMax to GetWidth	GetWidth example	GetWidth,lpszPictureName		4
+2000	c	2.15.4.4 Examples - H to S	uireLanguage example; ProgramExecute example	InquireLanguage,ProgramExecute		15
+2001	c	2.15.4.4 Examples - H to S	RPTJobPreview example; RPTJobPrint example; SysMalloc example	RPTJobPreview,RPTJobPrint,SysMalloc,strcpy		14
+2002	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	tAlarmHigh example; SetBackColor example	SetAlarmHigh,SetBackColor,lpszPictureName		6
+2003	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetBorderEndStyle example; SetBorderStyle example	SetBorderEndStyle,SetBorderStyle,lpszPictureName		9
+2004	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetColorAlarmHigh example	SetColorAlarmHigh,SetCursorMode,lpszPictureName		6
+2005	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetFilling example; SetFillingIndex example; SetFillStyle example	SetFilling,SetFillingIndex,SetFillStyle,lpszPictureName		9
+2006	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetFlashBackColor example; SetFlashBackColorOn example	SetFlashBackColor,SetBackFlashColorOn,lpszPictureName		6
+2007	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetFlashRateFlashPic example; SetFocus example; SetFontBold example	SetFlashRateFlashPic,Set_Focus,SetFontBold,lpszPictureName		9
+2008	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	tFontSize example; SetHeight example; SetHiddenInput example	SetFontSize,SetHeight,SetHiddenInput,lpszPictureName		9
+2009	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetLanguage example; tLeft example	SetLanguage,SetLeft,lpszPictureName		6
+2010	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetLink example; SetMarker example	SetLink,SetMarker,strcpy,lpszPictureName		10
+2011	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetOutputValueDouble example; SetPictureDown example	SetOutputValueDouble,SetPictureDown,lpszPictureName		6
+2012	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetPictureName example; SetPictureUp example; SetPosition example	SetPictureUp,SetPosition,SetPictureName,lpszPictureName		9
+2013	c	2.15.4.5 Examples - SetAlarmHigh to SetPropChar	SetPropBOOL example; SetPropChar example	SetPropBOOL,SetPropChar,lpszPictureName		6
+2014	c	2.15.4.6 Examples - SetRangeMax to SetWidth	tRangeMax example; SetRangeMin example; SetScaling example	SetRangeMax,SetRangeMin,SetScaling,lpszPictureName		9
+2015	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagBit example	SetTagBit,SetTagBitStateWait		8
+2016	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagChar example; SetTagCharStateWait example	SetTagChar,SetTagCharStateWait		8
+2017	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagFloat example; SetTagFloatStateWait example	SetTagFloat,SetTagFloatStateWait		9
+2018	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagMultiStateWait example	SetTagMultiStateWait		9
+2020	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagRaw example	SetTagPrefix,SetTagRaw,SetPictureName,lpszPictureName		9
+2021	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagRawStateWait example	SetTagRawStateWait		8
+2022	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagSByte example	SetTagSByte,SetTagSByteStateWait		9
+2023	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetTagWord example	SetTagWord,SetTagWordStateWait		9
+2024	c	2.15.4.6 Examples - SetRangeMax to SetWidth	SetText example; SetTop example	SetTop,SetText,lpszPictureName		6
+2025	c	2.15.4.7 Examples of WinCC controls	SetVisible example; SetWidth example	SetVisible,SetWidth,lpszPictureName		6
+2026	c	2.15.4.7 Examples of WinCC controls		SetPropBOOL,SetPropWord,SetPropChar,lpszPictureName		18
+2028	c	2.15.4.7 Examples of WinCC controls		SetPropWord,SetPropChar,lpszPictureName		26
+2029	c	2.15.4.8 Examples - Obsolete functions	XC_OnBtnMsgFirst example	AXC_OnBtnMsgFirst,AXC_OnBtnMsgLast		6
+2030	c	2.15.4.8 Examples - Obsolete functions	AXC_OnBtnScroll example; AXC_OnBtnSinglAckn example	AXC_OnBtnScroll,AXC_OnBtnSinglAckn		6
+2031	c	2.15.4.8 Examples - Obsolete functions	AXC_SetFilter example	AXC_SetFilter,memset,Error,strcpy		11
+2032	c	2.15.4.8 Examples - Obsolete functions	ResetFilter example; TlgGetNumberOfColumns example	AXC_SetFilter,memset,Error,SetText,lpszPictureName		13
+2033	c	2.15.4.8 Examples - Obsolete functions	tNumberOfRows example	TlgGetNumberOfRows,SetText,lpszPictureName		7
+2034	c	2.15.4.8 Examples - Obsolete functions	TlgGetRulerTimeTrend example	TlgGetRulerTimeTrend,SetText,lpszPictureName		13
+2035	c	2.15.4.8 Examples - Obsolete functions	TlgGetRulerVariableNameTrend example; TlgTrendWindowPressOpenDlgButton example	TlgGetRulerVariableNameTrend,TlgTrendWindowPressOpenDlgButton,SetText,strncpy,lpszPictureName		13
+2036	c	2.15.4.8 Examples - Obsolete functions	TlgTrendWindowPressStartStopButton example; TlgTrendWindowPressZoomInButton example	TlgTrendWindowPressStartStopButton,TlgTrendWindowPressZoomInButton		6
+2049	c	2.15.6.2 Structure definition CCAPErrorExecute		Error		10
+2051	c	2.15.6.3 Structure definition CCAPTime				9
+2052	c	2.15.6.5 Structure definition DM_TYPEREF				12
+2053	c	2.15.6.6 Structure definition DM_VAR_UPDATE_STRUCT				6
+2055	c	2.15.6.7 Structure definition DM_VAR_UPDATE_STRUCTEX				9
+2056	c	2.15.6.8 Structure definition DM_VARKEY				6
+2057	c	2.15.6.9 Structure definition LINKINFO				5
+2058	c	2.15.6.10 Structure definition MSG_FILTER_STRUCT				18
+2062	c	2.15.6.11 Structure definition MSG_RTDATA_STRUCT				12
+2079	vba	3.3.2.2 Language-Dependent Configuration with VBA		CurrentDataLanguage,Application	VBA1	6
+2080	vba	3.3.2.3 Creating Customized Menus and Toolbars		LDTexts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA2	8
+2081	vba	3.3.2.3 Creating Customized Menus and Toolbars		Enabled,Checked,Visible,MenuItems,CustomMenus,Application,ActiveDocument	VBA13,VBA14,VBA15,VBA16	4
+2085	vba	3.3.2.3 Creating Customized Menus and Toolbars		InsertMenu,CustomMenus,Application	VBA3	6
+2087	vba	3.3.2.3 Creating Customized Menus and Toolbars		SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Application	VBA4	13
+2090	vba	3.3.2.3 Creating Customized Menus and Toolbars		SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Application	VBA5	20
+2091	vba	3.3.2.3 Creating Customized Menus and Toolbars		LDLabelTexts		4
+2092	vba	3.3.2.3 Creating Customized Menus and Toolbars		CustomToolbars,Application	VBA6	6
+2094	vba	3.3.2.3 Creating Customized Menus and Toolbars		ToolbarItems,InsertSeparator,CustomToolbars,Application	VBA7	8
+2097	vba	3.3.2.3 Creating Customized Menus and Toolbars		CustomToolbars,CustomMenus,Application	VBA8,VBA9	14
+2101	vba	3.3.2.3 Creating Customized Menus and Toolbars		ToolbarItem,MenuItem,Application	VBA10	22
+2102	vba	3.3.2.3 Creating Customized Menus and Toolbars		InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Application,ActiveDocument	VBA11,VBA821	18
+2103	vba	3.3.2.4 Access to WinCC libraries with VBA			VBA12	6
+2105	vba	3.3.2.4 Access to WinCC libraries with VBA			VBA17,VBA18,VBA19	0
+2108	vba	3.3.2.4 Access to WinCC libraries with VBA		Circle,SymbolLibraries,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA20,VBA21,VBA22	17
+2109	vba	3.3.2.4 Access to WinCC libraries with VBA		SymbolLibraries,Application	VBA23	4
+2111	vba	3.3.2.4 Access to WinCC libraries with VBA		PasteClipboard,SymbolLibraries,HMIObject,Count,Application,HMIObjects,ActiveDocument	VBA24	12
+2112	vba	3.3.2.4 Access to WinCC libraries with VBA		Application	VBA916,VBA917	8
+2113	vba	3.3.2.4 Access to WinCC libraries with VBA		SVGLibraries,Application	VBA918,VBA919,VBA920,VBA921	22
+2114	vba	3.3.2.4 Access to WinCC libraries with VBA		SVGLibraries,Application	VBA922	4
+2115	vba	3.3.2.4 Access to WinCC libraries with VBA		SVGLibraries,Application	VBA923,VBA924	10
+2116	vba	3.3.2.4 Access to WinCC libraries with VBA		PictureName,SVGLibraries,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA925,VBA926,VBA927	17
+2117	vba	3.3.2.4 Access to WinCC libraries with VBA		SVGLibraries,Application	VBA928	4
+2120	vba	3.3.3.2 How to Create Picture-specific Menus and Toolbars		CustomToolbars,InsertMenu,CustomMenus,ActiveDocument	VBA25,VBA26	12
+2122	vba	3.3.3.3 Editing Layers with VBA		Layers,ActiveDocument	VBA27	6
+2123	vba	3.3.3.4 Editing a Copy of a Picture with VBA		Activate,Views,ActiveDocument	VBA28	5
+2124	vba	3.3.3.4 Editing a Copy of a Picture with VBA		Views,ActiveDocument	VBA29	6
+2126	vba	3.3.4.1 Editing Objects with VBA		Left,HMIObject,AddHMIObject,HMIObjects,ActiveDocument	VBA30	6
+2127	vba	3.3.4.1 Editing Objects with VBA		FlashBackColor,Left,AddHMIObject,HMIObjects,ActiveDocument	VBA31	7
+2128	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects	Edit Object	Find,Circle,AddHMIObject,HMIObjects,ActiveDocument	VBA32	5
+2129	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		Save,Close,AddActiveXControl,HMIObject,Document,HMIObjects	VBA861	15
+2131	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		Selected,HMIObject,AddHMIObject,HMIObjects,ActiveDocument	VBA33,VBA34,VBA35	20
+2132	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		Find,BackColor,Circle,HMIObject,ObjectName,HMIObjects,ActiveDocument	VBA36,VBA37,VBA38	32
+2133	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		Delete,HMIObjects,ActiveDocument	VBA39	4
+2134	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		OLEObject,AddOLEObject,HMIObjects,ActiveDocument	VBA40	5
+2136	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		AddActiveXControl,Left,HMIObjects,ActiveDocument	VBA41,VBA42	11
+2138	vba	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects		DotNetControl,HMIObjects,ActiveDocument	VBA851	5
+2139	vba	3.3.4.3 Group Objects		WPFControl,HMIObjects,ActiveDocument	VBA852	6
+2140	vba	3.3.4.3 Group Objects		CreateGroup,GroupedHMIObjects,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA43	17
+2141	vba	3.3.4.3 Group Objects		Properties,GroupedHMIObjects,BorderColor,HMIObjects,ActiveDocument	VBA44	6
+2143	vba	3.3.4.3 Group Objects		EllipseSegment,CreateGroup,Group,GroupedHMIObjects,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA45,VBA46	23
+2144	vba	3.3.4.3 Group Objects		Remove,Group,GroupedHMIObjects,Delete,HMIObjects,ActiveDocument	VBA47,VBA48,VBA49	15
+2146	vba	3.3.4.3 Group Objects		CreateGroup,Properties,Left,Group,GroupedHMIObjects,Objects,BorderColor,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA50	23
+2147	vba	3.3.4.3 Group Objects		Properties,Group,GroupedHMIObjects,BorderColor,Count,HMIObjects,ActiveDocument	VBA51	10
+2148	vba	3.3.4.4 Customized Objects		CreateCustomizedObject,ObjectName,Selection,HMIObjects,ActiveDocument	VBA52	6
+2149	vba	3.3.4.4 Customized Objects		HMIObjects,ActiveDocument	VBA53	4
+2151	vba	3.3.4.4 Customized Objects		Destroy,CreateCustomizedObject,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA54,VBA55	21
+2152	vba	3.3.4.4 Customized Objects		Delete,HMIObjects,ActiveDocument	VBA56	5
+2155	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		AddHMIObject,HMIObjects,ActiveDocument	VBA57	8
+2158	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		AddHMIObject,HMIObjects,ActiveDocument	VBA58,VBA59	16
+2161	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument		11
+2162	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		CreateDynamicDialog,ToolTipText,BackColor,Circle,Text,Document,BorderColor,ObjectName,CreateDynamic,Radius,AddHMIObject,HMIObjects		18
+2164	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		AddHMIObject,HMIObjects,ActiveDocument	VBA61	10
+2166	vba	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects		AddHMIObject,HMIObjects,ActiveDocument	VBA62	11
+2168	vba	3.3.5.3 Configuring Event-Driven Actions with VBA		SourceCode,Actions,AddAction,Events,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA63,VBA64	18
+2170	vba	3.3.5.3 Configuring Event-Driven Actions with VBA		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA65	21
+2172	vba	3.3.5.3 Configuring Event-Driven Actions with VBA		AddHMIObject,HMIObjects,ActiveDocument	VBA66	18
+2174	vba	3.3.5.3 Configuring Event-Driven Actions with VBA		AddHMIObject,HMIObjects,ActiveDocument	VBA67	19
+2176	vba	3.3.5.4 Editing Triggers		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA68	8
+2177	vba	3.3.5.4 Editing Triggers		Trigger,VariableTriggers,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA69,VBA70	18
+2178	vba	3.3.6 Event Handling		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA71	8
+2179	vba	3.3.6 Event Handling		Property	VBA72	3
+2186	vba	3.3.7.2 Example: Accessing MS Excel with VBA		Range,DefaultHMIObjects,Properties,HMIObject,Name,Application	VBA73	19
+2187	vba	3.3.7.2 Example: Accessing MS Excel with VBA		Range,Save,Close,Group		16
+2189	vba	3.3.7.2 Example: Accessing MS Excel with VBA		HMIObject,Document,Name,Application,HMIObjects,ActiveDocument	VBA74	18
+2190	vba	3.3.7.2 Example: Accessing MS Excel with VBA		Save,Close		12
+2192	vba	3.3.7.2 Example: Accessing MS Excel with VBA		Open,ApplicationDataPath,HMIObject,Document,Application,ActiveDocument	VBA75	25
+2193	vba	3.3.7.2 Example: Accessing MS Excel with VBA		Layer,Width,Height,Close,AddActiveXControl,Left,AddHMIObject,HMIObjects		23
+2195	vba	3.4.1 VBA in the WinCC Configuration Studio		Count		6
+2198	vba	3.4.2 Example: VBA in the WinCC Configuration Studio	Example: Tag Management, User Administrator, Graphics Designer		VBA907	12
+2199	vba	3.4.2 Example: VBA in the WinCC Configuration Studio		Name		11
+2200	vba	3.4.2 Example: VBA in the WinCC Configuration Studio		Name,Count		19
+2201	vba	3.4.2 Example: VBA in the WinCC Configuration Studio		Name,Count		18
+2202	vba	3.4.2 Example: VBA in the WinCC Configuration Studio		Count		19
+2203	vba	3.4.2 Example: VBA in the WinCC Configuration Studio		StaticText,Visible,Documents,Text,Count,Application,AddHMIObject,HMIObjects		15
+2204	vba	3.4.2 Example: VBA in the WinCC Configuration Studio				5
+2213	vba	3.5.4.2 Example: Creating an Add In with Visual Basic 6.0		Application		11
+2214	vba	3.5.4.2 Example: Creating an Add In with Visual Basic 6.0		InsertMenuItem,InsertMenu,MenuItems,CustomMenus		19
+2215	vba	3.5.4.2 Example: Creating an Add In with Visual Basic 6.0		Menu,Rectangle,MenuItem		25
+2216	vba	3.5.4.2 Example: Creating an Add In with Visual Basic 6.0	Example: Creating Add Ins (页 2210)	HMIObject,ObjectName,AddHMIObject,HMIObjects,ActiveDocument		7
+2226	vba	3.6.1.5 Events			VBA76	3
+2227	vba	3.6.1.5 Events	BeforeDocumentClose Event	Event,Document,Name,Application	VBA77	5
+2228	vba	3.6.1.5 Events		Document,Name,Application	VBA78	8
+2229	vba	3.6.1.5 Events		Document,Name,Application	VBA79	6
+2230	vba	3.6.1.5 Events		HMIObject	VBA80	6
+2231	vba	3.6.1.5 Events		Name,Application	VBA81	7
+2232	vba	3.6.1.5 Events		Name,Application		4
+2233	vba	3.6.1.5 Events	BeforeQuit Event	Name,Application	VBA82	4
+2234	vba	3.6.1.5 Events	BeforeSave Event	Application	VBA83	6
+2235	vba	3.6.1.5 Events			VBA84	3
+2237	vba	3.6.1.5 Events		CurrentDataLanguage,Name,Application	VBA87	7
+2238	vba	3.6.1.5 Events		CurrentDesktopLanguage,Name,Application	VBA88	7
+2239	vba	3.6.1.5 Events	DocumentActivated Event	Document,Name,Application		5
+2240	vba	3.6.1.5 Events	DocumentCreated Event	Document,Name,Application	VBA89	5
+2241	vba	3.6.1.5 Events	DocumentOpened Event	Document,Name,Application	VBA90	8
+2242	vba	3.6.1.5 Events	DocumentSaved Event	Document,Name,Application	VBA91	6
+2243	vba	3.6.1.5 Events		Document,Name,Application	VBA92	8
+2244	vba	3.6.1.5 Events		Property	VBA93	4
+2245	vba	3.6.1.5 Events	dded Event	HMIObject	VBA94	4
+2246	vba	3.6.1.5 Events	HMIObjectMoved Event	HMIObject	VBA95	4
+2247	vba	3.6.1.5 Events	HMIObjectPropertyChanged Event	Property,ObjectName,Selection,Application,ActiveDocument	VBA96	7
+2248	vba	3.6.1.5 Events	HMIObjectResized Event	HMIObject	VBA97	4
+2249	vba	3.6.1.5 Events	LibraryFolderRenamed Event	Name,Application		4
+2250	vba	3.6.1.5 Events	LibraryObjectRenamed Event	DisplayName,Name,Application	VBA98	4
+2251	vba	3.6.1.5 Events	LibraryObjectAdded Event	DisplayName,Application	VBA99	6
+2252	vba	3.6.1.5 Events	MenuItemClicked Event		VBA100	4
+2253	vba	3.6.1.5 Events		MenuItem,Application	VBA101	11
+2254	vba	3.6.1.5 Events	NewLibraryFolder Event	DisplayName,Name,Application	VBA102	8
+2255	vba	3.6.1.5 Events	NewLibraryObject Event	Name,Application		5
+2256	vba	3.6.1.5 Events	Opened Event	DisplayName,Document	VBA103,VBA104	6
+2257	vba	3.6.1.5 Events	Saved Event; SelectionChanged Event		VBA105	3
+2258	vba	3.6.1.5 Events	Started Event	Name,Application	VBA106	4
+2259	vba	3.6.1.5 Events		Application	VBA107	8
+2260	vba	3.6.1.5 Events	ToolbarItemClicked Event	Name,Application		4
+2261	vba	3.6.1.5 Events	ViewCreated Event	Toolbar,Icon,ToolbarItem,Name,Application	VBA108	9
+2262	vba	3.6.1.5 Events	WindowStateChange Event	Views,Count,Application,ActiveDocument	VBA109	8
+2263	vba	3.6.1.6 Methods	Activate Method		VBA110	3
+2264	vba	3.6.1.6 Methods	Add Method; Listing Application for the Add Method	Activate,Views,ActiveDocument	VBA111	5
+2266	vba	3.6.1.6 Methods	DynamicDialog Object	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA112	8
+2267	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA929	8
+2269	vba	3.6.1.6 Methods		InsertToolbarItem,ToolbarItems,InsertSeparator,CustomToolbars,ActiveDocument	VBA115	8
+2270	vba	3.6.1.6 Methods			VBA113	2
+2272	vba	3.6.1.6 Methods		EllipseSegment,CreateGroup,Group,GroupedHMIObjects,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA114	18
+2273	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA931	8
+2274	vba	3.6.1.6 Methods		Trigger,VariableTriggers,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA69	10
+2275	vba	3.6.1.6 Methods		Activate,Views,ActiveDocument	VBA117	5
+2276	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA940	9
+2277	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA939	8
+2278	vba	3.6.1.6 Methods	AddAction Method	Actions,AddAction,Events,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA118	8
+2281	vba	3.6.1.6 Methods		AddActiveXControl,Left,HMIObjects,ActiveDocument	VBA119	10
+2283	vba	3.6.1.6 Methods	AddFolder Method	DotNetControl,HMIObjects,ActiveDocument	VBA851	2
+2284	vba	3.6.1.6 Methods	AddFromClipboard Method	SymbolLibraries,Application	VBA120	4
+2285	vba	3.6.1.6 Methods		SymbolLibraries,Application	VBA121	8
+2287	vba	3.6.1.6 Methods	PieSegment Object	BackColor,AddHMIObject,HMIObjects,ActiveDocument	VBA122	6
+2289	vba	3.6.1.6 Methods	AddOLEObject Method	Circle,SymbolLibraries,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA123	9
+2291	vba	3.6.1.6 Methods		AddOLEObject,Document,HMIObjects,ActiveDocument	VBA124,VBA805,VBA806	14
+2293	vba	3.6.1.6 Methods	AlignBottom Method	WPFControl,HMIObjects,ActiveDocument	VBA852	2
+2294	vba	3.6.1.6 Methods	AlignLeft Method	AlignBottom,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA125	12
+2295	vba	3.6.1.6 Methods	AlignRight Method	AlignLeft,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA126	12
+2296	vba	3.6.1.6 Methods		AlignRight,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA127	12
+2297	vba	3.6.1.6 Methods	AlignTop Method	AlignTop,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA128	12
+2298	vba	3.6.1.6 Methods	ArrangeMinimizedWindows Method	ArrangeMinimizedWindows,Application	VBA129	3
+2299	vba	3.6.1.6 Methods	BackwardOneLevel Method	BackwardOneLevel,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA173	12
+2301	vba	3.6.1.6 Methods	CascadeWindows Method	BringToFront,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA198	13
+2302	vba	3.6.1.6 Methods	CenterHorizontally Method	CascadeWindows,Application	VBA130	3
+2303	vba	3.6.1.6 Methods	CenterVertically Method	CenterHorizontally,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA131	12
+2304	vba	3.6.1.6 Methods	CheckSyntax Method	CenterVertically,CheckSyntax,Compiled,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA132	13
+2305	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA941	12
+2307	vba	3.6.1.6 Methods	CloseAll Method	Close,ActiveDocument	VBA134,VBA135	6
+2308	vba	3.6.1.6 Methods	ConvertToScript Method	CloseAll,Documents,Application	VBA136	3
+2309	vba	3.6.1.6 Methods		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA137	9
+2310	vba	3.6.1.6 Methods	DynamicDialog Object	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA908	9
+2312	vba	3.6.1.6 Methods	Document Object	CopySelection,Property,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA138	16
+2313	vba	3.6.1.6 Methods	CopyToClipboard Method	FindByDisplayName,SymbolLibraries,Application	VBA139	10
+2315	vba	3.6.1.6 Methods		CreateCustomizedObject,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA140	14
+2316	vba	3.6.1.6 Methods		CreateDynamicDialog,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA820	6
+2318	vba	3.6.1.6 Methods	CreateGroup Method	Group,Objects,AddHMIObject,HMIObjects,ActiveDocument	VBA141	9
+2319	vba	3.6.1.6 Methods		CreateGroup,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA142	14
+2321	vba	3.6.1.6 Methods		Ranges,Delete,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA143,VBA949,VBA950	29
+2323	vba	3.6.1.6 Methods	DeleteDynamic Method	DeleteAll,DeleteDynamic,Expression,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA145	13
+2324	vba	3.6.1.6 Methods		DeleteDynamic,HMIObjects,ActiveDocument	VBA146	5
+2325	vba	3.6.1.6 Methods	DeselectAll Method	AnimatedPropertiesCount,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA951	13
+2326	vba	3.6.1.6 Methods	Destroy Method	Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA147	13
+2328	vba	3.6.1.6 Methods		DuplicateSelection,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA149	13
+2330	vba	3.6.1.6 Methods	EvenlySpaceVertically Method	EvenlySpaceHorizontally,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA150	16
+2331	vba	3.6.1.6 Methods		EvenlySpaceVertically,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA151	16
+2333	vba	3.6.1.6 Methods	Find Method	Documents,Count,HMIObjects	VBA152	7
+2334	vba	3.6.1.6 Methods		Find,HMIObject,HMIObjects,ActiveDocument	VBA153	10
+2336	vba	3.6.1.6 Methods		FindByDisplayName,DisplayName,SymbolLibraries,Application	VBA154	7
+2338	vba	3.6.1.6 Methods	FlipVertically Method	FlipHorizontally,Value,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA155	11
+2339	vba	3.6.1.6 Methods	ForwardOneLevel Method	FlipVertically,Value,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA156	11
+2340	vba	3.6.1.6 Methods		ForwardOneLevel,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA174	12
+2342	vba	3.6.1.6 Methods		Ranges,AnimatedPropertiesCount,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA942	19
+2343	vba	3.6.1.6 Methods	GetItemByPath Method	GetDeclutterObjectSize,ActiveDocument	VBA848	5
+2344	vba	3.6.1.6 Methods		GetItemByPath,DisplayName,SymbolLibraries,Application	VBA157	7
+2345	vba	3.6.1.6 Methods		Ranges,AnimatedPropertiesCount,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA942	19
+2347	vba	3.6.1.6 Methods	tFromMenuItem Method	QualityCodeStateChecked,AnimatedPropertiesCount,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA943	16
+2349	vba	3.6.1.6 Methods		InsertFromMenuItem,ToolbarItems,CustomToolbars,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Application	VBA158	13
+2351	vba	3.6.1.6 Methods		SubMenu,MenuItem,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA159	12
+2353	vba	3.6.1.6 Methods		SubMenu,MenuItem,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA160	12
+2355	vba	3.6.1.6 Methods	InsertSubmenu Method	InsertToolbarItem,ToolbarItems,InsertSeparator,CustomToolbars,ActiveDocument	VBA161	8
+2356	vba	3.6.1.6 Methods		SubMenu,MenuItem,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA162	12
+2358	vba	3.6.1.6 Methods		InsertToolbarItem,ToolbarItems,InsertSeparator,CustomToolbars,ActiveDocument	VBA163	8
+2360	vba	3.6.1.6 Methods	IsRTLayerVisible Method	IsCSLayerVisible,Activate,Layers,Views,Name,ActiveDocument	VBA164	13
+2361	vba	3.6.1.6 Methods	Document Object; Item Method	IsRTLayerVisible,Layers,Name,ActiveDocument	VBA165	10
+2362	vba	3.6.1.6 Methods			VBA166,VBA167	8
+2365	vba	3.6.1.6 Methods	LoadDefaultConfig Method	LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA168	11
+2366	vba	3.6.1.6 Methods	Application Object; MoveOneLayerDown Method	LoadDefaultConfig	VBA169	2
+2367	vba	3.6.1.6 Methods	MoveOneLayerUp Method	MoveOneLayerDown,Layer,Circle,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA170	10
+2368	vba	3.6.1.6 Methods		MoveOneLayerUp,Layer,Circle,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA171	10
+2370	vba	3.6.1.6 Methods		MoveSelection,Objects,AddHMIObject,HMIObjects,ActiveDocument	VBA172	14
+2372	vba	3.6.1.6 Methods	PasteClipboard Method		VBA175	2
+2373	vba	3.6.1.6 Methods	PrintDocument Method	CopySelection,ActiveDocument	VBA176	5
+2374	vba	3.6.1.6 Methods	PrintProjectDocumentation Method	PrintDocument,Activate,Views,ActiveDocument	VBA177	6
+2375	vba	3.6.1.6 Methods	Remove Method	PrintProjectDocumentation,ActiveDocument	VBA178	3
+2377	vba	3.6.1.6 Methods		Remove,CreateGroup,Group,GroupedHMIObjects,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA179	20
+2379	vba	3.6.1.6 Methods	SameHeight Method	Rotate,Selected,CreateGroup,Group,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA180	16
+2381	vba	3.6.1.6 Methods		SameHeight,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA181	17
+2383	vba	3.6.1.6 Methods		SameWidth,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA182	17
+2385	vba	3.6.1.6 Methods		SameWidthAndHeight,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA183	17
+2386	vba	3.6.1.6 Methods	Save Method; SaveAll Method	Save,ActiveDocument	VBA184	3
+2387	vba	3.6.1.6 Methods	SaveAs Method	SaveAll,Documents,Application	VBA185	3
+2388	vba	3.6.1.6 Methods	SaveDefaultConfig Method	SaveAs,Property,ActiveDocument	VBA186	4
+2389	vba	3.6.1.6 Methods	SelectAll Method	SaveDefaultConfig	VBA187	2
+2390	vba	3.6.1.6 Methods		SelectAll,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA188	15
+2392	vba	3.6.1.6 Methods	SetCSLayerVisible Method	SendToBack,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA197	13
+2393	vba	3.6.1.6 Methods		SetCSLayerVisible,Activate,Views,ActiveDocument	VBA189	5
+2394	vba	3.6.1.6 Methods	SetDeclutterObjectSize Method		VBA853	2
+2395	vba	3.6.1.6 Methods		Layers,ActiveDocument	VBA190	8
+2397	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA944	9
+2398	vba	3.6.1.6 Methods		QualityCodeStateChecked,AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA945	9
+2399	vba	3.6.1.6 Methods		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA946	8
+2400	vba	3.6.1.6 Methods		QualityCodeStateChecked,AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA947	10
+2402	vba	3.6.1.6 Methods	tRTLayerVisible Method	AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA948	11
+2403	vba	3.6.1.6 Methods	ShowPropertiesDialog Method	SetRTLayerVisible,ActiveDocument	VBA191	3
+2404	vba	3.6.1.6 Methods	Application Object; ShowSymbolLibraryDialog Method	ShowPropertiesDialog,Application	VBA192	3
+2405	vba	3.6.1.6 Methods	ShowTagDialog Method	ShowSymbolLibraryDialog,ShowTagDialog,Application	VBA193,VBA194	6
+2406	vba	3.6.1.6 Methods	TileWindowsHorizontally Method	TileWindowsHorizontally,Application	VBA195	4
+2407	vba	3.6.1.6 Methods	TileWindowsVertically Method; Application Object	TileWindowsVertically,Application	VBA196	3
+2409	vba	3.6.1.6 Methods		CreateGroup,Group,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA199	22
+2410	vba	3.6.1.7 Objects and Lists		AddHMIObject,HMIObjects,ActiveDocument	VBA200	5
+2411	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA201,VBA202	10
+2416	vba	3.6.1.7 Objects and Lists		Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA203	16
+2418	vba	3.6.1.7 Objects and Lists		AddActiveXControl,Left,HMIObjects,ActiveDocument	VBA204	8
+2420	vba	3.6.1.7 Objects and Lists		Index,AddHMIObject,HMIObjects,ActiveDocument	VBA857,VBA858	10
+2424	vba	3.6.1.7 Objects and Lists		PaintColor_QualityCodeBad,Index,AddHMIObject,HMIObjects,ActiveDocument	VBA859,VBA860	10
+2428	vba	3.6.1.7 Objects and Lists		AnalogResultInfos,Dynamic,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA206,VBA207	23
+2429	vba	3.6.1.7 Objects and Lists		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA929	8
+2430	vba	3.6.1.7 Objects and Lists		Expression,AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA930	9
+2432	vba	3.6.1.7 Objects and Lists	Application Object	AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA929	9
+2433	vba	3.6.1.7 Objects and Lists		Version,Application	VBA208	3
+2435	vba	3.6.1.7 Objects and Lists		Sizeable,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA209,VBA210,VBA211	15
+2438	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA212,VBA213,VBA214	15
+2443	vba	3.6.1.7 Objects and Lists	BitResultInfo Object	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA215	8
+2444	vba	3.6.1.7 Objects and Lists		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA216	8
+2445	vba	3.6.1.7 Objects and Lists	Button Object	Button,AddHMIObject,HMIObjects,ActiveDocument	VBA217	5
+2446	vba	3.6.1.7 Objects and Lists		Button,BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA218,VBA219	11
+2450	vba	3.6.1.7 Objects and Lists		CheckBox,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA220,VBA221,VBA222	15
+2454	vba	3.6.1.7 Objects and Lists		Circle,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA223,VBA224,VBA225	15
+2457	vba	3.6.1.7 Objects and Lists		CircularArc,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA226,VBA227,VBA228	15
+2460	vba	3.6.1.7 Objects and Lists		ComboBox,AddHMIObject,HMIObjects,ActiveDocument	VBA822	5
+2461	vba	3.6.1.7 Objects and Lists		ComboBox,BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA850,VBA824	10
+2464	vba	3.6.1.7 Objects and Lists		ConnectionPoints,Text,Count,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA229,VBA825	18
+2467	vba	3.6.1.7 Objects and Lists		CreateCustomizedObject,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA230,VBA231	21
+2469	vba	3.6.1.7 Objects and Lists	aLanguage Object	LanguageName,AvailableDataLanguages,Application,ActiveDocument	VBA232	5
+2471	vba	3.6.1.7 Objects and Lists		AvailableDataLanguages,Application	VBA233	14
+2474	vba	3.6.1.7 Objects and Lists		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA234	19
+2476	vba	3.6.1.7 Objects and Lists		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA235	19
+2478	vba	3.6.1.7 Objects and Lists		SaveAs,Document,Name	VBA236,VBA812,VBA237	11
+2481	vba	3.6.1.7 Objects and Lists	Documents Object (Listing)	Documents,Document,Name,Application,ActiveDocument	VBA238	9
+2482	vba	3.6.1.7 Objects and Lists		Documents,Document,Property,Application,ActiveDocument	VBA239	5
+2483	vba	3.6.1.7 Objects and Lists		DotNetControl,HMIObjects,ActiveDocument	VBA851	3
+2485	vba	3.6.1.7 Objects and Lists		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA240	8
+2487	vba	3.6.1.7 Objects and Lists		Ellipse,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA241,VBA242,VBA243	15
+2490	vba	3.6.1.7 Objects and Lists		EllipseArc,DefaultHMIObjects,BorderColor,SelectAll,Index,ObjectName,Selection,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA244,VBA245,VBA246,VBA247	20
+2493	vba	3.6.1.7 Objects and Lists		EllipseSegment,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA248,VBA249,VBA250	15
+2496	vba	3.6.1.7 Objects and Lists	Event Object	Actions,AddAction,Events,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA251	8
+2498	vba	3.6.1.7 Objects and Lists		Events,Count,ObjectName,HMIObjects,ActiveDocument	VBA252	19
+2500	vba	3.6.1.7 Objects and Lists		SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA826,VBA827,VBA828	14
+2503	vba	3.6.1.7 Objects and Lists	FolderItem Object	FolderItems,SymbolLibraries,Name,Application	VBA253	8
+2504	vba	3.6.1.7 Objects and Lists		SymbolLibraries,Application	VBA254	4
+2505	vba	3.6.1.7 Objects and Lists	FolderItems Object (Listing)	FolderItems,SymbolLibraries,Name,Application	VBA255,VBA256	12
+2507	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA257,VBA258,VBA259	14
+2510	vba	3.6.1.7 Objects and Lists	Group Object	CreateGroup,Group,GroupedHMIObjects,ObjectName,Selection,HMIObjects,ActiveDocument	VBA260	7
+2511	vba	3.6.1.7 Objects and Lists		Group,Index,ObjectName,HMIObjects,ActiveDocument	VBA261	7
+2513	vba	3.6.1.7 Objects and Lists		BackColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA262,VBA263,VBA264	14
+2516	vba	3.6.1.7 Objects and Lists	GroupedObjects Object (Listing)	GroupedObjects,GroupedHMIObjects,HMIObject,ObjectName,HMIObjects,ActiveDocument	VBA265	9
+2517	vba	3.6.1.7 Objects and Lists	HMIDefaultObjects Object (Listing)	Remove,GroupedHMIObjects,Property,HMIObjects,ActiveDocument	VBA266	6
+2519	vba	3.6.1.7 Objects and Lists		DefaultHMIObjects,Count,Application	VBA267	18
+2522	vba	3.6.1.7 Objects and Lists		Delete,ObjectName,HMIObjects,ActiveDocument	VBA268,VBA269	11
+2524	vba	3.6.1.7 Objects and Lists		HMIObject,ObjectName,AddHMIObject,HMIObjects,ActiveDocument	VBA270,VBA271	15
+2525	vba	3.6.1.7 Objects and Lists		Find,HMIObject,HMIObjects,ActiveDocument	VBA272	10
+2526	vba	3.6.1.7 Objects and Lists	IOField Object	AddHMIObject,HMIObjects,ActiveDocument	VBA273	4
+2527	vba	3.6.1.7 Objects and Lists		DefaultHMIObjects,BorderColor,SelectAll,Index,ObjectName,Selection,Application,HMIObjects,ActiveDocument	VBA274,VBA275,VBA276	16
+2531	vba	3.6.1.7 Objects and Lists		Button,AddHMIObject,HMIObjects,ActiveDocument	VBA277	6
+2532	vba	3.6.1.7 Objects and Lists	LanguageFonts Object (Listing)	LanguageID,LDFonts,AddHMIObject,HMIObjects,ActiveDocument	VBA278	11
+2533	vba	3.6.1.7 Objects and Lists		LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA279	11
+2534	vba	3.6.1.7 Objects and Lists	LanguageText Object	LDTexts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA280	7
+2536	vba	3.6.1.7 Objects and Lists		LDTexts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA281	7
+2537	vba	3.6.1.7 Objects and Lists	Layer Object	Layers,ActiveDocument	VBA282	6
+2539	vba	3.6.1.7 Objects and Lists		Layers,ActiveDocument	VBA283	14
+2540	vba	3.6.1.7 Objects and Lists	Line Object	AddHMIObject,HMIObjects,ActiveDocument	VBA285	4
+2541	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA286,VBA287	11
+2543	vba	3.6.1.7 Objects and Lists		ListBox,AddHMIObject,HMIObjects,ActiveDocument	VBA829	5
+2544	vba	3.6.1.7 Objects and Lists		ListBox,BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA830,VBA831	10
+2547	vba	3.6.1.7 Objects and Lists		Label,Delete,CustomMenus,ActiveDocument	VBA288,VBA289	10
+2549	vba	3.6.1.7 Objects and Lists		InsertMenu,CustomMenus,Application,ActiveDocument	VBA290,VBA291,VBA292	18
+2551	vba	3.6.1.7 Objects and Lists		Label,Delete,MenuItems,CustomMenus,ActiveDocument	VBA293,VBA294	8
+2553	vba	3.6.1.7 Objects and Lists		MenuItem,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA295,VBA296	15
+2555	vba	3.6.1.7 Objects and Lists		MultiLineEdit,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA832,VBA833,VBA834	14
+2559	vba	3.6.1.7 Objects and Lists		ApplicationDataPath,MenuItem,Documents,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Name,Application,HMIObjects,ActiveDocument	VBA297	24
+2560	vba	3.6.1.7 Objects and Lists		MenuItem		4
+2562	vba	3.6.1.7 Objects and Lists		AddOLEObject,Left,Document,Index,HMIObjects,ActiveDocument	VBA298,VBA299	10
+2563	vba	3.6.1.7 Objects and Lists		SelectAll,ObjectName,Selection,HMIObjects,ActiveDocument	VBA300	5
+2565	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA301,VBA302,VBA303	15
+2569	vba	3.6.1.7 Objects and Lists		Sizeable,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA304,VBA305,VBA306	15
+2572	vba	3.6.1.7 Objects and Lists	PieSegment Object	AddHMIObject,HMIObjects,ActiveDocument	VBA307	4
+2573	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA308,VBA309	11
+2576	vba	3.6.1.7 Objects and Lists		Polygon,BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA310,VBA311,VBA312	15
+2579	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA313,VBA314,VBA315	14
+2580	vba	3.6.1.7 Objects and Lists		DefaultHMIObjects,BorderColor,Application,HMIObjects	VBA316	6
+2582	vba	3.6.1.7 Objects and Lists	Properties Object (Listing)	Left,HMIObject,AddHMIObject,HMIObjects,ActiveDocument	VBA319	6
+2584	vba	3.6.1.7 Objects and Lists		CycleType,Circle,AddHMIObject,HMIObjects,ActiveDocument	VBA317,VBA318	13
+2589	vba	3.6.1.7 Objects and Lists		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA813	10
+2592	vba	3.6.1.7 Objects and Lists		Ranges,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA932	15
+2593	vba	3.6.1.7 Objects and Lists	Rectangle Object	AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA931	8
+2594	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA320,VBA321,VBA322	14
+2597	vba	3.6.1.7 Objects and Lists	RoundButton Object	AddHMIObject,HMIObjects,ActiveDocument	VBA323	4
+2598	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA324,VBA325	11
+2602	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA326,VBA327,VBA328	15
+2605	vba	3.6.1.7 Objects and Lists		Actions,AddAction,Events,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA329,VBA330	16
+2607	vba	3.6.1.7 Objects and Lists		HMIObject,SelectAll,Count,Selection,HMIObjects,ActiveDocument	VBA331,VBA332	16
+2610	vba	3.6.1.7 Objects and Lists		ButtonColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA333,VBA334,VBA335	15
+2614	vba	3.6.1.7 Objects and Lists		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA336	19
+2616	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA337,VBA338,VBA339	16
+2619	vba	3.6.1.7 Objects and Lists	StatusDisplay Object	AddHMIObject,HMIObjects,ActiveDocument	VBA340	4
+2620	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA341,VBA342	11
+2623	vba	3.6.1.7 Objects and Lists		SVGLibraries,Application	VBA915	9
+2624	vba	3.6.1.7 Objects and Lists		Index	VBA913,VBA914	9
+2625	vba	3.6.1.7 Objects and Lists		AddHMIObject,HMIObjects,ActiveDocument		4
+2626	vba	3.6.1.7 Objects and Lists		FillColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument		11
+2629	vba	3.6.1.7 Objects and Lists	SymbolLibrary Object	SymbolLibraries,Application	VBA344	9
+2630	vba	3.6.1.7 Objects and Lists			VBA343	4
+2631	vba	3.6.1.7 Objects and Lists	TextList Object	AddHMIObject,HMIObjects,ActiveDocument	VBA345	4
+2632	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA346,VBA347	11
+2636	vba	3.6.1.7 Objects and Lists		CustomToolbars,Delete,ActiveDocument	VBA348,VBA349	10
+2638	vba	3.6.1.7 Objects and Lists		CustomToolbars,Count,Application,ActiveDocument	VBA350,VBA351,VBA352	21
+2640	vba	3.6.1.7 Objects and Lists		ToolbarItemType,ToolbarItems,CustomToolbars,Delete,ActiveDocument	VBA353,VBA354	8
+2642	vba	3.6.1.7 Objects and Lists		InsertToolbarItem,ToolbarItems,CustomToolbars,Count,ActiveDocument	VBA355,VBA356	18
+2644	vba	3.6.1.7 Objects and Lists		CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA357	8
+2645	vba	3.6.1.7 Objects and Lists		TubeArcObject,AddHMIObject,HMIObjects,ActiveDocument	VBA835	5
+2646	vba	3.6.1.7 Objects and Lists		TubeArcObject,BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA836,VBA837	10
+2648	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA838,VBA839,VBA840	14
+2650	vba	3.6.1.7 Objects and Lists		TubePolyline,AddHMIObject,HMIObjects,ActiveDocument	VBA841	5
+2651	vba	3.6.1.7 Objects and Lists		TubePolyline,BorderColor,SelectAll,Index,ObjectName,Selection,HMIObjects,ActiveDocument	VBA842,VBA843	10
+2653	vba	3.6.1.7 Objects and Lists		BorderColor,SelectAll,Index,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA844,VBA845,VBA846	15
+2657	vba	3.6.1.7 Objects and Lists		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA358	10
+2659	vba	3.6.1.7 Objects and Lists		AddHMIObject,HMIObjects,ActiveDocument	VBA359	8
+2660	vba	3.6.1.7 Objects and Lists	VariableTriggers Object (Listing)	Trigger,VariableTriggers,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA360	10
+2662	vba	3.6.1.7 Objects and Lists		Number,Activate,Views,Count,ActiveDocument	VBA361,VBA362	10
+2664	vba	3.6.1.7 Objects and Lists		Number,Activate,Views,Count,ActiveDocument	VBA363,VBA364	10
+2665	vba	3.6.1.7 Objects and Lists		WPFControl,HMIObjects,ActiveDocument	VBA852	3
+2667	vba	3.6.1.8 Properties		Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA365	16
+2668	vba	3.6.1.8 Properties	ActiveDocument Property	Delete,InsertMenuItem,Property,InsertMenu,MenuItems,Objects,CustomMenus,ActiveDocument	VBA366	9
+2669	vba	3.6.1.8 Properties	ActiveLayer Property; ActualPointLeft Property	ActiveLayer,Views,Application,ActiveDocument	VBA367	5
+2670	vba	3.6.1.8 Properties	ActualPointTop Property	PointCount,AddHMIObject,HMIObjects,ActiveDocument	VBA368	13
+2671	vba	3.6.1.8 Properties		PointCount,AddHMIObject,HMIObjects,ActiveDocument	VBA369	13
+2672	vba	3.6.1.8 Properties	AdaptBorder Property	AddHMIObject,HMIObjects,ActiveDocument	VBA372	6
+2673	vba	3.6.1.8 Properties	AdaptPicture Property	AddHMIObject,HMIObjects,ActiveDocument	VBA373	7
+2674	vba	3.6.1.8 Properties	AdaptSize Property	AddHMIObject,HMIObjects,ActiveDocument	VBA374	7
+2676	vba	3.6.1.8 Properties	AlarmLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA375	6
+2677	vba	3.6.1.8 Properties	Alignment Property	AddHMIObject,HMIObjects,ActiveDocument	VBA376	6
+2678	vba	3.6.1.8 Properties	AlignmentLeft Property	AddHMIObject,HMIObjects,ActiveDocument	VBA377	6
+2679	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA378	6
+2680	vba	3.6.1.8 Properties	AlignmentTop Property	AddHMIObject,HMIObjects,ActiveDocument	VBA379	6
+2682	vba	3.6.1.8 Properties	AngleBeta Property	AddHMIObject,HMIObjects,ActiveDocument	VBA380	6
+2683	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA381	6
+2684	vba	3.6.1.8 Properties		AnimatedPropertiesCount,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA933	13
+2685	vba	3.6.1.8 Properties		AnimationNode,DynamicStateType,Dynamic,AnimationDynamic,AnimationNodes,Radius,HMIObjects,ActiveDocument	VBA929,VBA934	18
+2686	vba	3.6.1.8 Properties	Application Property	AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA929	8
+2687	vba	3.6.1.8 Properties	ApplicationDataPath Property	ApplicationDataPath,Application	VBA382,VBA383	8
+2689	vba	3.6.1.8 Properties	AssumeOnExit Property; AssumeOnFull Property	AddHMIObject,HMIObjects,ActiveDocument	VBA385	6
+2690	vba	3.6.1.8 Properties	AutomationName Property; ObjectName Property	AddHMIObject,HMIObjects,ActiveDocument	VBA386	6
+2692	vba	3.6.1.8 Properties		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA387	19
+2694	vba	3.6.1.8 Properties		AvailableDataLanguages,Application	VBA388	15
+2695	vba	3.6.1.8 Properties	Average Property; Axe Property	AddHMIObject,HMIObjects,ActiveDocument	VBA389	6
+2696	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA390	6
+2697	vba	3.6.1.8 Properties	AxisSection Property	AddHMIObject,HMIObjects,ActiveDocument	VBA391	5
+2698	vba	3.6.1.8 Properties	BackBorderWidth Property	AddHMIObject,HMIObjects,ActiveDocument	VBA392	7
+2699	vba	3.6.1.8 Properties	BackColor Property; EllipseSegment Object	AddHMIObject,HMIObjects,ActiveDocument	VBA393	6
+2701	vba	3.6.1.8 Properties	BackColor3 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA394	6
+2702	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA395	6
+2703	vba	3.6.1.8 Properties	BackColorBottom Property; kColorTop Property	AddHMIObject,HMIObjects,ActiveDocument	VBA396	6
+2704	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA397	6
+2706	vba	3.6.1.8 Properties	BackFlashColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA398	6
+2708	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA399	6
+2709	vba	3.6.1.8 Properties	Background Property	AddHMIObject,HMIObjects,ActiveDocument	VBA400	6
+2711	vba	3.6.1.8 Properties	BarHeight Property	AddHMIObject,HMIObjects,ActiveDocument	VBA401,VBA402	12
+2712	vba	3.6.1.8 Properties	BarWidth Property; BasePicReferenced Property	AddHMIObject,HMIObjects,ActiveDocument	VBA403	6
+2713	vba	3.6.1.8 Properties	BasePicTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA404	6
+2714	vba	3.6.1.8 Properties	BasePicture Property	AddHMIObject,HMIObjects,ActiveDocument	VBA405	6
+2715	vba	3.6.1.8 Properties	BasePicUseTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA406	6
+2716	vba	3.6.1.8 Properties	BaseX Property	AddHMIObject,HMIObjects,ActiveDocument	VBA407,VBA408	12
+2717	vba	3.6.1.8 Properties	BaseY Property; BinaryResultInfo Property	AddHMIObject,HMIObjects,ActiveDocument	VBA409	6
+2718	vba	3.6.1.8 Properties	BitNotSetValue Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA410	8
+2719	vba	3.6.1.8 Properties	BitNumber Property	ResultType,BitNumber,AnimationDynamic,AnimationNodes,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA411,VBA935	19
+2722	vba	3.6.1.8 Properties	Bold Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA412	8
+2723	vba	3.6.1.8 Properties		LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA413	11
+2724	vba	3.6.1.8 Properties	BorderBackColor Property; PieSegment Object	AddHMIObject,HMIObjects,ActiveDocument	VBA415	6
+2726	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA416	6
+2727	vba	3.6.1.8 Properties	BorderColorBottom Property	AddHMIObject,HMIObjects,ActiveDocument	VBA417	6
+2728	vba	3.6.1.8 Properties	BorderColorTop Property; BorderEndStyle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA418	6
+2730	vba	3.6.1.8 Properties	BorderFlashColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA419	6
+2731	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA420	6
+2732	vba	3.6.1.8 Properties	BorderFlashColorOn Property	AddHMIObject,HMIObjects,ActiveDocument	VBA421	6
+2734	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA422	6
+2735	vba	3.6.1.8 Properties	BorderWidth Property	AddHMIObject,HMIObjects,ActiveDocument	VBA423	6
+2738	vba	3.6.1.8 Properties	BoxCount Property	BoxCount,AddHMIObject,HMIObjects,ActiveDocument	VBA424	9
+2739	vba	3.6.1.8 Properties	BoxType Property	BoxCount,AddHMIObject,HMIObjects,ActiveDocument	VBA425	9
+2740	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA426	6
+2741	vba	3.6.1.8 Properties	ButtonColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA427	6
+2742	vba	3.6.1.8 Properties	tion Property	AddHMIObject,HMIObjects,ActiveDocument	VBA431	6
+2743	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA432	6
+2744	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA433	7
+2745	vba	3.6.1.8 Properties	CheckAlarmHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA434	6
+2746	vba	3.6.1.8 Properties	CheckAlarmLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA435	6
+2747	vba	3.6.1.8 Properties	Checked Property	Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA436	9
+2748	vba	3.6.1.8 Properties	CheckLimitHigh4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA437	6
+2749	vba	3.6.1.8 Properties	CheckLimitHigh5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA438	6
+2750	vba	3.6.1.8 Properties	CheckLimitLow4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA439	6
+2751	vba	3.6.1.8 Properties	CheckLimitLow5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA440	6
+2752	vba	3.6.1.8 Properties	CheckToleranceHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA441	6
+2753	vba	3.6.1.8 Properties	CheckToleranceLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA442	6
+2754	vba	3.6.1.8 Properties	CheckWarningHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA443	6
+2755	vba	3.6.1.8 Properties	CheckWarningLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA444	6
+2756	vba	3.6.1.8 Properties	ClearOnError Property; ClearOnNew Property	AddHMIObject,HMIObjects,ActiveDocument	VBA445	6
+2757	vba	3.6.1.8 Properties	CloseButton Property	AddHMIObject,HMIObjects,ActiveDocument	VBA446,VBA447	12
+2759	vba	3.6.1.8 Properties	ColorAlarmLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA449	6
+2760	vba	3.6.1.8 Properties	ColorBottom Property	AddHMIObject,HMIObjects,ActiveDocument	VBA450	6
+2761	vba	3.6.1.8 Properties	ColorChangeType Property	AddHMIObject,HMIObjects,ActiveDocument	VBA451,VBA452	12
+2762	vba	3.6.1.8 Properties	ColorLimitHigh4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA453	6
+2763	vba	3.6.1.8 Properties	ColorLimitHigh5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA454	6
+2764	vba	3.6.1.8 Properties	ColorLimitLow4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA455	6
+2765	vba	3.6.1.8 Properties	ColorLimitLow5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA456	6
+2766	vba	3.6.1.8 Properties	ColorToleranceHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA457	6
+2767	vba	3.6.1.8 Properties	ColorToleranceLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA458	6
+2768	vba	3.6.1.8 Properties	ColorTop Property; ColorWarningHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA459	6
+2769	vba	3.6.1.8 Properties	ColorWarningLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA460	6
+2770	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA461	6
+2771	vba	3.6.1.8 Properties	CommonVBSCode Property	CommonVBSCode,ActiveDocument		4
+2772	vba	3.6.1.8 Properties		CommonVBSEventArea,CommonVBSCode,ActiveDocument		5
+2773	vba	3.6.1.8 Properties	CommandLine Property; Application Object; Compiled Property	CommonVBSPropertyArea,CommonVBSCode,Application,ActiveDocument	VBA462	8
+2774	vba	3.6.1.8 Properties		SourceCode,Compiled,Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA463	21
+2776	vba	3.6.1.8 Properties	Example: Number of connection points of a rectangle	ConnectionPoints,Count,AddHMIObject,HMIObjects,ActiveDocument	VBA229	7
+2780	vba	3.6.1.8 Properties	Count Property	AddHMIObject,HMIObjects,ActiveDocument	VBA702	6
+2781	vba	3.6.1.8 Properties		Rectangle,Documents,Circle,Document,Count,Application,AddHMIObject,HMIObjects	VBA465	17
+2784	vba	3.6.1.8 Properties	CurrentDataLanguage Property	CurrentDataLanguage,Application	VBA466	3
+2785	vba	3.6.1.8 Properties	CurrentDesktopLanguage Property; CursorControl Property	CurrentDesktopLanguage,Application	VBA467	3
+2786	vba	3.6.1.8 Properties	CursorMode Property	CursorMode,Property,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA468	8
+2787	vba	3.6.1.8 Properties	CustomMenus Property	CursorMode,Property,Application,ActiveDocument	VBA469	4
+2788	vba	3.6.1.8 Properties	CustomToolbars Property	Label,Property,CustomMenus,Count,ActiveDocument	VBA470	14
+2789	vba	3.6.1.8 Properties	CycleName Property	CustomToolbars,Property,Count,ActiveDocument	VBA471	12
+2790	vba	3.6.1.8 Properties	CycleTime Property; CycleType Property	VariableTrigger,CycleType,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA474	7
+2791	vba	3.6.1.8 Properties	aFormat Property	AddHMIObject,HMIObjects,ActiveDocument	VBA475	6
+2792	vba	3.6.1.8 Properties	DefaultHMIObjects Property; DestinationLink Property	DefaultHMIObjects,Property,Count,ObjectName,Application	VBA476	9
+2793	vba	3.6.1.8 Properties		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA477	19
+2794	vba	3.6.1.8 Properties	Direction Property	AddHMIObject,HMIObjects,ActiveDocument	VBA478	6
+2795	vba	3.6.1.8 Properties	DisableVBAEvents Property; Application Object	DisableVBAEvents,Application	VBA479	3
+2796	vba	3.6.1.8 Properties	DisplayName Property	Height,DefaultHMIObjects,Properties,DisplayName,Count,ObjectName,Application,HMIObjects,ActiveDocument	VBA480	10
+2797	vba	3.6.1.8 Properties	DisplayOptions Property	AddHMIObject,HMIObjects,ActiveDocument	VBA814	6
+2798	vba	3.6.1.8 Properties	DisplayText Property	LDLabelTexts,DisplayName,CustomMenus,Count,ActiveDocument	VBA481	8
+2799	vba	3.6.1.8 Properties	Documents Property	Documents,Document,Application	VBA482	9
+2800	vba	3.6.1.8 Properties	Dynamic Property	DynamicStateType,Properties,HMIObject,Application,HMIObjects,ActiveDocument	VBA483	16
+2801	vba	3.6.1.8 Properties		AnimationNode,DynamicStateType,Dynamic,Radius,HMIObjects,ActiveDocument	VBA934	10
+2802	vba	3.6.1.8 Properties	tOnce Property; ElseCase Property	AddHMIObject,HMIObjects,ActiveDocument	VBA484	6
+2803	vba	3.6.1.8 Properties	Enabled Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA485	8
+2804	vba	3.6.1.8 Properties		Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA486	10
+2805	vba	3.6.1.8 Properties	EndAngle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA487	6
+2808	vba	3.6.1.8 Properties		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA488	19
+2809	vba	3.6.1.8 Properties		Events,Count,ObjectName,HMIObjects,ActiveDocument	VBA252	19
+2811	vba	3.6.1.8 Properties	Exponent Property	EventType,Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA489	9
+2812	vba	3.6.1.8 Properties	ExtendedOperation Property	AddHMIObject,HMIObjects,ActiveDocument	VBA490,VBA491	12
+2813	vba	3.6.1.8 Properties	ExtendedZoomingEnable Property	Document,ActiveDocument	VBA815	6
+2814	vba	3.6.1.8 Properties		Expression,AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA930	9
+2815	vba	3.6.1.8 Properties	Family Property	Item,Properties,AddHMIObject,HMIObjects,ActiveDocument	VBA847	5
+2816	vba	3.6.1.8 Properties		CurrentDataLanguage,LDFonts,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA492	21
+2818	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA493	6
+2819	vba	3.6.1.8 Properties	Filling Property	AddHMIObject,HMIObjects,ActiveDocument	VBA494	6
+2820	vba	3.6.1.8 Properties	FillingIndex Property; PieSegment Object	AddHMIObject,HMIObjects,ActiveDocument	VBA495	6
+2822	vba	3.6.1.8 Properties	FillStyle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA906	6
+2823	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA496	6
+2825	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA497	6
+2826	vba	3.6.1.8 Properties	FlashBackColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA498	6
+2828	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA499	6
+2829	vba	3.6.1.8 Properties	FlashFlashPicture Property; FlashForeColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA500	6
+2830	vba	3.6.1.8 Properties	FlashPicReferenced Property	AddHMIObject,HMIObjects,ActiveDocument	VBA501	6
+2831	vba	3.6.1.8 Properties	FlashPicTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA502	6
+2832	vba	3.6.1.8 Properties	FlashPicture Property	AddHMIObject,HMIObjects,ActiveDocument	VBA503	6
+2833	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA504	6
+2834	vba	3.6.1.8 Properties	FlashPicUseTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA505	6
+2835	vba	3.6.1.8 Properties	FlashRate Property	AddHMIObject,HMIObjects,ActiveDocument	VBA506	6
+2836	vba	3.6.1.8 Properties	FlashRateBackColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA507	6
+2838	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA508	6
+2839	vba	3.6.1.8 Properties	FlashRateFlashPic Property	AddHMIObject,HMIObjects,ActiveDocument	VBA509	6
+2840	vba	3.6.1.8 Properties	FlashRateForeColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA510	6
+2842	vba	3.6.1.8 Properties		FolderItems,Number,DisplayName,SymbolLibraries,Name,Count,Application	VBA511	27
+2844	vba	3.6.1.8 Properties		FolderItems,Number,DisplayName,SymbolLibraries,Name,Count,Application	VBA512	27
+2845	vba	3.6.1.8 Properties	FontBold Property	AddHMIObject,HMIObjects,ActiveDocument	VBA513	6
+2846	vba	3.6.1.8 Properties	FontItalic Property	AddHMIObject,HMIObjects,ActiveDocument	VBA514	6
+2847	vba	3.6.1.8 Properties	FontName Property	AddHMIObject,HMIObjects,ActiveDocument	VBA515	6
+2848	vba	3.6.1.8 Properties	FontSize Property	AddHMIObject,HMIObjects,ActiveDocument	VBA516	6
+2849	vba	3.6.1.8 Properties	FontUnderline Property; ForeColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA517	6
+2850	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA518	6
+2852	vba	3.6.1.8 Properties	ForeFlashColorOn Property	AddHMIObject,HMIObjects,ActiveDocument	VBA519	6
+2853	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA520	6
+2856	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA910	6
+2857	vba	3.6.1.8 Properties	Grid Property; GridColor Property	Grid,Property,Application,ActiveDocument	VBA521	5
+2858	vba	3.6.1.8 Properties	GridHeight Property	GridColor,Grid,Property,Application,ActiveDocument	VBA522	6
+2859	vba	3.6.1.8 Properties	GridWidth Property	GridHeight,Grid,Property,Application,ActiveDocument	VBA523	5
+2860	vba	3.6.1.8 Properties	GroupParent Property	GridWidth,Grid,Property,Application,ActiveDocument	VBA524	6
+2861	vba	3.6.1.8 Properties	GroupedHMIObjects Property	EllipseSegment,CreateGroup,GroupedHMIObjects,Property,Objects,ObjectName,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA526	18
+2862	vba	3.6.1.8 Properties	Height Property; Hide Property	Height,Application,ActiveDocument	VBA527	4
+2863	vba	3.6.1.8 Properties	HiddenInput Property	Hide	VBA802	3
+2864	vba	3.6.1.8 Properties	HMIObjects Property	Circle,Property,AddHMIObject,HMIObjects,ActiveDocument	VBA528,VBA529	12
+2866	vba	3.6.1.8 Properties	Hysteresis Property	AddHMIObject,HMIObjects,ActiveDocument	VBA530,VBA531	12
+2867	vba	3.6.1.8 Properties	HysteresisRange Property; Icon Property	AddHMIObject,HMIObjects,ActiveDocument	VBA532	6
+2868	vba	3.6.1.8 Properties		InsertToolbarItem,ToolbarItems,CustomToolbars,ActiveDocument	VBA533	8
+2870	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA682	7
+2871	vba	3.6.1.8 Properties		Application,AddHMIObject,HMIObjects,ActiveDocument	VBA534	13
+2872	vba	3.6.1.8 Properties		BoxCount,AddHMIObject,HMIObjects,ActiveDocument	VBA535	9
+2874	vba	3.6.1.8 Properties	IsConnectedToProject Property	IsActive,Activate,Views,Application,ActiveDocument	VBA537	5
+2875	vba	3.6.1.8 Properties	IsDynamicable Property		VBA538	8
+2876	vba	3.6.1.8 Properties		IsDynamicable,Value,Property,Name	VBA539	9
+2877	vba	3.6.1.8 Properties	Italic Property	HMIUdoObjects,Width,Item,Properties,HMIObjects,ActiveDocument	VBA909	5
+2878	vba	3.6.1.8 Properties		LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA540	11
+2879	vba	3.6.1.8 Properties	Item Property; ItemBorderBackColor Property	Height,Item,GroupedHMIObjects,HMIObjects,ActiveDocument	VBA541	5
+2880	vba	3.6.1.8 Properties	ItemBorderColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA542	6
+2881	vba	3.6.1.8 Properties	ItemBorderStyle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA543	6
+2882	vba	3.6.1.8 Properties	ItemBorderWidth Property	AddHMIObject,HMIObjects,ActiveDocument	VBA544,VBA545	11
+2883	vba	3.6.1.8 Properties	Key Property	Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA546	9
+2884	vba	3.6.1.8 Properties		MenuItem,Delete	VBA547	9
+2885	vba	3.6.1.8 Properties		Label,Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Count,ActiveDocument	VBA548	12
+2886	vba	3.6.1.8 Properties	LanguageID Property; LanguageName Property	DataLanguages,AvailableDataLanguages,Application	VBA549	11
+2887	vba	3.6.1.8 Properties	LanguageSwitch Property	DataLanguages,AvailableDataLanguages,Application	VBA550	11
+2888	vba	3.6.1.8 Properties	LastChange Property	AddHMIObject,HMIObjects,ActiveDocument	VBA551	6
+2889	vba	3.6.1.8 Properties	yer Property	Application,ActiveDocument	VBA552	5
+2890	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA553	6
+2891	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA554	6
+2892	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA555	6
+2893	vba	3.6.1.8 Properties	LayerDecluttering Property	AddHMIObject,HMIObjects,ActiveDocument	VBA556	6
+2894	vba	3.6.1.8 Properties	Layers Property	Layers,HMIObjects,ActiveDocument	VBA587	9
+2895	vba	3.6.1.8 Properties		Layers,ActiveDocument	VBA588	11
+2896	vba	3.6.1.8 Properties	LDFonts Property	LDFonts,AddHMIObject,HMIObjects,ActiveDocument	VBA589	12
+2897	vba	3.6.1.8 Properties	LDLabelTexts Property	LDLabelTexts,Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA590	12
+2898	vba	3.6.1.8 Properties	LDNames Property	LDLabelTexts,CustomMenus,ActiveDocument	VBA591	9
+2899	vba	3.6.1.8 Properties	LDStatusTexts Property	LDNames,DisplayName,Layers,Count,ActiveDocument	VBA592	14
+2900	vba	3.6.1.8 Properties		LDStatusTexts,Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA593	13
+2901	vba	3.6.1.8 Properties	LDTexts Property	LDStatusTexts,MenuItems,CustomMenus,ActiveDocument	VBA594	15
+2902	vba	3.6.1.8 Properties	LDTooltipTexts Property	LDTexts,HMIObjects,ActiveDocument	VBA595	11
+2903	vba	3.6.1.8 Properties		LDTooltipTexts,InsertToolbarItem,ToolbarItems,CustomToolbars,ActiveDocument	VBA596	11
+2904	vba	3.6.1.8 Properties	Left Property; View Object	LDTooltipTexts,ToolbarItems,CustomToolbars,ActiveDocument	VBA597	9
+2905	vba	3.6.1.8 Properties	LeftComma Property	AddHMIObject,HMIObjects,ActiveDocument	VBA598,VBA599	12
+2906	vba	3.6.1.8 Properties	LightEffect Property; LimitHigh4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA600	6
+2907	vba	3.6.1.8 Properties	LimitHigh5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA601	6
+2908	vba	3.6.1.8 Properties	LimitLow4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA602	6
+2909	vba	3.6.1.8 Properties	LimitLow5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA603	6
+2910	vba	3.6.1.8 Properties	LimitMax Property	AddHMIObject,HMIObjects,ActiveDocument	VBA604	6
+2911	vba	3.6.1.8 Properties	LimitMin Property	AddHMIObject,HMIObjects,ActiveDocument	VBA605	6
+2912	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA606	6
+2913	vba	3.6.1.8 Properties	ListType Property; LockBackColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA607	6
+2914	vba	3.6.1.8 Properties	LockedByCreatorID Property	AddHMIObject,HMIObjects,ActiveDocument	VBA608	6
+2915	vba	3.6.1.8 Properties		LockedByCreatorID,Open,Width,ApplicationDataPath,Save,Close,Documents,Document,Application	VBA810	10
+2916	vba	3.6.1.8 Properties	LockStatus Property	LockedByCreatorID,Open,ApplicationDataPath,Close,Documents,Document,Application	VBA811	16
+2917	vba	3.6.1.8 Properties	LockText Property	AddHMIObject,HMIObjects,ActiveDocument	VBA609	6
+2918	vba	3.6.1.8 Properties	LockTextColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA610	6
+2919	vba	3.6.1.8 Properties	LongStrokesBold Property	AddHMIObject,HMIObjects,ActiveDocument	VBA611,VBA612	12
+2920	vba	3.6.1.8 Properties	LongStrokesOnly Property; LongStrokesSize Property	AddHMIObject,HMIObjects,ActiveDocument	VBA613	6
+2921	vba	3.6.1.8 Properties	LongStrokesTextEach Property	AddHMIObject,HMIObjects,ActiveDocument	VBA614,VBA615	12
+2922	vba	3.6.1.8 Properties	Macro Property	InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA616	13
+2923	vba	3.6.1.8 Properties	Marker Property	AddHMIObject,HMIObjects,ActiveDocument	VBA617	9
+2924	vba	3.6.1.8 Properties	Max Property	AddHMIObject,HMIObjects,ActiveDocument	VBA618	6
+2925	vba	3.6.1.8 Properties	MaximizeButton Property; MaxZoom Property	AddHMIObject,HMIObjects,ActiveDocument	VBA619	6
+2926	vba	3.6.1.8 Properties		Layers,ActiveDocument	VBA620	11
+2927	vba	3.6.1.8 Properties	MCGUBackColorOn Property	AddHMIObject,HMIObjects,ActiveDocument	VBA621	6
+2928	vba	3.6.1.8 Properties	MCGUBackFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA622,VBA623	12
+2929	vba	3.6.1.8 Properties	MCGUTextColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA624	6
+2930	vba	3.6.1.8 Properties	MCGUTextColorOn Property; MCGUTextFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA625	6
+2931	vba	3.6.1.8 Properties	MCKOBackColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA626	6
+2932	vba	3.6.1.8 Properties	MCKOBackColorOn Property	AddHMIObject,HMIObjects,ActiveDocument	VBA627	6
+2933	vba	3.6.1.8 Properties	MCKOBackFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA628,VBA629	12
+2934	vba	3.6.1.8 Properties	MCKOTextColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA630	6
+2935	vba	3.6.1.8 Properties	MCKOTextColorOn Property; MCKOTextFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA631	6
+2936	vba	3.6.1.8 Properties	MCKQBackColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA632	6
+2937	vba	3.6.1.8 Properties	MCKQBackColorOn Property	AddHMIObject,HMIObjects,ActiveDocument	VBA633	6
+2938	vba	3.6.1.8 Properties	MCKQBackFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA634,VBA635	12
+2939	vba	3.6.1.8 Properties	MCKQTextColorOff Property	AddHMIObject,HMIObjects,ActiveDocument	VBA636	6
+2940	vba	3.6.1.8 Properties	MCKQTextColorOn Property; MCKQTextFlash Property	AddHMIObject,HMIObjects,ActiveDocument	VBA637	6
+2941	vba	3.6.1.8 Properties	MCText Property	AddHMIObject,HMIObjects,ActiveDocument	VBA638,VBA639	12
+2942	vba	3.6.1.8 Properties	MenuItems Property	Label,Delete,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,Count,ActiveDocument	VBA640	12
+2943	vba	3.6.1.8 Properties	MenuItemType Property	MenuItemType,MenuItems,CustomMenus,Count,ActiveDocument	VBA641	13
+2945	vba	3.6.1.8 Properties	Min Property	AddHMIObject,HMIObjects,ActiveDocument	VBA642,VBA643	12
+2946	vba	3.6.1.8 Properties	MinZoom Property	Layers,ActiveDocument	VBA644	14
+2947	vba	3.6.1.8 Properties	Modified Property; Moveable Property	Modified,ActiveDocument	VBA645	8
+2948	vba	3.6.1.8 Properties	Name Property	AddHMIObject,HMIObjects,ActiveDocument	VBA646	6
+2949	vba	3.6.1.8 Properties		Layers,ActiveDocument	VBA647	14
+2950	vba	3.6.1.8 Properties		AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA936	10
+2951	vba	3.6.1.8 Properties	NegativeValue Property	FolderItems,Item,SymbolLibraries,Name,CreateDynamic,Radius,Application,AddHMIObject,HMIObjects,ActiveDocument	VBA536,VBA648	13
+2953	vba	3.6.1.8 Properties	NumberLines Property	Layers,ActiveDocument	VBA803	10
+2954	vba	3.6.1.8 Properties	ObjectName Property	AddHMIObject,HMIObjects,ActiveDocument	VBA649	6
+2956	vba	3.6.1.8 Properties		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA650	19
+2957	vba	3.6.1.8 Properties	ObjectSizeDecluttering Property	Layers,ActiveDocument	VBA651	8
+2958	vba	3.6.1.8 Properties	Document Object; OffsetLeft Property	AddHMIObject,HMIObjects,ActiveDocument	VBA652	7
+2959	vba	3.6.1.8 Properties	OnTop Property	AddHMIObject,HMIObjects,ActiveDocument	VBA653	7
+2960	vba	3.6.1.8 Properties	Operation Property	AddHMIObject,HMIObjects,ActiveDocument	VBA654	6
+2961	vba	3.6.1.8 Properties	ationMessage Property	Operation,HMIObject,Count,ObjectName,HMIObjects,ActiveDocument	VBA655	18
+2962	vba	3.6.1.8 Properties	OperationReport Property	AddHMIObject,HMIObjects,ActiveDocument	VBA656	6
+2963	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA657	6
+2964	vba	3.6.1.8 Properties	Orientation Property	AddHMIObject,HMIObjects,ActiveDocument	VBA658	6
+2965	vba	3.6.1.8 Properties	OutputFormat Property	AddHMIObject,HMIObjects,ActiveDocument	VBA659	6
+2966	vba	3.6.1.8 Properties	OutputValue Property	AddHMIObject,HMIObjects,ActiveDocument	VBA660	6
+2968	vba	3.6.1.8 Properties	Parent Property	Parent,Views,Name,ActiveDocument	VBA661	5
+2972	vba	3.6.1.8 Properties	Path Property	Path,ActiveDocument	VBA663	3
+2973	vba	3.6.1.8 Properties	Document Object; Pathname Property	FolderItems,Item,SymbolLibraries,Application	VBA664	5
+2974	vba	3.6.1.8 Properties		PdlProtection,ActiveDocument	VBA854,VBA855	7
+2975	vba	3.6.1.8 Properties	PicDeactTransparent Property	AddHMIObject,HMIObjects,ActiveDocument	VBA665	6
+2976	vba	3.6.1.8 Properties	PicDeactUseTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA666	6
+2977	vba	3.6.1.8 Properties	PicDownReferenced Property	AddHMIObject,HMIObjects,ActiveDocument	VBA667,VBA668	12
+2978	vba	3.6.1.8 Properties	PicDownTransparent Property	AddHMIObject,HMIObjects,ActiveDocument	VBA669	6
+2979	vba	3.6.1.8 Properties	PicDownUseTransColor Property; PicReferenced Property	AddHMIObject,HMIObjects,ActiveDocument	VBA670	6
+2980	vba	3.6.1.8 Properties	PicTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA671	6
+2981	vba	3.6.1.8 Properties	PictureDeactivated Property	AddHMIObject,HMIObjects,ActiveDocument	VBA672	6
+2982	vba	3.6.1.8 Properties	PictureDown Property	AddHMIObject,HMIObjects,ActiveDocument	VBA673	6
+2983	vba	3.6.1.8 Properties	PictureName Property	AddHMIObject,HMIObjects,ActiveDocument	VBA674	6
+2984	vba	3.6.1.8 Properties	PictureUp Property	AddHMIObject,HMIObjects,ActiveDocument	VBA675	7
+2985	vba	3.6.1.8 Properties	PicUpReferenced Property	AddHMIObject,HMIObjects,ActiveDocument	VBA676	6
+2986	vba	3.6.1.8 Properties	PicUpTransparent Property	AddHMIObject,HMIObjects,ActiveDocument	VBA677	6
+2987	vba	3.6.1.8 Properties	PicUpUseTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA678	6
+2988	vba	3.6.1.8 Properties	PicUseTransColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA679	6
+2989	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA680	6
+2990	vba	3.6.1.8 Properties	PointCount Property	Application,AddHMIObject,HMIObjects,ActiveDocument	VBA681	14
+2991	vba	3.6.1.8 Properties	Position Property	Position,CustomMenus,ActiveDocument	VBA683	10
+2992	vba	3.6.1.8 Properties	PositiveValue Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA684	8
+2993	vba	3.6.1.8 Properties	Pressed Property	AddHMIObject,HMIObjects,ActiveDocument	VBA685	6
+2994	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA686	6
+2995	vba	3.6.1.8 Properties	ocess Property	AddHMIObject,HMIObjects,ActiveDocument	VBA687	6
+2997	vba	3.6.1.8 Properties	ProfileName Property; ProgID Property	ProfileName,Application	VBA688	3
+2998	vba	3.6.1.8 Properties	ProjectName Property	ProgID,AddActiveXControl,Left,HMIObjects,ActiveDocument	VBA689	9
+2999	vba	3.6.1.8 Properties	ProjectType Property		VBA690	8
+3000	vba	3.6.1.8 Properties	Properties Property		VBA691	8
+3002	vba	3.6.1.8 Properties		Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA692	15
+3003	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA816	10
+3005	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA817	10
+3006	vba	3.6.1.8 Properties	DynamicDialog Object; Radius Property	AddHMIObject,HMIObjects,ActiveDocument	VBA693	6
+3007	vba	3.6.1.8 Properties	RadiusHeight Property; RadiusWidth Property	AddHMIObject,HMIObjects,ActiveDocument	VBA694	6
+3008	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA695	6
+3009	vba	3.6.1.8 Properties		Ranges,AnimationDynamic,AnimationNodes,Count,HMIObjects,ActiveDocument	VBA931,VBA932	23
+3011	vba	3.6.1.8 Properties	ReferenceRotationTop Property	AddHMIObject,HMIObjects,ActiveDocument	VBA696	6
+3012	vba	3.6.1.8 Properties	Relevant Property	AddHMIObject,HMIObjects,ActiveDocument	VBA697	6
+3013	vba	3.6.1.8 Properties	ResultType Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA698,VBA699	14
+3014	vba	3.6.1.8 Properties	DynamicDialog Object	AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA937	9
+3015	vba	3.6.1.8 Properties	RotationAngle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA700	6
+3016	vba	3.6.1.8 Properties	RoundCornerHeight Property	AddHMIObject,HMIObjects,ActiveDocument	VBA701	6
+3017	vba	3.6.1.8 Properties	RoundCornerWidth Property	AddHMIObject,HMIObjects,ActiveDocument	VBA702	7
+3018	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA703	7
+3019	vba	3.6.1.8 Properties	ScaleColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA704	6
+3020	vba	3.6.1.8 Properties	ScaleTicks Property	AddHMIObject,HMIObjects,ActiveDocument	VBA705	6
+3021	vba	3.6.1.8 Properties	Scaling Property	AddHMIObject,HMIObjects,ActiveDocument	VBA706,VBA707	12
+3023	vba	3.6.1.8 Properties	ScriptType Property	AddHMIObject,HMIObjects,ActiveDocument	VBA708	6
+3024	vba	3.6.1.8 Properties	ScrollBars Property	ScriptType,Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA709	18
+3025	vba	3.6.1.8 Properties	ScrollPositionX Property	AddHMIObject,HMIObjects,ActiveDocument	VBA710	7
+3026	vba	3.6.1.8 Properties	ScrollPositionY Property	AddHMIObject,HMIObjects,ActiveDocument	VBA808	7
+3027	vba	3.6.1.8 Properties	ScrollPosX Property	AddHMIObject,HMIObjects,ActiveDocument	VBA809	7
+3028	vba	3.6.1.8 Properties	ScrollPosY Property	ScrollPosX,ScrollPosY,Activate,Views,ActiveDocument		14
+3029	vba	3.6.1.8 Properties	SelBGColor Property	AddHMIObject,HMIObjects,ActiveDocument		6
+3030	vba	3.6.1.8 Properties	Selected Property; HMIObject Object	Objects,AddHMIObject,HMIObjects,ActiveDocument	VBA714	12
+3031	vba	3.6.1.8 Properties	Selection Property	SelectAll,Selection,ActiveDocument	VBA715	3
+3032	vba	3.6.1.8 Properties	SelTextColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA716	6
+3033	vba	3.6.1.8 Properties	ServerName Property; ServerPrefix Property	ServerName,AddActiveXControl,Properties,HMIObjects,ActiveDocument	VBA717	7
+3034	vba	3.6.1.8 Properties	ShortCut Property	AddHMIObject,HMIObjects,ActiveDocument	VBA718	7
+3036	vba	3.6.1.8 Properties		ShortCut,SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA719	13
+3038	vba	3.6.1.8 Properties		LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA721	11
+3039	vba	3.6.1.8 Properties	Sizeable Property	AddHMIObject,HMIObjects,ActiveDocument	VBA722	6
+3040	vba	3.6.1.8 Properties	SmallChange Property; oGrid Property	AddHMIObject,HMIObjects,ActiveDocument	VBA723	6
+3041	vba	3.6.1.8 Properties	Document Object; SourceLink Property	SnapToGrid,ActiveDocument	VBA724	3
+3042	vba	3.6.1.8 Properties		DirectConnection,AddHMIObject,HMIObjects,ActiveDocument	VBA725	19
+3044	vba	3.6.1.8 Properties		SourceCode,Compiled,Actions,AddAction,Events,AddHMIObject,HMIObjects,ActiveDocument	VBA726	21
+3045	vba	3.6.1.8 Properties	StartAngle Property; StatusText Property	PieSegment,AddHMIObject,HMIObjects,ActiveDocument	VBA727	6
+3046	vba	3.6.1.8 Properties		SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA728	14
+3047	vba	3.6.1.8 Properties	SubMenu Property	SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA730	12
+3048	vba	3.6.1.8 Properties	SymbolLibraries Property; TabOrderAlpha Property	SymbolLibraries,Name,Application	VBA731	8
+3049	vba	3.6.1.8 Properties	Document Object; TabOrderAllHMIObjects Property	TabOrderAllHMIObjects,Property,AddHMIObject,HMIObjects,ActiveDocument	VBA734	11
+3050	vba	3.6.1.8 Properties	TabOrderKeyboard Property	ActiveDocument	VBA733	5
+3051	vba	3.6.1.8 Properties	TabOrderMouse Property	TabOrderAllHMIObjects,Property,ActiveDocument	VBA735	6
+3052	vba	3.6.1.8 Properties	TabOrderOtherAction Property	TabOrderAllHMIObjects,Property,ActiveDocument	VBA736	6
+3053	vba	3.6.1.8 Properties	TabOrderSwitch Property	TabOrderAllHMIObjects,Property,ActiveDocument	VBA737	6
+3054	vba	3.6.1.8 Properties	HMIObject Object; Tag Property	AddHMIObject,HMIObjects,ActiveDocument	VBA732	10
+3055	vba	3.6.1.8 Properties		SubMenu,InsertSeparator,InsertMenuItem,InsertMenu,MenuItems,CustomMenus,ActiveDocument	VBA738	14
+3056	vba	3.6.1.8 Properties		AnimationDynamic,AnimationNodes,HMIObjects,ActiveDocument	VBA938	9
+3058	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA739	7
+3061	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA740	6
+3062	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA911	4
+3063	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA912	4
+3065	vba	3.6.1.8 Properties	Toggle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA741	6
+3066	vba	3.6.1.8 Properties	ToleranceHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA742	6
+3067	vba	3.6.1.8 Properties	ToleranceLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA743	6
+3068	vba	3.6.1.8 Properties	ToolbarItems Property	InsertToolbarItem,ToolbarItems,InsertSeparator,CustomToolbars,ActiveDocument	VBA744	8
+3069	vba	3.6.1.8 Properties	ToolTipText Property	ToolbarItemType,ToolbarItems,CustomToolbars,AddHMIObject,HMIObjects,ActiveDocument	VBA353,VBA745	11
+3070	vba	3.6.1.8 Properties	Top Property	ToolTipText,BackColor,Circle,Text,Document,BorderColor,ObjectName,AddHMIObject,HMIObjects,ActiveDocument	VBA823	12
+3071	vba	3.6.1.8 Properties	TopConnectedObjectName Property	AddHMIObject,HMIObjects,ActiveDocument	VBA746	6
+3073	vba	3.6.1.8 Properties	Trend Property	Transparency,Circle,AddHMIObject,HMIObjects,ActiveDocument	VBA849,VBA747	11
+3074	vba	3.6.1.8 Properties	TrendColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA748	6
+3075	vba	3.6.1.8 Properties	Trigger Property; Type Property	CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA749	8
+3076	vba	3.6.1.8 Properties	TypeAlarmHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA750	7
+3077	vba	3.6.1.8 Properties	TypeAlarmLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA751	6
+3078	vba	3.6.1.8 Properties	TypeLimitHigh4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA752	6
+3079	vba	3.6.1.8 Properties	TypeLimitHigh5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA753	6
+3080	vba	3.6.1.8 Properties	TypeLimitLow4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA754	6
+3081	vba	3.6.1.8 Properties	TypeLimitLow5 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA755	6
+3082	vba	3.6.1.8 Properties	TypeToleranceHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA756	6
+3083	vba	3.6.1.8 Properties	TypeToleranceLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA757	6
+3084	vba	3.6.1.8 Properties	TypeWarningHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA758	6
+3085	vba	3.6.1.8 Properties	TypeWarningLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA759	6
+3086	vba	3.6.1.8 Properties	Underlined Property	AddHMIObject,HMIObjects,ActiveDocument	VBA760	6
+3087	vba	3.6.1.8 Properties		LDFonts,Text,AddHMIObject,HMIObjects,ActiveDocument	VBA761	11
+3088	vba	3.6.1.8 Properties	UnselBGColor Property; UnselTextColor Property	AddHMIObject,HMIObjects,ActiveDocument	VBA762	6
+3089	vba	3.6.1.8 Properties	UpdateCycle Property	AddHMIObject,HMIObjects,ActiveDocument	VBA763	6
+3090	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA764	7
+3091	vba	3.6.1.8 Properties		Height,CreateDynamic,AddHMIObject,HMIObjects,ActiveDocument	VBA856	9
+3093	vba	3.6.1.8 Properties	alue1 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA765	6
+3094	vba	3.6.1.8 Properties	UserValue3 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA766	6
+3095	vba	3.6.1.8 Properties	UserValue4 Property	AddHMIObject,HMIObjects,ActiveDocument	VBA767	6
+3096	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA768	6
+3097	vba	3.6.1.8 Properties	Value Property	AddActiveXControl,Left,HMIObjects,ActiveDocument	VBA769	6
+3099	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3101	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA771	10
+3103	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA818	10
+3106	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3109	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3112	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3115	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3118	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3121	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3124	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3127	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3130	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3133	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA772	10
+3135	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA773	10
+3137	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA774	10
+3139	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3142	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA775	10
+3144	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3147	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA776	10
+3149	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA777	10
+3151	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA778	10
+3153	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA779	10
+3155	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA780	10
+3157	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA781	10
+3159	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA782	10
+3161	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA783	10
+3163	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3166	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3169	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3172	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3175	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3178	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3181	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3184	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3187	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3190	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3193	vba	3.6.1.8 Properties		QualityCodeStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA770	10
+3196	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA785	10
+3197	vba	3.6.1.8 Properties	VariableStateType Property; VariableStateValues Property	VariableStateType,Width,Properties,Delete,CreateDynamic,ActiveDocument	VBA819	7
+3198	vba	3.6.1.8 Properties		VariableStateValues,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA786	10
+3199	vba	3.6.1.8 Properties	VariableTriggers Property; VarName Property	Trigger,VariableTriggers,CreateDynamic,Radius,AddHMIObject,HMIObjects,ActiveDocument	VBA787	10
+3200	vba	3.6.1.8 Properties	VBAVersion Property; Application Object	VarName,VBAVersion,Dynamic,Trigger,VariableTriggers,Item,Radius,Application,HMIObjects,ActiveDocument	VBA788,VBA789	12
+3201	vba	3.6.1.8 Properties	VBE Property; Version Property; Views Property	Version,Application	VBA791	3
+3202	vba	3.6.1.8 Properties	Visible Property	Visible,Activate,Views,AddHMIObject,HMIObjects,ActiveDocument	VBA792,VBA793	10
+3203	vba	3.6.1.8 Properties	WarningHigh Property	AddHMIObject,HMIObjects,ActiveDocument	VBA794	6
+3204	vba	3.6.1.8 Properties	WarningLow Property	AddHMIObject,HMIObjects,ActiveDocument	VBA795	6
+3206	vba	3.6.1.8 Properties	HMIObject Object	SameWidth,Objects,Selection,AddHMIObject,HMIObjects,ActiveDocument	VBA796	16
+3208	vba	3.6.1.8 Properties		AddHMIObject,HMIObjects,ActiveDocument	VBA797	6
+3210	vba	3.6.1.8 Properties	WindowState Property	WindowState,Application	VBA798	6
+3211	vba	3.6.1.8 Properties	ZeroPoint Property; ZeroPointValue Property	AddHMIObject,HMIObjects,ActiveDocument	VBA799	6
+3212	vba	3.6.1.8 Properties	Zoom Property	Zoom,Views,AddHMIObject,HMIObjects,ActiveDocument	VBA800,VBA801	11
+3215	vba	3.6.2.2 VBA in Tag Management		Number		5
+3219	vba	3.6.2.2 VBA in Tag Management				5
+3221	vba	3.6.2.2 VBA in Tag Management				10
+3223	vba	3.6.2.2 VBA in Tag Management				12
+3226	vba	3.6.2.2 VBA in Tag Management				8
+3227	vba	3.6.2.2 VBA in Tag Management				7
+3228	vba	3.6.2.2 VBA in Tag Management				8
+3230	vba	3.6.2.2 VBA in Tag Management				7
+3242	vba	3.6.2.3 VBA im Tag Logging				10
+3244	vba	3.6.2.3 VBA im Tag Logging				11
+3246	vba	3.6.2.3 VBA im Tag Logging				12
+3248	vba	3.6.2.3 VBA im Tag Logging				13
+3252	vba	3.6.2.3 VBA im Tag Logging				8
+3259	vba	3.6.2.3 VBA im Tag Logging				9
+3262	vba	3.6.2.3 VBA im Tag Logging				7
+3264	vba	3.6.2.3 VBA im Tag Logging				8
+3266	vba	3.6.2.3 VBA im Tag Logging				8
+3268	vba	3.6.2.3 VBA im Tag Logging				9
+3270	vba	3.6.2.3 VBA im Tag Logging				7
+3272	vba	3.6.2.3 VBA im Tag Logging				8
+3276	vba	3.6.2.4 VBA in the Text Library				6
+3278	vba	3.6.2.4 VBA in the Text Library				10
+3280	vba	3.6.2.4 VBA in the Text Library		Number,Text		19
+3282	vba	3.6.2.4 VBA in the Text Library				10
+3284	vba	3.6.2.4 VBA in the Text Library		Text		9
+3286	vba	3.6.2.4 VBA in the Text Library		Number,Text		19
+3288	vba	3.6.2.4 VBA in the Text Library				8
+3290	vba	3.6.2.4 VBA in the Text Library		Number,Text		20
+3294	vba	3.6.2.5 VBA in Alarm Logging				8
+3296	vba	3.6.2.5 VBA in Alarm Logging				10
+3298	vba	3.6.2.5 VBA in Alarm Logging				13
+3302	vba	3.6.2.5 VBA in Alarm Logging				14
+3303	vba	3.6.2.5 VBA in Alarm Logging				7
+3305	vba	3.6.2.5 VBA in Alarm Logging				8
+3307	vba	3.6.2.5 VBA in Alarm Logging				7

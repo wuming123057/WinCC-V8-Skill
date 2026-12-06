@@ -1,0 +1,138 @@
+{
+    "SchemaVersion":  2,
+    "Status":  "Succeeded",
+    "Validation":  "ApprovedPreflightAndReadback",
+    "PictureMode":  "active",
+    "PictureName":  "NewPdl31.PDL",
+    "TargetConfirmation":  "Operator",
+    "Connected":  true,
+    "NewPictureCreated":  false,
+    "Saved":  false,
+    "NeedsReview":  true,
+    "OperationCount":  2,
+    "Succeeded":  2,
+    "Failed":  0,
+    "NotRun":  0,
+    "Results":  [
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_vbs",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "VBS",
+                        "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test verified\" \u0026 vbCrLf",
+                        "ExpectedReadbackSourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test verified\" \u0026 vbCrLf\n",
+                        "ActualSourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test verified\" \u0026 vbCrLf\n",
+                        "ActualLanguage":  "VBS",
+                        "ActualScriptType":  0,
+                        "Prototype":  "Sub OnClick(ByVal Item)",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "replaceSingle",
+                        "ExpectedSourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test verified\" \u0026 vbCrLf\n\n",
+                        "Status":  "Succeeded",
+                        "Change":  "Replace",
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  true,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  true,
+                        "ReadbackVerified":  true,
+                        "Compiled":  true,
+                        "Error":  null
+                    },
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_c",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "C",
+                        "SourceCode":  "printf(\"WinCC skill live C test verified\\r\\n\");",
+                        "ExpectedReadbackSourceCode":  "\nprintf(\"WinCC skill live C test verified\\r\\n\");\n",
+                        "ActualSourceCode":  "\nprintf(\"WinCC skill live C test verified\\r\\n\");\n",
+                        "ActualLanguage":  "C",
+                        "ActualScriptType":  1,
+                        "Prototype":  "void OnClick(char* lpszPictureName, char* lpszObjectName, char* lpszPropertyName)",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "replaceSingle",
+                        "ExpectedSourceCode":  "\nprintf(\"WinCC skill live C test\\r\\n\");\n\n",
+                        "Status":  "Succeeded",
+                        "Change":  "Replace",
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  true,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  true,
+                        "ReadbackVerified":  true,
+                        "Compiled":  true,
+                        "Error":  null
+                    }
+                ],
+    "Error":  null,
+    "ManifestHash":  "1e80e91245236a60ae1b578c1614252480e39af407833cee9a32b4c178afefcb",
+    "SnapshotHash":  "97cd24f5d6925dd3f2e76e852d051cd0c5d2a5c9794b9b1cecbde5c38c2e1546",
+    "ResolvedCreationTypes":  {
+                                  "hmiActionCreationTypeVBScript":  1,
+                                  "hmiActionCreationTypeCScript":  0
+                              },
+    "Preflight":  [
+                      {
+                          "Name":  "skill_live_rect_vbs",
+                          "Status":  "Ready",
+                          "Change":  "Replace",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_vbs",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+                                                           {
+                                                               "Kind":  "Script",
+                                                               "Language":  "VBS",
+                                                               "ScriptType":  0,
+                                                               "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test verified\" \u0026 vbCrLf\n\n",
+                                                               "Prototype":  "Sub OnClick(ByVal Item)",
+                                                               "Compiled":  true
+                                                           }
+                                                       ]
+                                       },
+                          "Error":  null
+                      },
+                      {
+                          "Name":  "skill_live_rect_c",
+                          "Status":  "Ready",
+                          "Change":  "Replace",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_c",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+                                                           {
+                                                               "Kind":  "Script",
+                                                               "Language":  "C",
+                                                               "ScriptType":  1,
+                                                               "SourceCode":  "\nprintf(\"WinCC skill live C test\\r\\n\");\n\n",
+                                                               "Prototype":  "void OnClick(char* lpszPictureName, char* lpszObjectName, char* lpszPropertyName)",
+                                                               "Compiled":  true
+                                                           }
+                                                       ]
+                                       },
+                          "Error":  null
+                      }
+                  ],
+    "MutationAttempted":  true,
+    "RuntimeVerified":  false,
+    "TagDependenciesVerification":  "NoneDeclared"
+}

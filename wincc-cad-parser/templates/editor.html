@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>WinCC CAD Layout Reviewer & Editor</title>
+<style>
+  :root {
+    --bg-dark: #1e1e1e;
+    --panel-bg: #252526;
+    --panel-border: #3c3c3c;
+    --text-primary: #d4d4d4;
+    --text-muted: #858585;
+    --accent: #007acc;
+    --accent-hover: #1f8ad2;
+    --success: #4ec9b0;
+    --warning: #ce9178;
+    --siemens-green: #009999;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  body { background-color: var(--bg-dark); color: var(--text-primary); height: 100vh; overflow: hidden; display: flex; flex-direction: column; }
+  header {
+    background-color: #333333;
+    border-bottom: 1px solid var(--panel-border);
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 14px;
+  }
+  .header-title { font-weight: 600; display: flex; align-items: center; gap: 8px; color: #ffffff; }
+  .header-badge { background-color: var(--siemens-green); color: white; padding: 2px 6px; border-radius: 3px; font-size: 11px; }
+  .header-actions { display: flex; gap: 8px; align-items: center; }
+  button {
+    background-color: var(--accent);
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 3px;
+    cursor: pointer;
+    font-size: 13px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    transition: background-color 0.15s;
+  }
+  button:hover { background-color: var(--accent-hover); }
+  button.secondary { background-color: #3e3e42; }
+  button.secondary:hover { background-color: #4e4e52; }
+  button.success { background-color: #2ea44f; font-weight: 600; }
+  button.success:hover { background-color: #2c974b; }
+  .main-container { flex: 1; display: flex; position: relative; overflow: hidden; }
+  #canvas-container { flex: 1; position: relative; background: radial-gradient(#2b2b2b 10%, #1a1a1a 10%); background-size: 20px 20px; overflow: hidden; cursor: crosshair; }
+  canvas { display: block; width: 100%; height: 100%; }
+  aside {
+    width: 320px;
+    background-color: var(--panel-bg);
+    border-left: 1px solid var(--panel-border);
+    display: flex;
+    flex-direction: column;
+    padding: 16px;
+    gap: 16px;
+    overflow-y: auto;
+  }
+  .panel-section { border: 1px solid var(--panel-border); border-radius: 4px; padding: 12px; background-color: #1f1f1f; }
+  .panel-title { font-size: 12px; font-weight: 600; text-transform: uppercase; color: var(--text-muted); margin-bottom: 10px; display: flex; justify-content: space-between; }
+  .form-group { margin-bottom: 10px; }
+  .form-group:last-child { margin-bottom: 0; }
+  label { display: block; font-size: 11px; color: var(--text-muted); margin-bottom: 4px; }
+  input, select {
+    width: 100%;
+    background-color: #3c3c3c;
+    border: 1px solid #555555;
+    color: #ffffff;
+    padding: 6px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+  }
+  input:focus, select:focus { outline: 1px solid var(--accent); }
+  .coord-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .status-bar {
+    background-color: #007acc;
+    color: white;
+    font-size: 11px;
+    padding: 4px 12px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .info-callout { background-color: #2d2d30; border-left: 3px solid var(--siemens-green); padding: 8px 10px; font-size: 12px; line-height: 1.4; color: #cccccc; }
+  .legend { display: flex; flex-wrap: wrap; gap: 8px; font-size: 11px; margin-top: 6px; }
+  .legend-item { display: flex; align-items: center; gap: 4px; }
+  .legend-color { width: 10px; height: 10px; border-radius: 2px; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="header-title">
+    <span>WinCC CAD Layout Reviewer</span>
+    <span class="header-badge">WinCC V8 Ready</span>
+  </div>
+  <div class="header-actions">
+    <input type="file" id="file-input" accept=".json" style="display: none;">
+    <button class="secondary" onclick="document.getElementById('file-input').click()">📂 打开 draft_layout.json</button>
+    <button class="secondary" onclick="resetView()">🎯 重置视角</button>
+    <button class="success" onclick="exportConfirmedLayout()">💾 导出 confirmed_layout.json</button>
+  </div>
+</header>
+
+<div class="main-container">
+  <div id="canvas-container">
+    <canvas id="layout-canvas"></canvas>
+  </div>
+
+  <aside>
+    <div class="info-callout">
+      <strong>提示：</strong> 请确认设备大体位置与位号。细小偏差无需逐一修改，确认无误后点击顶部<strong>“导出 confirmed_layout.json”</strong>，并回复 AI <strong>“继续生成”</strong>。
+    </div>
+
+    <div class="panel-section">
+      <div class="panel-title">工程视图与图例</div>
+      <div class="form-group">
+        <label>画布目标分辨率</label>
+        <select id="canvas-res" onchange="updateResolution()">
+          <option value="1920x1080" selected>1920 × 1080 (Full HD)</option>
+          <option value="2560x1440">2560 × 1440 (2K QHD)</option>
+          <option value="3840x2160">3840 × 2160 (4K UHD)</option>
+          <option value="1280x1024">1280 × 1024 (Classic SXGA)</option>
+        </select>
+      </div>
+      <div class="legend">
+        <div class="legend-item"><div class="legend-color" style="background:#00bcd4"></div>泵 (Pump)</div>
+        <div class="legend-item"><div class="legend-color" style="background:#ff9800"></div>阀门 (Valve)</div>
+        <div class="legend-item"><div class="legend-color" style="background:#4caf50"></div>电机 (Motor)</div>
+        <div class="legend-item"><div class="legend-color" style="background:#9c27b0"></div>储罐 (Tank)</div>
+        <div class="legend-item"><div class="legend-color" style="background:#9e9e9e"></div>文本/通用</div>
+      </div>
+    </div>
+
+    <div class="panel-section" id="inspector-panel">
+      <div class="panel-title">
+        <span>选定设备属性</span>
+        <span id="selected-id" style="color: var(--accent); font-family: monospace;">无选中</span>
+      </div>
+      <div class="form-group">
+        <label>设备位号 / Tag</label>
+        <input type="text" id="prop-tag" oninput="updateSelectedProp('tag', this.value)">
+      </div>
+      <div class="form-group">
+        <label>CAD 原块名 / Name</label>
+        <input type="text" id="prop-name" readonly style="opacity: 0.7;">
+      </div>
+      <div class="form-group">
+        <label>设备映射类型 / WinCC Type</label>
+        <select id="prop-type" onchange="updateSelectedProp('type', this.value)">
+          <option value="Pump">泵 (Pump / @Motor_Typ1)</option>
+          <option value="Valve">调节/切断阀 (Valve / @Valve_Typ1)</option>
+          <option value="Motor">电动机 (Motor / @Motor_Typ1)</option>
+          <option value="Tank">储罐/容器 (Tank / HMICylinder)</option>
+          <option value="Sensor">传感器/变送器 (Sensor)</option>
+          <option value="Generic">通用矩形/图形 (Generic)</option>
+        </select>
+      </div>
+      <div class="form-group coord-grid">
+        <div>
+          <label>CAD X 坐标</label>
+          <input type="number" id="prop-x" oninput="updateSelectedCoord('x', parseFloat(this.value))">
+        </div>
+        <div>
+          <label>CAD Y 坐标</label>
+          <input type="number" id="prop-y" oninput="updateSelectedCoord('y', parseFloat(this.value))">
+        </div>
+      </div>
+      <div class="form-group coord-grid" style="margin-top: 6px;">
+        <div>
+          <label>WinCC Left (px)</label>
+          <input type="text" id="prop-wincc-x" readonly style="opacity: 0.7;">
+        </div>
+        <div>
+          <label>WinCC Top (px)</label>
+          <input type="text" id="prop-wincc-y" readonly style="opacity: 0.7;">
+        </div>
+      </div>
+    </div>
+
+    <div class="panel-section">
+      <div class="panel-title">统计信息</div>
+      <div style="font-size: 11px; line-height: 1.8; color: #aaaaaa;">
+        <div>设备块总数: <span id="stat-blocks" style="color:#ffffff; font-weight:600;">0</span></div>
+        <div>位号文本数: <span id="stat-texts" style="color:#ffffff; font-weight:600;">0</span></div>
+        <div>CAD 边界范围: <span id="stat-bounds" style="color:#ffffff; font-family:monospace;">-</span></div>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<div class="status-bar">
+  <div id="status-left">就绪 (滚轮缩放，按住左键拖拽平移，单击选中设备)</div>
+  <div id="status-coords">X: 0.00, Y: 0.00</div>
+</div>
+
+<script>
+// Default fallback mock data if nothing is bound
+let layoutData = window.INITIAL_LAYOUT_DATA || {
+  source_file: "sample.dxf",
+  bounds: { min_x: 0, min_y: 0, max_x: 1000, max_y: 800, width: 1000, height: 800 },
+  blocks: [
+    { id: "blk_1", name: "PUMP_CENTRIFUGAL", type: "Pump", x: 250, y: 350, rotation: 0, tag: "P_101A" },
+    { id: "blk_2", name: "PUMP_CENTRIFUGAL", type: "Pump", x: 450, y: 350, rotation: 0, tag: "P_101B" },
+    { id: "blk_3", name: "VALVE_CONTROL", type: "Valve", x: 350, y: 550, rotation: 0, tag: "FCV_101" },
+    { id: "blk_4", name: "TANK_STORAGE", type: "Tank", x: 750, y: 400, rotation: 0, tag: "TK_01" }
+  ],
+  texts: [
+    { id: "txt_1", text: "FEED WATER SYSTEM", x: 150, y: 700 }
+  ]
+};
+
+const canvas = document.getElementById('layout-canvas');
+const ctx = canvas.getContext('2d');
+const container = document.getElementById('canvas-container');
+
+let targetWidth = 1920;
+let targetHeight = 1080;
+let zoom = 1.0;
+let panX = 60;
+let panY = 60;
+let isDragging = false;
+let startDragX = 0;
+let startDragY = 0;
+let selectedItem = null;
+let isMovingItem = false;
+
+function resizeCanvas() {
+  canvas.width = container.clientWidth;
+  canvas.height = container.clientHeight;
+  render();
+}
+window.addEventListener('resize', resizeCanvas);
+
+function updateResolution() {
+  const parts = document.getElementById('canvas-res').value.split('x');
+  targetWidth = parseInt(parts[0]);
+  targetHeight = parseInt(parts[1]);
+  render();
+  updateInspector();
+}
+
+function resetView() {
+  if (!layoutData.bounds) return;
+  const b = layoutData.bounds;
+  const padding = 80;
+  const scaleX = (canvas.width - padding * 2) / (b.width || 1000);
+  const scaleY = (canvas.height - padding * 2) / (b.height || 800);
+  zoom = Math.min(scaleX, scaleY, 2.0);
+  panX = padding - b.min_x * zoom;
+  panY = canvas.height - padding + b.min_y * zoom; // Y up in CAD, down in Canvas
+  render();
+}
+
+function cadToScreen(x, y) {
+  return {
+    x: panX + x * zoom,
+    y: panY - y * zoom
+  };
+}
+
+function screenToCad(sx, sy) {
+  return {
+    x: (sx - panX) / zoom,
+    y: (panY - sy) / zoom
+  };
+}
+
+function cadToWinCC(x, y) {
+  const b = layoutData.bounds;
+  const margin = 80;
+  const usableW = targetWidth - margin * 2;
+  const usableH = targetHeight - margin * 2;
+  const sx = usableW / (b.width || 1);
+  const sy = usableH / (b.height || 1);
+  const scale = Math.min(sx, sy);
+  const wx = Math.round(margin + (x - b.min_x) * scale);
+  const wy = Math.round(margin + (b.max_y - y) * scale); // Invert Y
+  return { x: wx, y: wy };
+}
+
+function getColorForType(type) {
+  switch((type || '').toLowerCase()) {
+    case 'pump': return '#00bcd4';
+    case 'valve': return '#ff9800';
+    case 'motor': return '#4caf50';
+    case 'tank': return '#9c27b0';
+    case 'sensor': return '#e91e63';
+    default: return '#007acc';
+  }
+}
+
+function render() {
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+  // Draw CAD Bounding outline
+  if (layoutData.bounds) {
+    const b = layoutData.bounds;
+    const p1 = cadToScreen(b.min_x, b.max_y);
+    const p2 = cadToScreen(b.max_x, b.min_y);
+    ctx.strokeStyle = '#3a3a3a';
+    ctx.lineWidth = 1;
+    ctx.setLineDash([4, 4]);
+    ctx.strokeRect(p1.x, p1.y, p2.x - p1.x, p2.y - p1.y);
+    ctx.setLineDash([]);
+  }
+
+  // Draw Texts
+  if (layoutData.texts) {
+    ctx.fillStyle = '#858585';
+    ctx.font = '12px monospace';
+    layoutData.texts.forEach(t => {
+      const pos = cadToScreen(t.x, t.y);
+      ctx.fillText(t.text, pos.x, pos.y);
+    });
+  }
+
+  // Draw Blocks / Equipment
+  if (layoutData.blocks) {
+    layoutData.blocks.forEach(b => {
+      const pos = cadToScreen(b.x, b.y);
+      const isSelected = selectedItem && selectedItem.id === b.id;
+      const col = getColorForType(b.type);
+      const r = 18;
+
+      ctx.save();
+      ctx.translate(pos.x, pos.y);
+
+      // Shadow / highlight if selected
+      if (isSelected) {
+        ctx.strokeStyle = '#ffffff';
+        ctx.lineWidth = 3;
+        ctx.strokeRect(-r - 4, -r - 4, (r + 4) * 2, (r + 4) * 2);
+      }
+
+      // Draw Shape based on Type
+      ctx.fillStyle = col;
+      ctx.strokeStyle = '#222222';
+      ctx.lineWidth = 2;
+
+      const t = (b.type || '').toLowerCase();
+      if (t === 'pump') {
+        ctx.beginPath();
+        ctx.arc(0, 0, r, 0, Math.PI * 2);
+        ctx.fill();
+        ctx.stroke();
+        // Inner triangle
+        ctx.fillStyle = '#ffffff';
+        ctx.beginPath();
+        ctx.moveTo(r * 0.8, 0);
+        ctx.lineTo(-r * 0.5, -r * 0.7);
+        ctx.lineTo(-r * 0.5, r * 0.7);
+        ctx.closePath();
+        ctx.fill();
+      } else if (t === 'valve') {
+        ctx.beginPath();
+        ctx.moveTo(-r, -r * 0.8);
+        ctx.lineTo(r, r * 0.8);
+        ctx.lineTo(r, -r * 0.8);
+        ctx.lineTo(-r, r * 0.8);
+        ctx.closePath();
+        ctx.fill();
+        ctx.stroke();
+      } else if (t === 'tank') {
+        ctx.beginPath();
+        ctx.roundRect(-r * 0.8, -r * 1.2, r * 1.6, r * 2.4, 6);
+        ctx.fill();
+        ctx.stroke();
+      } else {
+        ctx.fillRect(-r, -r, r * 2, r * 2);
+        ctx.strokeRect(-r, -r, r * 2, r * 2);
+      }
+
+      // Label
+      const tagText = b.tag || b.name || b.id;
+      ctx.fillStyle = '#ffffff';
+      ctx.font = '11px sans-serif';
+      ctx.textAlign = 'center';
+      ctx.fillText(tagText, 0, r + 14);
+
+      ctx.restore();
+    });
+  }
+}
+
+// Interactive Events
+canvas.addEventListener('mousedown', e => {
+  const rect = canvas.getBoundingClientRect();
+  const mouseX = e.clientX - rect.left;
+  const mouseY = e.clientY - rect.top;
+
+  // Check object click hit
+  let clicked = null;
+  if (layoutData.blocks) {
+    for (let b of layoutData.blocks) {
+      const pos = cadToScreen(b.x, b.y);
+      const dist = Math.hypot(pos.x - mouseX, pos.y - mouseY);
+      if (dist <= 24) {
+        clicked = b;
+        break;
+      }
+    }
+  }
+
+  if (clicked) {
+    selectedItem = clicked;
+    isMovingItem = true;
+    updateInspector();
+  } else {
+    isDragging = true;
+    startDragX = mouseX - panX;
+    startDragY = mouseY - panY;
+  }
+  render();
+});
+
+window.addEventListener('mousemove', e => {
+  const rect = canvas.getBoundingClientRect();
+  const mouseX = e.clientX - rect.left;
+  const mouseY = e.clientY - rect.top;
+
+  const cadPos = screenToCad(mouseX, mouseY);
+  document.getElementById('status-coords').innerText = `CAD X: ${cadPos.x.toFixed(2)}, Y: ${cadPos.y.toFixed(2)}`;
+
+  if (isMovingItem && selectedItem) {
+    selectedItem.x = Math.round(cadPos.x * 10) / 10;
+    selectedItem.y = Math.round(cadPos.y * 10) / 10;
+    updateInspector();
+    render();
+  } else if (isDragging) {
+    panX = mouseX - startDragX;
+    panY = mouseY - startDragY;
+    render();
+  }
+});
+
+window.addEventListener('mouseup', () => {
+  isDragging = false;
+  isMovingItem = false;
+});
+
+canvas.addEventListener('wheel', e => {
+  e.preventDefault();
+  const rect = canvas.getBoundingClientRect();
+  const mouseX = e.clientX - rect.left;
+  const mouseY = e.clientY - rect.top;
+
+  const zoomFactor = e.deltaY < 0 ? 1.15 : 0.85;
+  const newZoom = Math.max(0.05, Math.min(20.0, zoom * zoomFactor));
+
+  // Zoom centered on cursor
+  panX = mouseX - (mouseX - panX) * (newZoom / zoom);
+  panY = mouseY - (mouseY - panY) * (newZoom / zoom);
+  zoom = newZoom;
+  render();
+}, { passive: false });
+
+function updateInspector() {
+  if (!selectedItem) {
+    document.getElementById('selected-id').innerText = '无选中';
+    document.getElementById('prop-tag').value = '';
+    document.getElementById('prop-name').value = '';
+    document.getElementById('prop-type').value = 'Generic';
+    document.getElementById('prop-x').value = '';
+    document.getElementById('prop-y').value = '';
+    document.getElementById('prop-wincc-x').value = '';
+    document.getElementById('prop-wincc-y').value = '';
+    return;
+  }
+  document.getElementById('selected-id').innerText = selectedItem.id;
+  document.getElementById('prop-tag').value = selectedItem.tag || '';
+  document.getElementById('prop-name').value = selectedItem.name || '';
+  document.getElementById('prop-type').value = selectedItem.type || 'Generic';
+  document.getElementById('prop-x').value = selectedItem.x;
+  document.getElementById('prop-y').value = selectedItem.y;
+
+  const winccPos = cadToWinCC(selectedItem.x, selectedItem.y);
+  document.getElementById('prop-wincc-x').value = winccPos.x;
+  document.getElementById('prop-wincc-y').value = winccPos.y;
+}
+
+function updateSelectedProp(prop, val) {
+  if (selectedItem) {
+    selectedItem[prop] = val;
+    render();
+  }
+}
+
+function updateSelectedCoord(axis, val) {
+  if (selectedItem && !isNaN(val)) {
+    selectedItem[axis] = val;
+    render();
+    updateInspector();
+  }
+}
+
+function updateStats() {
+  document.getElementById('stat-blocks').innerText = (layoutData.blocks || []).length;
+  document.getElementById('stat-texts').innerText = (layoutData.texts || []).length;
+  if (layoutData.bounds) {
+    const b = layoutData.bounds;
+    document.getElementById('stat-bounds').innerText = `[${Math.round(b.min_x)},${Math.round(b.min_y)}] - [${Math.round(b.max_x)},${Math.round(b.max_y)}]`;
+  }
+}
+
+// Load JSON File
+document.getElementById('file-input').addEventListener('change', e => {
+  const file = e.target.files[0];
+  if (!file) return;
+  const reader = new FileReader();
+  reader.onload = evt => {
+    try {
+      layoutData = JSON.parse(evt.target.result);
+      updateStats();
+      resetView();
+      selectedItem = null;
+      updateInspector();
+      alert('已成功加载布局文件: ' + file.name);
+    } catch(err) {
+      alert('JSON 解析失败: ' + err.message);
+    }
+  };
+  reader.readAsText(file);
+});
+
+// Export confirmed_layout.json
+function exportConfirmedLayout() {
+  const confirmed = {
+    schema_version: 1,
+    source_file: layoutData.source_file || "drawing.dxf",
+    target_canvas: {
+      width: targetWidth,
+      height: targetHeight
+    },
+    bounds: layoutData.bounds,
+    devices: (layoutData.blocks || []).map(b => {
+      const wPos = cadToWinCC(b.x, b.y);
+      return {
+        id: b.id,
+        tag: b.tag || b.name,
+        cad_block_name: b.name,
+        device_type: b.type,
+        cad_coordinates: { x: b.x, y: b.y },
+        wincc_coordinates: {
+          left: wPos.x,
+          top: wPos.y,
+          width: 50,
+          height: 50
+        }
+      };
+    }),
+    texts: (layoutData.texts || []).map(t => {
+      const wPos = cadToWinCC(t.x, t.y);
+      return {
+        id: t.id,
+        text: t.text,
+        cad_coordinates: { x: t.x, y: t.y },
+        wincc_coordinates: { left: wPos.x, top: wPos.y }
+      };
+    })
+  };
+
+  const jsonStr = JSON.stringify(confirmed, null, 2);
+  const blob = new Blob([jsonStr], { type: "application/json" });
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = "confirmed_layout.json";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(url);
+}
+
+// Init
+window.onload = () => {
+  resizeCanvas();
+  updateStats();
+  resetView();
+};
+</script>
+</body>
+</html>

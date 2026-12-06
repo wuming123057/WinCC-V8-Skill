@@ -1,0 +1,774 @@
+name	return_type	parameters	page	section	example_page	summary
+AckMsgInstComForce	int	DWORD dwFlags, DWORD dwMsgNum, char* szServerprefix, char* szInstance, char* szComment, char* szSigUser, char* szSigPassword	1150	standard: Alarm		Acknowledges the message in the message system, whose number and instance are passed as parameters.
+AcknowledgeMessage	void	DWORD MsgNr	1153	standard: Alarm		Acknowledges the message with the number that has been sent as a parameter in the message system.
+GCreateMyOperationMsg	int	DWORD dwFlags, DWORD dwMsgNum, char* lpszPictureName, char* lpszObjectName, DWORD dwMyTextID, double doValueOld, double doValueNew, char* pszComment	1154	standard: Alarm		The "GCreateMyOperationMsg" standard function makes it possible to trigger your own operator input message in 
+GMsgFunction	BOOL	char* pszMsgData	1157	standard: Alarm		This function provides the message data.
+SysAckNuisanceMsg	int	DWORD dwFlags, DWORD dwMsgNr, SYSTEMTIME* lpstMsgTime, char* lpszPictureName, char* lpszInstance, char* lpszComment	1158	standard: Alarm		Removes a queued message with message number "dwMsgNr", time stamp "lpstMsgTime" and instance "lpszInstance".
+GetLinkedVariable	char*	char* lpszPictureName, char* lpszObjectName, char* lpszPropertyName	1161	standard: Graphics		Provides the name of the variable linked to a certain object property.
+GetLocalPicture	char*	char* lpszPictureName	1162	standard: Graphics		Provides a pointer to the name of the picture.
+GetParentPicture	char*	char* lpszPictureName	1163	standard: Graphics		Provides a pointer to the name of the picture.
+GetParentPictureWindow	char*	char* lpszPictureName	1163	standard: Graphics		Provides a pointer to the name of the picture window.
+OpenPicture	void	Picture PictureName	1165	standard: Graphics		Changes the specified basic picture.
+Registry2	char*	char* mode, char* String0, char* String1	1166	standard: Graphics		This function manages a list of string pairs (String0, String1).
+ConvertLocalTimeToUTC	BOOL	SYSTEMTIME* pstDateTime	1167	standard: Graphics		Converts the entered date and time from the local time zone (LOC) to the coordinated universal time (UTC).
+ConvertUTCtoLocalTime	BOOL	SYSTEMTIME* pstDateTime	1167	standard: Graphics		Converts the entered date and time from coordinated universal time (UTC) to the local time zone (LOC).
+DateTimeFromSystemTime	double	SYSTEMTIME* pstDateTime	1168	standard: Graphics		Converts the date and time of the "SYSTEMTIME" structure to the linear date/time format.
+PASSCheckAreaLevelPermission	BOOL	LPCTSTR areaname, DWORD level	1168	standard: Graphics		Checks if the operator has the authorization for the transferred system with the specified authorization level
+PASSCheckAreaPermission	BOOL	LPCTSTR areaname	1169	standard: Graphics		Checks if the operator has general authorization for operating the specified system.
+PASSCheckLevelPermission	BOOL	DWORD dwlevel	1169	standard: Graphics		Checks if the operator has the specified authorization level.
+PASSLoginDialog	void	TCHAR ch	1170	standard: Graphics		Displays the login dialog and loads the user data into the shared memory if the login is executed successfully
+SystemTimeFromDateTime	SYSTEMTIME	const double dblDateTime	1170	standard: Graphics		Converts date and time from the linear format to the system time of the "SYSTEMTIME" structure.
+RPTJobPreview	BOOL	LPSTR lpJobName	1171	standard: Report		The preview of a print job is started.
+RPTJobPrint	BOOL	LPSTR lpJobName	1172	standard: Report		A print job is started.
+RptShowError	void	LPCSTR pszFailedFunction, CMN_ERRORA* pCmnErrorA	1172	standard: Report		This function provides an error decription for a failed print job.
+uaGetLastError	INT		1224	standard: UserArc		
+uaGetLastHResult	LONG		1225	standard: UserArc		
+GetHWDiag	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpProperties	1226	standard: WinCC		This function realizes the direct start of diagnosis at runtime triggered by an event, which must be configure
+GetHWDiagLevel	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpProperties, DWORD dwLevel	1227	standard: WinCC		Checks the logged-in user's authorization on the basis of the User Administrator function number in dwLevel.
+GetKopFupAwl	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpProperties	1228	standard: WinCC		This function performs the network entry jump of WinCC into the STEP7 Editor "KFA".
+GetKopFupAwlLevel	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName,LPCTSTR lpProperties, DWORD dwLevel	1230	standard: WinCC		Checks the active user's authorization on the basis of the User Administrator function number in dwLevel and t
+OnDeactivateExecute	void		1231	standard: WinCC		The "OnDeactivateExecute" function is called when terminating WinCC Runtime.
+OnErrorExecute	void	CCAPErrorExecute ErrorExecute	1232	standard: WinCC		OnErrorExecute is called by the system when an error occurred upon executing an action or a function.
+OnTime	void	CCAPTime time	1233	standard: WinCC		OnTime is exclusively called by the system.
+ProgramExecute	unsigned int	char* Program_Name	1234	standard: Windows		Starts the program with the specified name.
+AcknowledgeAllPicture	BOOL	LPCTSTR pictName	1235	standard: SplitScreenManager		
+ALGAcxAddPermissionFilter	void	TCHAR* lpszPictureName, TCHAR* lpszALGACXName	1235	standard: SplitScreenManager		Adapts the filter for the messages in a message control to the area-specific authorization test for the recent
+ALGAcxAddPermissionFilterShow	void	TCHAR* lpszPictureName, TCHAR* lpszALGACXName	1235	standard: SplitScreenManager		Adapts the filter for the messages in a message control to the area-specific authorization test for the recent
+LockAreaMessages	BOOL	LPCTSTR pictName, BOOL bLock	1237	standard: SplitScreenManager		Blocks or releases all components in the picture
+LoopInAlarm	BOOL	TCHAR* TagName	1237	standard: SplitScreenManager		This function displays a prototype picture for the tag name provided and links the prototype picture with the 
+PrintJobAsync	void	TCHAR cMonitor	1238	standard: SplitScreenManager		
+profile	void	long pos_no, long value, LPCTSTR lpszPictureName	1238	standard: SplitScreenManager		
+PTMUnload	BOOL		1238	standard: SplitScreenManager		This function unloads the Picture Tree Manager.
+reset_hoer	void	Tag var	1239	standard: SplitScreenManager		
+SetASVarIndex	void	int nVarIndex, int nClassIndex, BOOL bActive, BOOL bQuit	1239	standard: SplitScreenManager		
+SetMessageClassToVar	void	TCHAR* VarName, int nClassIndex, BOOL bActive, BOOL bQuit	1239	standard: SplitScreenManager		
+SFCLoopInAlarm	BOOL	TCHAR* TagInfo	1239	standard: SplitScreenManager		This function opens a view to the SFC plan that triggered the message at the measurement point provided.
+SFCLoopInEdc	BOOL	TCHAR* TagInfo	1240	standard: SplitScreenManager		This function is no longer used.
+StoragePlus_ExportReports	BOOL	char* DestPath	1240	standard: SplitScreenManager		Copies reports in EMF or PDF format that are located in the "PRT_OUT" folder in the project directory to the S
+StoragePlus_ExportReportsEx	BOOL	char* szDestPath1, char* szDestPath2	1240	standard: SplitScreenManager		Copies reports in EMF or PDF format that are located in the "PRT_OUT" folder in the project directory to the S
+StoragePlus_ExportReportsUTC	BOOL	char* DestPath1, char* DestPath2	1241	standard: SplitScreenManager		Copies reports in EMF or PDF format that are located in the "PRT_OUT" folder in the project directory to the S
+SSMChangeOverviewField	BOOL	char Screen, char* PictureName	1243	standard: SplitScreenManager		The picture named lptPictureName is displayed in the overview area of the monitor described with Screen .
+SSMChangeWorkField	BOOL	char Screen, char* PictureName, BOOL Store	1243	standard: SplitScreenManager		The contents of a file are displayed in the workspace of the monitor described with Screen .
+SSMCheckWorkFieldDown	BOOL	char Screen	1244	standard: SplitScreenManager		This function determines which picture in the Screen workspace is displayed and checks whether the picture exi
+SSMCheckWorkFieldLeft	BOOL	char Screen	1245	standard: SplitScreenManager		This function determines which picture in the Screen workspace is displayed and checks whether the picture exi
+SSMCheckWorkFieldRight	BOOL	char Screen	1245	standard: SplitScreenManager		This function determines which picture in the Screen workspace is displayed and checks whether the picture exi
+SSMCheckWorkFieldUp	BOOL	char Screen	1246	standard: SplitScreenManager		This function determines which picture in the Screen workspace is displayed and checks whether the picture exi
+SSMChgWorkFieldDown	BOOL	char Screen	1246	standard: SplitScreenManager		This function determines which picture is displayed in the monitor workspace.
+SSMChgWorkFieldLeft	BOOL	char Screen	1247	standard: SplitScreenManager		This function determines which picture is displayed in the Screen workspace.
+SSMChgWorkFieldRight	BOOL	char Screen	1247	standard: SplitScreenManager		This function determines which picture is displayed in the Screen workspace.
+SSMChgWorkFieldUp	BOOL	char Screen	1248	standard: SplitScreenManager		This function determines which picture is displayed in the Screen workspace.
+SSMDeleteSettings	BOOL	TCHAR cMonitor	1248	standard: SplitScreenManager		
+SSMDeleteUserSettings	BOOL	LPCTSTR lpctUserName	1248	standard: SplitScreenManager		Use this function to delete all of the files of the "Split Screen Manager" that were created by lpctUserName i
+SSMGetAreaFromPath	BOOL	char* PicturePath, char* AreaName, int len	1249	standard: SplitScreenManager		This function gets the system assignment of the specified picture path.
+SSMGetAreaFromWorkField	BOOL	char Screen, char* AreaName, int nAreaNameLen	1249	standard: SplitScreenManager		This function g ets the system assignment of the workspace in the monitor specified.
+SSMGetAutoLoadSettings	BOOL		1250	standard: SplitScreenManager		This function determines whether the user-specific settings should be loaded automatically in the run-time sys
+SSMGetButtonColor	long	char* lpszPictureName, char* lpszObjectName	1250	standard: SplitScreenManager		
+SSMGetContainer	BOOL	int area_no, int subarea_no, char* ReturnName	1250	standard: SplitScreenManager		This function gets the container name of the container specified by the system number and subsystem number.
+SSMGetContainerIDToPicture	BOOL	TCHAR* PictureName	1251	standard: SplitScreenManager		This function uses the Picture Tree Manager to get the matching container ID that is appropriate for the pictu
+SSMGetContainerToPicture	BOOL	char* PictureName, char* ReturnContainer, int len	1251	standard: SplitScreenManager		This function uses the Picture Tree Manager to get the container that is appropriate for the picture specified
+SSMGetContPict	BOOL	int area_no, int subarea_no, char* ReturnPictureName	1252	standard: SplitScreenManager		This function gets the picture name of the container specified by the system number and the subsystem number.
+SSMGetIndexFromObject	int	char* lpszObjectName	1252	standard: SplitScreenManager		
+SSMGetIndexObjectName	void	TCHAR* pszSource, int iIndex, BOOL bFormat, TCHAR* pszDest, intiLen	1252	standard: SplitScreenManager		Returns the index of the current language.
+SSMGetRegistryString	BOOL	char* pszSection, char*pszKey ,char* pszBuffer, DWORD dwSize	1253	standard: SplitScreenManager		Reads a value from the registry
+SSMGetRootToPicture	BOOL	char* PictureName, char* ReturnRootContainer	1253	standard: SplitScreenManager		This function uses t he picture name to get the system container name.
+SSMGetScreen	char	char* lpszPictureName	1256	standard: SplitScreenManager		This function specifies the monitor on which the selected picture is displayed.
+SSMGetServer	void	TCHAR* lpszPictureName	1256	standard: SplitScreenManager		
+SSMGetServerEx	void	TCHAR* lpszPictureName	1256	standard: SplitScreenManager		This function gets the location and position of the workspace for the cMonitor monitor and loads it in the pLe
+SSMGetWorkFieldPath	void	char Screen, char* ReturnBaseName, int Length	1257	standard: SplitScreenManager		This function gets the complete path of the picture in the workspace from the monitor specified.
+SSMGetWorkFieldPicture	BOOL	char Screen, char* ReturnPictureName, int len	1257	standard: SplitScreenManager		This function gets the name (including the extension) of the picture currently displayed in the workspace of S
+SSMHardCopy	BOOL	char* lpszPictureName, char* lpszObjectName	1258	standard: SplitScreenManager		Prints a hard copy from the monitor that the object was operated on, which calls up the script.
+SSMIsVariableValid	BOOL	TCHAR* pszVarName	1259	standard: SplitScreenManager		
+SSMLoadCurrentFields	BOOL	LPCTSTR lpctSettingsName, LPCTSTR lpctUserName	1259	standard: SplitScreenManager		From the file specified in lpctSettingsName, this function loads the user-specific information as long as the 
+SSMLoadSettings	BOOL	TCHAR cMonitor	1260	standard: SplitScreenManager		This function displays the user-specific settings in a dialog window.
+SSMMCActualButton	BOOL	char* lpszPictureName	1261	standard: SplitScreenManager		
+SSMMCActualButtonEx	BOOL	char* lpszPictureName	1261	standard: SplitScreenManager		
+SSMMCCalcCSIG	DWORD	char* lpszPictureName, DWORD dwServerNumber	1261	standard: SplitScreenManager		
+SSMMCChangeArea	BOOL	char* lpszPictureName, DWORD dwAreaNumber	1261	standard: SplitScreenManager		
+SSMMCChangeAreaEx	BOOL	char* lpszPictureName, char* lpszObjectName	1261	standard: SplitScreenManager		
+SSMMCChangeServer	BOOL	char* lpszPictureName, DWORD dwServerNumber	1261	standard: SplitScreenManager		
+SSMMCShowTree	BOOL	char* lpszPictureName, DWORD dwAreaNumber	1261	standard: SplitScreenManager		
+SSMMCShowTreeEx	BOOL	char* lpszPictureName,char* lpszObjectName	1261	standard: SplitScreenManager		
+SSMOpenFacePlate	void	char *lpszPictureName, char *lpszObjectName	1262	standard: SplitScreenManager		
+SSMOpenSpecField	BOOL	char Screen, char* FieldName	1262	standard: SplitScreenManager		This function opens a spec field on the monitor specified.
+SSMOpenTopField	BOOL	char Screen, char* PictureName	1262	standard: SplitScreenManager		This function opens a pr ocess window of variable size and uses it to display the picture specified by Picture
+SSMOpenTopFieldFixedSize	BOOL	char Screen, char* PictureName	1263	standard: SplitScreenManager		This function opens a process window of fixed size and uses it to display the picture specified by PictureName
+SSMPictureMemoryNumEx	int	TCHAR Screen, BOOL bForward	1264	standard: SplitScreenManager		This function specifies how many pictures are stored in the picture stack of the monitor specified.
+SSMPictureMemoryInquire	BOOL	char Screen, char* PictureName, int len, int* ReturnCount	1265	standard: SplitScreenManager		This function gets the picture name of the top memory area in a picture stack.
+SSMPictureMemoryNum	int	char Screen	1266	standard: SplitScreenManager		This function specifies how many pictures are stored in the picture stack of the monitor specified.
+SSMPictureMemoryRestore	BOOL	char Screen, char* PictureName, int len, int* ReturnCount	1266	standard: SplitScreenManager		This function loads a picture to the appropriate monitor from the picture stack.
+SSMPictureMemoryStore	BOOL	char Screen, char* PictureName, int* ReturnCount	1267	standard: SplitScreenManager		This function saves a picture from the appropriate monitor to the picture stack.
+SSMPictureStoreGet	BOOL	char Screen, char* PictureName, int len	1267	standard: SplitScreenManager		This function loads a picture name from the picture store of the monitor specified.
+SSMPictureStoreNum	int	char Screen	1268	standard: SplitScreenManager		This function specifies the picture number of the picture located in the picture store.
+SSMPictureStoreSet	BOOL	char Screen, char* PictureName	1268	standard: SplitScreenManager		This function stores a picture name in the picture store of the monitor specified.
+SSMProgramExecute	unsigned int	char Screen, char * szCommandLine	1268	standard: SplitScreenManager		This function starts an application on the monitor specified.
+SSMResetAlarmFilter	void	char* lpszPictureName, char* lpszObjectName	1269	standard: SplitScreenManager		
+SSMRefreshOneLine	BOOL	char* lpszPictureName	1269	standard: SplitScreenManager		Runs a refresh of the overview.
+SSMSetAreaNameToPicture	BOOL	char* PicturePath, char* AreaName	1270	standard: SplitScreenManager		This function sets the area name for a picture path.
+SSMSetLanguage	BOOL	DWORD dwLanguage	1270	standard: SplitScreenManager		This function sets the language to be used in RUNTIME mode.
+SSMScrollPictureToObject	BOOL	char* lpszPicturePath, char* lpszObjectName	1272	standard: SplitScreenManager		Sets the scroll bars so that the indicated object is in the visible area Returns the text for the sub-area but
+SSMShowTree	BOOL	TCHAR* lpszPictureName, int iIndex	1274	standard: SplitScreenManager		
+SSMShowTreeEx	BOOL	char* lpszPictureName, char* lpszObjectName, int iAreaIndex	1274	standard: SplitScreenManager		Starts the indicated process and limits the movement of the main window to the work area
+SSMStoreCurrentFields	BOOL	LPCTSTR lpctSettingsName, LPCTSTR lpctUserName	1274	standard: SplitScreenManager		This function creates a file specified in lpctSettingsName and saves user-specific information in it.
+SSMStoreSettings	BOOL	TCHAR cMonitor	1275	standard: SplitScreenManager		This function stores the user-specific settings in a file selected by means of a selection dialog.
+SSMTopAttachToWorkField	BOOL	char *lpszPictureName, BOOL bAttachToWorkField	1276	standard: SplitScreenManager		Connects a picture opened in the top field with the work area.
+SMTopfieldVisibilityChanged	void S	char *lpszPictureName, char *lpszObjectName, BOOL bVisible	1277	standard: SplitScreenManager		
+SSMUnload	BOOL		1277	standard: SplitScreenManager		
+PTN_CSIG_LDown	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_CSIG_RDOWN	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_CSIG_RUP	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_NODE_LDOWN	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_NODE_RDOWN	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_OpenPath	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1277	standard: SplitScreenManager		
+PTN_PICT_LDOWN	BOOL	TCHAR* lpszPictureName, TCHAR* lpszObjectName, CMN_ERROR *err	1278	standard: SplitScreenManager		Compiles an SQL string which filters for the areas, which the current user has a release for.
+GetASVarIndex	void	int nVarIndex, int nClassIndex, BOOL* bActive, BOOL* bQuit	1279	standard: SplitScreenManager		
+GetCountPictureAndObject	BOOL	LPTSTR aktName, LPTSTR newName, LPTSTR newObject, intnNewNameLength, DWORD dwBitMask	1279	standard: SplitScreenManager		Determines the source of a group message
+GetIndexFromMask	int	DWORD dwMask	1280	standard: SplitScreenManager		
+GetMessageClassFromVar	void	TCHAR *VarName, int nClassIndex, BOOL* bActive, BOOL* bQuit	1280	standard: SplitScreenManager		
+AXC_OnBtnAlarmHidingList	BOOL	char* lpszPictureName, char* lpszObjectName	1280	standard: Obsolete functions		This function displays the list of hidden messages in a message window.
+AXC_OnBtnArcLong	BOOL	char* lpszPictureName, char* lpszObjectName	1281	standard: Obsolete functions		This function displays the messages stored in a long-term archive list in a message window.
+AXC_OnBtnArcShort	BOOL	char* lpszPictureName, char* lpszObjectName	1282	standard: Obsolete functions		This function displays the messages stored in a short-term archive list in a message window.
+AXC_OnBtnComment	BOOL	char* lpszPictureName, char* lpszObjectName	1283	standard: Obsolete functions		External message window operation This function displays the comment of the previously selected messages.
+AXC_OnBtnEmergAckn	BOOL	char* lpszPictureName, char* lpszObjectName	1284	standard: Obsolete functions		External message window operation This function opens the acknowledgment dialog (emergency acknowledgment/rese
+AXC_OnBtnHideDlg	BOOL	char* lpszPictureName, char* lpszObjectName	1284	standard: Obsolete functions		This function opens the display options dialog for defining the messages that are to be displayed in the messa
+AXC_OnBtnHideUnhideMsg	BOOL	char* lpszPictureName, char* lpszObjectName	1285	standard: Obsolete functions		The function hides the selected message or displays again the hidden message.
+AXC_OnBtnHit	BOOL	char* lpszPictureName, char* lpszObjectName	1286	standard: Obsolete functions		This function displays the messages stored in the hit list in a message window.
+AXC_OnBtnHornAckn	BOOL	char* lpszPictureName, char* lpszObjectName	1287	standard: Obsolete functions		External message window operation This function acknowledges the horn signal.
+AXC_OnBtnInfo	BOOL	char* lpszPictureName, char* lpszObjectName	1288	standard: Obsolete functions		External message window operation This function displays the information text.
+AXC_OnBtnLock	BOOL	char* lpszPictureName, char* lpszObjectName	1288	standard: Obsolete functions		External message window operation This function opens the "Set the Lock List Parameters" dialog.
+AXC_OnBtnLockUnlock	BOOL	char* lpszPictureName, char* lpszObjectName	1289	standard: Obsolete functions		This function locks the selected message in the message window.
+AXC_OnBtnLockWin	BOOL	char* lpszPictureName, char* lpszObjectName	1290	standard: Obsolete functions		External message window operation.
+AXC_OnBtnLoop	BOOL	char* lpszPictureName, char* lpszObjectName	1291	standard: Obsolete functions		External message window operation This function triggers the "LoopInAlarm" function of the selected message.
+AXC_OnBtnMsgFirst	BOOL	char* lpszPictureName, char* lpszObjectName	1292	standard: Obsolete functions		External message window operation This function switches to the beginning of the message list.
+AXC_OnBtnMsgLast	BOOL	char* lpszPictureName, char* lpszObjectName	1293	standard: Obsolete functions		External message window operation This function switches to the beginning of the message list.
+AXC_OnBtnMsgNext	BOOL	char* lpszPictureName, char* lpszObjectName	1293	standard: Obsolete functions		External message window operation This function switches to the next message in the message list.
+AXC_OnBtnMsgPrev	BOOL	char* lpszPictureName, char* lpszObjectName	1294	standard: Obsolete functions		External message window operation This function switches to the previous message in the message list.
+AXC_OnBtnMsgWin	BOOL	char* lpszPictureName, char* lpszObjectName	1295	standard: Obsolete functions		External message window operation This function calls the message list.
+AXC_OnBtnPrint	BOOL	char* lpszPictureName, char* lpszObjectName	1296	standard: Obsolete functions		External message window operation All messages fulfilling the selection criterion set in the Alarm Control are
+AXC_OnBtnProtocol	BOOL	char* lpszPictureName, char* lpszObjectName	1297	standard: Obsolete functions		External message window operation Printing of the current view of the Alarm Control is started.
+AXC_OnBtnScroll	BOOL	char* lpszPictureName, char* lpszObjectName	1298	standard: Obsolete functions		External message window operation This function activates or deactivates the horizontal and vertical scroll fu
+AXC_OnBtnSelect	BOOL	char* lpszPictureName, char* lpszObjectName	1299	standard: Obsolete functions		External message window operation This function opens the "Specify Selection" dialog for the displayed list.
+AXC_OnBtnSinglAckn	BOOL	char* lpszPictureName, char* lpszObjectName	1300	standard: Obsolete functions		External message window operation This function acknowledges the currently selected message.
+AXC_OnBtnSortDlg	BOOL	char* lpszPictureName, char* lpszObjectName	1300	standard: Obsolete functions		External operation of the message window This function opens the dialog for setting a user-defined sorting of 
+AXC_OnBtnTimeBase	BOOL	char* lpszPictureName, char* lpszObjectName	1301	standard: Obsolete functions		External operation of the message window This function opens the dialog for setting the time base for the time
+AXC_OnBtnVisibleAckn	BOOL	char* lpszPictureName, char* lpszObjectName	1302	standard: Obsolete functions		External message window operation All visible messages in the message window are acknowledged (group acknowled
+AXC_SetFilter	BOOL	char* lpszPictureName, char* lpszObjectName, LPMSG_FILTER_STRUCT lpMsgFilter, LPCMN_ERROR, lpError	1303	standard: Obsolete functions		External message window operation This function sets a filter for WinCC Alarm Control to show a portion of the
+ReportJob	void	LPSTR lpJobName, LPSTR lpMethodName	1304	standard: Obsolete functions		Depending on the value of the lpMethod Name parameter a print job or the preview for a print job is started.
+TlgTableWindowPressEditRecordButton	BOOL	char* lpszWindowName	1305	standard: Obsolete functions		The editing of the table window is blocked or enabled (toggle function).
+TlgTableWindowPressFirstButton	BOOL	char* lpszWindowName	1306	standard: Obsolete functions		Displays the first data records of the display area in the table window.
+TlgTableWindowPressHelpButton	BOOL	char* lpszWindowName	1307	standard: Obsolete functions		Displays the online help for the table window.
+TlgTableWindowPressInsertRecordButton	BOOL	char* lpszWindowName	1308	standard: Obsolete functions		
+TlgTableWindowPressLastButton	BOOL	char* lpszWindowName	1308	standard: Obsolete functions		Displays the last data records of the display area in the table window.
+TlgTableWindowPressNextButton	BOOL	char* lpszWindowName	1309	standard: Obsolete functions		The data records following the current display area are displayed in the table window.
+TlgTableWindowPressNextItemButton	BOOL	char* lpszWindowName	1310	standard: Obsolete functions		The columns of the table window are moved one column to the left, the left column taking the position of the r
+TlgTableWindowPressOpenArchiveVariableSelectionDlgButton	BOOL	char* lpszWindowName	1310	standard: Obsolete functions		Opens the dialog for connecting table columns to archives and tags.
+TlgTableWindowPressOpenDlgButton	BOOL	char* lpszWindowName	1311	standard: Obsolete functions		Opens the dialog for online configuration of the table window.
+TlgTableWindowPressOpenItemSelectDlgButton	BOOL	char* lpszWindowName	1312	standard: Obsolete functions		Opens the dialog for selecting the visible columns and the first column of the table window.
+TlgTableWindowPressOpenTimeSelectDlgButton	BOOL	char* lpszWindowNumber	1313	standard: Obsolete functions		Opens the dialog for setting the time range to be displayed in the table columns.
+TlgTableWindowPressPrevButton	BOOL	char* lpszWindowName	1313	standard: Obsolete functions		The data records preceding the current display area are displayed in the table window.
+TlgTableWindowPressPrevItemButton	BOOL	char* lpszWindowName	1314	standard: Obsolete functions		The columns of the table window are moved one column to the right, the right column taking the position of the
+TlgTableWindowPressRemoveRecordButton	BOOL	char* lpszWindowName	1315	standard: Obsolete functions		
+TlgTableWindowPressStartStopButton	BOOL	char* lpszWindowName	1315	standard: Obsolete functions		Updating of the table window is switched on or off (toggle function).
+TlgTrendWindowPressFirstButton	BOOL	char* lpszWindowName	1316	standard: Obsolete functions		Displays the first data records of the display area in the trend window.
+TlgTrendWindowPressLastButton	BOOL	char* lpszWindowName	1317	standard: Obsolete functions		Displays the last data records of the display area in the trend window.
+TlgTrendWindowPressNextButton	BOOL	char* lpszWindowName	1319	standard: Obsolete functions		The data records following the current display area are displayed in the trend window.
+TlgTrendWindowPressNextItemButton	BOOL	char* lpszWindowName	1320	standard: Obsolete functions		Brings all trends in the trend window one layer to the front.
+TlgTrendWindowPressOneToOneButton	BOOL	char* lpszWindowName	1320	standard: Obsolete functions		Restores the standard size (1:1) in the trend window.
+TlgTrendWindowPressOpenArchiveVariableSelectionDlgButton	BOOL	char* lpszWindowName	1321	standard: Obsolete functions		Opens the dialog for connecting trends to archives and tags.
+TlgTrendWindowPressOpenDlgButton	BOOL	char* lpszWindowName	1322	standard: Obsolete functions		Opens the dialog for online configuration of the trend window.
+TlgTrendWindowPressOpenItemSelectDlgButton	BOOL	char* lpszWindowNumber	1323	standard: Obsolete functions		Opens the dialog for selecting the visible trends and the trend which is to be in the foreground.
+TlgTrendWindowPressOpenTimeSelectDlgButton	BOOL	char* lpszWindowNumber	1323	standard: Obsolete functions		Opens the dialog for setting the time range to be displayed.
+TlgTrendWindowPressPrevButton	BOOL	char* lpszWindowName	1324	standard: Obsolete functions		The data records preceding the current display area are displayed in the trend window.
+TlgTrendWindowPressPrevItemButton	BOOL	char* lpszWindowName	1325	standard: Obsolete functions		Brings all trends in the trend window one layer to the back.
+TlgTrendWindowPressPrintButton	BOOL	char* lpszWindowName	1326	standard: Obsolete functions		The current view of the trends is output in accordance with the display configured for the WinCC Trend Control
+TlgTrendWindowPressReportSaveButton	BOOL	char* lpszWindowName	1326	standard: Obsolete functions		The displayed trend window data is saved in a text file.
+TlgTrendWindowPressStartStopButton	BOOL	char* lpszWindowName	1327	standard: Obsolete functions		Updating of the trend window is switched on or off (toggle function).
+TlgTrendWindowPressStatsResultButton	BOOL	char* lpszWindowName	1328	standard: Obsolete functions		Starts the evaluation of data in the selected time area.
+TlgTrendWindowPressStatsSelectRangeButton	BOOL	char* lpszWindowName	1329	standard: Obsolete functions		To select the time range for the statistics function, the rulers for start and end time are displayed.
+TlgTrendWindowPressZoomInButton	BOOL	char* lpszWindowName	1329	standard: Obsolete functions		The zoom in the trend window is activated.
+TlgTrendWindowPressZoomOutButton	BOOL	char* lpszWindowName	1330	standard: Obsolete functions		The trend window is restored to the state in which it was before the zoom was activated.
+TlgGetNumberOfColumns	int	char* lpszTemplate	1331	standard: Obsolete functions		Provides the number of columns in the table window.
+TlgGetNumberOfRows	int	char* lpszTemplate	1332	standard: Obsolete functions		Provides the number of lines in the table window.
+TlgGetNumberOfTrends	int	char* lpszTemplate	1333	standard: Obsolete functions		Provides the number of trends in the trend window.
+TlgGetRowPosition	int	char* lpszTemplate	1333	standard: Obsolete functions		Provides the current position of the line pointer in the table window.
+TlgGetRulerArchivNameTrend	char*	char* lpszTemplate, int nTrend	1334	standard: Obsolete functions		Provides the archive name of the trend with the nTrend number in the trend window at the ruler position.
+TlgGetRulerTimeTrend	SYSTEMTIME	char* lpszTemplate, int nTrend	1335	standard: Obsolete functions		Provides the time of the trend with the nTrend number in the trend window at the ruler position.
+TlgGetRulerValueTrend	double	char* lpszTemplate, int nTrend	1336	standard: Obsolete functions		Provides the value of the trend with the nTrend number in the trend window at the ruler position.
+TlgGetRulerVariableNameTrend	char*	char* lpszTemplate, int nTrend	1337	standard: Obsolete functions		Provides the tag name of the trend with the nTrend number in the trend window.
+TlgGetTextAtPos	char*	char* lpszTemplate, int nColumn, int nLine	1337	standard: Obsolete functions		Provides the content of a cell of the table window as text for process value archives and user archives.
+TlgGetColumnPosition	int	char* lpszTemplate	1338	standard: Obsolete functions		Provides the current position of the column pointer in the table window as column index.
+TlgTrendWindowActivateCurve	BOOL	char* lpszPictureName, char* lpszObjectName, char* szValue	1339	standard: Obsolete functions		Activates a certain trend in WinCC Online Trend Control via the configured name of the trend.
+archive	ID of the	dwConnection	1341	standard: Obsolete functions		Establishes a connection with the user archive and returns a connection-ID.
+SysFree	void	void* lpFree	1358	internal: allocate		Releases the memory area previously reserved with the SysMalloc function.
+SysMalloc	void*	unsigned long int size	1358	internal: allocate		Reserves memory space for an action.
+GetAlignment	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1451	internal: Graphics		When using bar objects, it indicates whether the text is to the right or left of the bar.
+GetAxisSection	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1452	internal: Graphics		When using bar objects, it specifies the difference between the values of two neighboring axis labels.
+GetExponent	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1452	internal: Graphics		When using bar objects, it specifies whether the axis label corresponds to the decimal or exponential form.
+GetLeftComma	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1453	internal: Graphics		When using bar objects, it specifies the number of integers in the axis label.
+GetLongStrokesBold	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1454	internal: Graphics		When using bar objects, it specifies whether the main division lines on the scale are bold or regular.
+GetLongStrokesOnly	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1454	internal: Graphics		When using bar objects, it specifies whether intermediate division lines are used on the scale.
+GetLongStrokesSize	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1455	internal: Graphics		When using bar objects, it specifies the length of the main division lines.
+GetLongStrokesTextEach	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1456	internal: Graphics		When using bar objects, it specifies the interval between the main division lines being assigned a label.
+GetRightComma	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1457	internal: Graphics		When using bar objects, it specifies the number of decimal places in the axis label.
+GetScaleTicks	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1457	internal: Graphics		When using bar objects, it specifies the scale marks as number of scale sections.
+GetScaling	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1458	internal: Graphics		When using bar objects, it specifies whether the scale is activated or deactivated.
+GetScalingType	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1459	internal: Graphics		When using bar objects, it specifies the type of bar scaling.
+GetBackColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1460	internal: Color	1953	Specifies the background color of the object as a numeric value.
+GetBackColor2	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1461	internal: Color		When using bar objects, it specifies the color of the bar as a numeric value.
+GetBackColor3	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1461	internal: Color		When using bar objects, it specifies the background color of the bar as a numeric value.
+GetBackColorBottom	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1462	internal: Color		Specifies the background color of the slider objects at the bottom right.
+GetBackColorTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1463	internal: Color		Specifies the background color of the slider objects at the top left.
+GetBorderBackColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1464	internal: Color		Specifies the background color of the lines or borders.
+GetBorderColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1464	internal: Color		Specifies the line or border color as a numeric value.
+GetBorderColorBottom	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1465	internal: Color		Specifies the 3D border color at the bottom.
+GetBorderColorTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1466	internal: Color		Specifies the 3D border color at the top.
+GetButtonColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1466	internal: Color		Specifies the button color of slider objects.
+GetColorBottom	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1467	internal: Color		When using slider objects, it specifies the color of the bottom limit.
+GetColorTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1468	internal: Color		When using slider objects, it specifies the color of the top limit.
+GetFillColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1469	internal: Color		Specifies the color of the fill pattern.
+GetForeColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1469	internal: Color		Specifies the color of the font.
+GetForecolorDisabled		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1470	internal: Color		Returns the text color if the object is not active.
+GetForecolorDisabledShadow		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1471	internal: Color		Returns the color of the text shadow if the object is not active.
+GetGridColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1471	internal: Color		Specifies the grid color of Graphics Designer.
+GetItemBorderBackColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1472	internal: Color		Specifies the background color of the dividing line for the "text list" object.
+GetItemBorderColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1473	internal: Color		Specifies the color of the dividing line for the "text list" object.
+GetScaleColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1473	internal: Color		Specifies the scale color for bar objects.
+GetSelBGColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1474	internal: Color		Specifies the background color of the selected entry for the "text list" object.
+GetSelTextColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1475	internal: Color		Specifies the font color of the selected entry for the "text list" object.
+GetTrendColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1476	internal: Color		Specifies the trend color of bar objects.
+GetUnselBGColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1476	internal: Color		Specifies the background color of the non-selected entries for the "text list" object.
+GetUnselTextColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1477	internal: Color		Specifies the font color of the non-selected entries for the "text list" object.
+GetFilling	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1478	internal: Fill	1954	Specifies whether dynamic filling with background color is activated.
+GetFillingIndex	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1479	internal: Fill	1955	Specifies the current fill level.
+GetBackFlashColorOff	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1480	internal: Flash		Specifies the background flash color for the deactivated status.
+GetBackFlashColorOn	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1481	internal: Flash		Specifies the background flash color for the activated status.
+GetBorderFlashColorOff	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1481	internal: Flash		Specifies the border or line flashing color for the deactivated status.
+GetBorderFlashColorOn	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1482	internal: Flash		Specifies the border or line flashing color for the activated status.
+GetFlashBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1483	internal: Flash	1956	Specifies whether flashing of the background is activated or not.
+GetFlashBorderColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1484	internal: Flash		Specifies whether flashing of the border or line is activated or not.
+GetFlashForeColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1484	internal: Flash		Specifies whether flashing of the font is activated or not.
+GetFlashRateBackColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1485	internal: Flash		Specifies the flash frequency of the background.
+GetFlashRateBorderColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1486	internal: Flash		Specifies the flash frequency of the line or border.
+GetFlashRateForeColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1487	internal: Flash		Specifies the flash frequency of the font.
+GetForeFlashColorOff	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1487	internal: Flash		Specifies the font flash color for the deactivated status.
+GetForeFlashColorOn	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1488	internal: Flash		Specifies the font flash color for the activated status.
+Get_Focus	char*		1489	internal: Focus		Specifies the name of the object currently or last focussed.
+GetAlignmentLeft	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1490	internal: Font		Specifies the horizontal text alignment (left, centered, right).
+GetAlignmentTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1491	internal: Font		Specifies the vertical text alignment (top, centered, bottom).
+GetFontBold	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1491	internal: Font	1959	Specifies whether the font is bold or not.
+GetFontItalic	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1492	internal: Font		Specifies whether the font is italic or not.
+GetFontName	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1493	internal: Font		Indicates the current font name.
+GetFontSize	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1494	internal: Font	1959	Specifies the font size.
+GetFontUnderline	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1494	internal: Font		Specifies whether the font is underlined or not.
+GetOrientation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1495	internal: Font		Specifies the text orientation (vertical/horizontal).
+GetText	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1496	internal: Font	1997	Specifies the value of the "text" property for objects like static text, check box or radio box.
+GetLayer	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1497	internal: Font		Specifies the picture layer in which the object is located.
+GetActualPointLeft	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1498	internal: Geometry		Specifies the X value of the current position in a polygon or polygon line.
+GetActualPointTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1499	internal: Geometry		Specifies the Y value of the current position in a polygon or polygon line.
+GetBoxCount	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1499	internal: Geometry		Specifies the number of fields for check boxes and radio boxes.
+GetDirection	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1500	internal: Geometry		Specifies the bar direction for bar objects.
+GetEndAngle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1501	internal: Geometry		Specifies the end angle of circle and ellipse segments and circle and elliptical arcs.
+GetGrid	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1501	internal: Geometry		Specifies whether the grid is activated in the graphics area of Graphics Designer.
+GetGridHeight	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1502	internal: Geometry		Specifies the height of the grid in the graphics area of Graphics Designer.
+GetGridWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1503	internal: Geometry		Specifies the width of the grid in the graphics area of Graphics Designer.
+GetHeight	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1503	internal: Geometry	1960	Specifies the height of the rectangle framing an object.
+GetLeft	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1504	internal: Geometry	1962	Specifies the X position of the upper left corner of the rectangle framing an object.
+GetPointCount	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1505	internal: Geometry		Specifies the number of corners of a polygon or in a polygon line.
+GetRadius	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1505	internal: Geometry		Specifies the radius of a circle, circle segment or arc.
+GetRadiusHeight	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1506	internal: Geometry		Specifies the radius of an ellipse, ellipse segment or elliptical arc in a vertical direction.
+GetRadiusWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1506	internal: Geometry		Specifies the radius of an ellipse, ellipse segment or elliptical arc in a horizontal direction.
+GetReferenceRotationLeft	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1507	internal: Geometry		Specifies the X value of the rotation reference (central axis about which the object can be rotated) for lines
+GetReferenceRotationTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1508	internal: Geometry		Specifies the Y value of the rotation reference (central axis about which the object can be rotated) for lines
+GetRotationAngle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1509	internal: Geometry		Specifies the angle of rotation about the central axis for lines, polygons and polylines.
+GetRoundCornerHeight	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1509	internal: Geometry		Specifies the radius of the rounded corner of a rectangle vertically.
+GetRoundCornerWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1510	internal: Geometry		Specifies the radius of the rounded corner of a rectangle horizontally.
+GetStartAngle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1511	internal: Geometry		Specifies the start angle of circle and ellipse segments and circle and elliptical arcs.
+GetTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1511	internal: Geometry	1997	Specifies the Y position of the upper left corner of the rectangle framing an object.
+GetWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1512	internal: Geometry	1999	Specifies the width of the rectangle framing an object.
+GetZeroPoint	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1513	internal: Geometry		When using bar objects, it indicates the zero point.
+GetAssignments	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1514	internal: i_o		Assignment of text to the value range of lists
+GetAssumeOnExit	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1515	internal: i_o		Specifies for I/O fields whether the entered value is assumed upon exiting the field.
+GetAssumeOnFull	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1515	internal: i_o		Specifies for I/O fields whether the entered value is assumed on completion of input.
+GetBitNumber	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1516	internal: i_o		Specifies the relevant bit in the output value for the "bit" list type.
+GetClearOnError	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1517	internal: i_o		Specifies for I/O fields whether deletion of the content in case of input errors is activated.
+GetClearOnNew	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1518	internal: i_o		Specifies for I/O fields whether deletion of the content on new input is activated.
+GetDataFormat	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1518	internal: i_o		Specifies the data type of the field content for I/O fields.
+GetHiddenInput	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1519	internal: i_o	1961	Specifies whether hidden input is activated for I/O fields.
+GetInputValueChar	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1520	internal: i_o		Specifies the input value in the data type "char" for I/O fields.
+GetInputValueDouble	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1521	internal: i_o		Specifies the input value in the data type "double" for I/O fields.
+GetListType	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1521	internal: i_o		Specifies the list type for the "text list" object.
+GetNumberLines	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1522	internal: i_o		Specifies the number of visible lines for the "text list" object.
+GetOutputFormat	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1523	internal: i_o		Specifies the output format for I/O fields.
+GetOutputValueChar	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1523	internal: i_o		Determines the output value in the data type "char" for I/O fields.
+GetOutputValueDouble	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1524	internal: i_o	1966	Determines the output value in the data type "double" for I/O fields.
+GetAlarmHigh	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1525	internal: Limits	1952	Specifies the upper alarm limit for bar objects.
+GetAlarmLow	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1526	internal: Limits		Specifies the lower alarm limit for bar objects.
+GetCheckAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1527	internal: Limits		When using bar objects, it specifies whether the upper alarm limit is monitored.
+GetCheckAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1527	internal: Limits		When using bar objects, it specifies whether the lower alarm limit is monitored.
+GetCheckLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1528	internal: Limits		When using bar objects, it specifies whether the upper limit value reserve 4 is monitored.
+GetCheckLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1529	internal: Limits		When using bar objects, it specifies whether the upper limit value reserve 5 is monitored.
+GetCheckLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1530	internal: Limits		When using bar objects, it specifies whether the lower limit value reserve 4 is monitored.
+GetCheckLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1530	internal: Limits		When using bar objects, it specifies whether the lower limit value reserve 5 is monitored.
+GetCheckToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1531	internal: Limits		When using bar objects, it specifies whether the upper tolerance limit is monitored.
+GetCheckToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1532	internal: Limits		When using bar objects, it specifies whether the lower tolerance limit is monitored.
+GetCheckWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1533	internal: Limits		When using bar objects, it specifies whether the upper warning limit is monitored.
+GetCheckWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1534	internal: Limits		When using bar objects, it specifies whether the lower warning limit is monitored.
+GetColorAlarmHigh	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1534	internal: Limits		Specifies the bar color for bar objects upon reaching the upper alarm limit.
+GetColorAlarmLow	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1535	internal: Limits		Specifies the bar color for bar objects upon reaching the lower alarm limit.
+GetColorLimitHigh4	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1536	internal: Limits		Specifies the bar color for bar objects upon reaching the upper limit reserve 4.
+GetColorLimitHigh5	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1536	internal: Limits		Specifies the bar color for bar objects upon reaching the upper limit reserve 5.
+GetColorLimitLow4	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1537	internal: Limits		Specifies the bar color for bar objects upon reaching the lower limit reserve 4.
+GetColorLimitLow5	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1538	internal: Limits		Specifies the bar color for bar objects upon reaching the lower limit reserve 5.
+GetColorToleranceHigh	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1539	internal: Limits		Specifies the bar color for bar objects upon reaching the upper tolerance limit.
+GetColorToleranceLow	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1539	internal: Limits		Specifies the bar color for bar objects upon reaching the lower tolerance limit.
+GetColorWarningHigh	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1540	internal: Limits		Specifies the bar color for bar objects upon reaching the upper warning limit limit.
+GetColorWarningLow	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1541	internal: Limits		Specifies the bar color for bar objects upon reaching the lower warning limit.
+GetLimitHigh4	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1541	internal: Limits		Specifies the upper limit value for reserve 4 for bar objects.
+GetLimitHigh5	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1542	internal: Limits		Specifies the upper limit value for reserve 5 for bar objects.
+GetLimitLow4	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1543	internal: Limits		Specifies the low limit value for reserve 4 for bar objects.
+GetLimitLow5	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1543	internal: Limits		Specifies the low limit value for reserve 5 for bar objects.
+GetLimitMax	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1544	internal: Limits		Specifies the upper limit value for I/O fields.
+GetLimitMin	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1545	internal: Limits		Specifies the low limit value for I/O fields.
+GetMarker	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1545	internal: Limits	1966	When using bar objects, it specifies whether the limit marker is displayed.
+GetToleranceHigh	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1546	internal: Limits		Specifies the upper tolerance limit for bar objects.
+GetToleranceLow	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1547	internal: Limits		Specifies the lower tolerance limit for bar objects.
+GetTypeAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1548	internal: Limits		Specifies for bar objects whether the upper alarm limit is given in percentages or absolute terms.
+GetTypeAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1548	internal: Limits		Specifies for bar objects whether the lower alarm limit is given in percentages or absolute terms.
+GetTypeLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1549	internal: Limits		Specifies for bar objects whether the upper limit reserve 4 is given in percentages or absolute terms.
+GetTypeLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1550	internal: Limits		Specifies for bar objects whether the upper limit reserve 5 is given in percentages or absolute terms.
+GetTypeLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1551	internal: Limits		Specifies for bar objects whether the lower limit reserve 4 is given in percentages or absolute terms.
+GetTypeLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1552	internal: Limits		Specifies for bar objects whether the lower limit reserve 5 is given in percentages or absolute terms.
+GetTypeToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1552	internal: Limits		Specifies for bar objects whether the upper tolerance limit is given in percentages or absolute terms.
+GetTypeToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1553	internal: Limits		Specifies for bar objects whether the lower tolerance limit is given in percentages or absolute terms.
+GetTypeWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1554	internal: Limits		Specifies for bar objects whether the upper warning limit is given in percentages or absolute terms.
+GetTypeWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1555	internal: Limits		Specifies for bar objects whether the lower warning limit is given in percentages or absolute terms.
+GetWarningHigh	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1556	internal: Limits		Specifies the upper warning limit for bar objects.
+GetWarningLow	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1556	internal: Limits		Specifies the lower warning limit for bar objects.
+GetLink	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, LPLINKINFO *pLink	1557	internal: Link	1963	Specifies the current tag connection of object properties.
+GetAdaptBorder	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1559	internal: Miscs		Specifies for static texts, I/O fields, check boxes and radio boxes whether the border of the field is to be d
+GetAdaptPicture	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1559	internal: Miscs		Specifies for picture windows whether the picture is to be adapted to the window size.
+GetAdaptSize	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1560	internal: Miscs		Specifies for picture windows whether the window is to be adapted.
+GetAverage	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1561	internal: Miscs		When using bar objects, it specifies whether value averaging is activated.
+GetBoxType	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1562	internal: Miscs		Specifies the field type (input field, output field, input/output field) for I/O fields.
+GetCaption	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1562	internal: Miscs		Specifies whether a picture or application window has a title.
+GetCloseButton	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1563	internal: Miscs		When using a picture window, it specifies whether the window can be closed.
+GetColorChangeType	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1564	internal: Miscs		When using bar objects, it specifies whether the color change upon reaching a limit value only affects a bar s
+GetCursorControl	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1565	internal: Miscs		Specifies whether cursor control is activated for I/O fields.
+GetCursorMode	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1566	internal: Miscs		Specifies whether the cursor mode for the picture is alpha cursor or tab order cursor.
+GetEditAtOnce	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1566	internal: Miscs		Specifies whether the "Immediate input" property is activated for I/O fields.
+GetExtendedOperation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1567	internal: Miscs		Specifies whether the "Extended operation" property is activated for slider objects.
+GetHotkey	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1568	internal: Miscs		Specifies the key combination for check boxes.
+GetHysteresis	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1568	internal: Miscs		When using bar objects, it specifies whether the display appears with or without hysteresis.
+GetHysteresisRange	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1569	internal: Miscs		Specifies the hysteresis value in the display for bar objects.
+GetLanguageSwitch	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1570	internal: Miscs		Specifies fot the "Text list" object whether the assignment texts are to be stored in the text library or in t
+GetLastChange	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1571	internal: Miscs		Specifies the date when the picture was last changed.
+GetMax	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1571	internal: Miscs		Specifies the maximum value for bar and slider objects.
+GetMaximizeButton	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1572	internal: Miscs		Specifies for picture or application windows whether the window can be maximized.
+GetMin	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1573	internal: Miscs		Specifies the minimum value for bar and slider objects.
+GetMoveable	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1573	internal: Miscs		Specifies for picture or application windows whether the window can be moved.
+GetOffsetLeft	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1574	internal: Miscs		Specifies the horizontal picture distance from the left window border for picture windows.
+GetOffsetTop	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1575	internal: Miscs		Specifies the vertical picture distance from the upper window border for picture windows.
+GetOnTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1575	internal: Miscs		Specifies for picture or application windows whether the window is always in the foreground.
+GetOperation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1576	internal: Miscs		Specifies whether the object can be operated.
+GetOperationMessage	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1577	internal: Miscs		Specifies for I/O fields, check boxes, radio boxes or sliders whether a message is output following operation.
+GetOperationReport	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1578	internal: Miscs		Specifies for all objects except application and picture windows and OLE control whether the reason for the op
+GetPasswordLevel	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1579	internal: Miscs		Specifies the authorization level for the operation of the object for all objects except application and pictu
+GetPictureName	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1579	internal: Miscs	1969	Returns the name of the picture currently displayed in the picture window.
+GetProcess	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1580	internal: Miscs		Specifies the default setting value for the process value to be displayed for bar and slider objects.
+GetScrollBars	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1581	internal: Miscs		Specifies for picture windows whether the window has a scroll bar.
+GetServerName	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1582	internal: Miscs		Specifies the default setting for the process value to be displayed for OLE control and OLE object.
+GetSizeable	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1583	internal: Miscs		Specifies for application or picture windows whether the window size can be changed.
+GetSmallChange	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1583	internal: Miscs		Specifies the number of steps for slider objects by which the slider is shifted by a mouse click.
+GetTagPrefix	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1584	internal: Miscs	1990	Returns the tag prefix of a picture window.
+GetTextList	char*	"lpszPictureName", "lpszObjectName"	1585	internal: Miscs		Returns the name of the text list linked to an object.
+GetTextListSort	long int	"lpszPictureName", "lpszObjectName"	1586	internal: Miscs		Returns the sorting of the text list linked to an object. (syntax line names it GetTextListSortType)
+GetTrend	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1586	internal: Miscs		When using bar objects, it specifies whether the trend display is activated.
+GetUpdateCycle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1587	internal: Miscs		Specifies the update cycle for the entire picture.
+GetUserData		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1588	internal: Miscs		Returns the value of the object property "User data".
+GetVisible	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1589	internal: Miscs	1998	Specifies whether the object is displayed.
+GetWindowBorder	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1590	internal: Miscs		Specifies for application or picture windows whether the object is displayed with a border.
+GetZeroPointValue	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1590	internal: Miscs		Specifies the absolute value of the zero point for bar objects.
+GetZoom	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1591	internal: Miscs		Specifies the scaling factor for picture windos.
+GetPosition	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1592	internal: OLE_control	1971	Specifies the position of the slider for OCX slider objects.
+GetRangeMax	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1593	internal: OLE_control	1973	Specifies the adjustment range "Max" for OCX slider objects.
+GetRangeMin	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1593	internal: OLE_control	1973	Specifies the adjustment range "Min" for OCX slider objects.
+GetPicDeactReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1594	internal: Pictures		Specifies whether the picture for the "deactivated" status is referenced for round buttons.
+GetPicDeactTransparent	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1595	internal: Pictures		Specifies the transparent color for the "deactivated" status of round buttons.
+GetPicDeactUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1596	internal: Pictures		Specifies whether the transparent color for the "deactivated" status is used for round buttons.
+GetPicDownReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1597	internal: Pictures		Specifies whether the picture for the "On/pressed" status is referenced for round buttons.
+GetPicDownTransparent	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1597	internal: Pictures		Specifies the transparent color for the "On/pressed" status of round buttons.
+GetPicDownUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1598	internal: Pictures		Specifies whether the transparent color for the "On/pressed" status is used for round buttons.
+GetPicReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1599	internal: Pictures		When using graphic objects, it specifies whether the picture is referenced.
+GetPicTransColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1599	internal: Pictures		Specifies the transparent color for a background picture for graphic objects.
+GetPictureDeactivated	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1600	internal: Pictures		Specifies the picture name for the "deactivated" status of round buttons.
+GetPictureDown	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1601	internal: Pictures	1968	Specifies the picture name for the "On/pressed" status of round buttons.
+GetPictureUp	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1602	internal: Pictures	1970	Specifies the picture name for the "Off/not pressed" status of round buttons.
+GetPicUpReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1603	internal: Pictures		Specifies whether the picture for the "Off/not pressed" status is referenced for round buttons.
+GetPicUpTransparent	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1604	internal: Pictures		Specifies the transparent color for the "Off/not pressed" status of round buttons.
+GetPicUpUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1604	internal: Pictures		Specifies whether the transparent color for the "Off/not pressed" status is used for round buttons.
+GetPicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1605	internal: Pictures		When using graphic objects, it specifies whether the transparent color is used for a background picture.
+GetPropBOOL	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName	1606	internal: Property	1971	Specifies the current status of a property of the data type "BOOL".
+GetPropChar	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName	1607	internal: Property	1972	Specifies the current status of a property of the data type "char".
+GetPropDouble	double	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName	1608	internal: Property		Specifies the current status of a property of the data type "double".
+GetPropWord	long	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName	1608	internal: Property		Specifies the current status of a property of the data type "long".
+GetBasePicReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1609	internal: State		Specifies whether the basic picture is referenced for the status display.
+GetBasePicTransColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1610	internal: State		Specifies the transparent color of the basic picture for the status display.
+GetBasePicture	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1611	internal: State		Specifies the basic picture name fur the status display.
+GetBasePicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1612	internal: State		When using the status display, it specifies whether the transparent color is used for the basic picture.
+GetFlashFlashPicture	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1612	internal: State		Specifies whether the flash picture of the status display is animated dynamically or statically.
+GetFlashPicReferenced	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1613	internal: State		Specifies whether the flash picture is referenced for the status display.
+GetFlashPicTransColor	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1614	internal: State		Specifies the transparent color of the flash picture for the status display.
+GetFlashPicture	char*	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1614	internal: State		Specifies the flash picture name for the status display.
+GetFlashPicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1615	internal: State		When using the status display, it specifies whether the transparent color is used for the flash picture.
+GetFlashRateFlashPic	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1616	internal: State	1957	Specifies the flash frequency of the flash picture for the status display.
+GetIndex	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1617	internal: State		Specifies the index of the current position in a polygon or polygon line.
+GetBackBorderWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1618	internal: Style		Specifies the frame width of 3D frames and slider objects.
+GetBorderEndStyle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1619	internal: Style		Specifies the type of line end.
+GetBorderStyle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1619	internal: Style	1953	Specifies the line or border style.
+GetBorderWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1620	internal: Style		Specifies the line or border line width.
+GetBoxAlignment	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1621	internal: Style		Specifies the arrangement of controls (left or right justified) in check boxes or radio boxes.
+GetFillStyle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1621	internal: Style	1955	Specifies the type of fill pattern.
+GetFillStyle2	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1622	internal: Style		Specifies the bar fill pattern for a bar graph.
+GetItemBorderStyle	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1623	internal: Style		Specifies the dividing line style for the "text list" object.
+GetItemBorderWidth	long int	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1624	internal: Style		Specifies the dividing line width for the "text list" object.
+GetPressed	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1624	internal: Style		Specifies for buttons or round buttons whether the switch setting is "pressed" or "not pressed".
+GetToggle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1625	internal: Style		Specifies for buttons or round buttons whether the switch is latchable or not.
+GetWindowsStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1626	internal: Style		Specifies whether buttons are to be displayed in Windows style.
+SetAlignment	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bAlignment	1627	internal: Axes		When using bar objects, it indicates whether the text is to the right or left of the bar.
+SetAxisSection	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dAxisSection	1628	internal: Axes		When using bar objects, it specifies the axis section, i.e.
+SetExponent	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bExponent	1629	internal: Axes		Sets the axis label display for bar objects (exponential/decimal).
+SetLeftComma	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lLeftComma	1630	internal: Axes		When using bar objects, it specifies the number of integers in the axis label.
+SetLongStrokesBold	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bLongStrokesBold	1631	internal: Axes		When using bar objects, it specifies whether the main division lines are bold or regular.
+SetLongStrokesOnly	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bLongStrokesOnly	1632	internal: Axes		When using bar objects, it specifies whether intermediate or only main division lines are used on the scale.
+SetLongStrokesSize	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lLongStrokesSize	1633	internal: Axes		When using bar objects, it specifies the length of the main division lines on the bar graph scale.
+SetRightComma	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRightComma	1634	internal: Axes		When using bar objects, it specifies the number of decimal places in the axis label.
+SetScaleTicks	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lScaleTicks	1635	internal: Axes		When using bar objects, it specifies the scale marks as number of scale sections.
+SetScaling	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bScaling	1636	internal: Axes	2014	Switches the bar graph scale of bar objects on or off.
+SetScalingType	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lScalingType	1636	internal: Axes		When using bar objects, it specifies the type of bar scaling.
+SetBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackColor	1638	internal: Color	2002	Sets the background color of the object.
+SetBackColor2	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackColor2	1639	internal: Color		Sets the bar color for bar objects.
+SetBackColor3	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackColor3	1640	internal: Color		Sets the bar background color for bar objects.
+SetBackColorBottom	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackColorBottom	1641	internal: Color		Sets the background color of the slider objects at the bottom right.
+SetBackColorTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackColorTop	1642	internal: Color		Sets the background color of the slider objects at the top left.
+SetBorderBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderBackColor	1643	internal: Color		Sets the background color of the lines or borders.
+SetBorderColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderColor	1644	internal: Color		Sets the color of the lines or borders.
+SetBorderColorBottom	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderColorBottom	1645	internal: Color		Sets the 3D border color at the bottom.
+SetBorderColorTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderColorTop	1646	internal: Color		Sets the 3D border color at the top.
+SetButtonColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lButtonColor	1647	internal: Color		Sets the button color of slider objects.
+SetColorBottom	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorBottom	1648	internal: Color		When using slider objects, it sets the color of the bottom limit.
+SetColorTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorTop	1649	internal: Color		When using slider objects, it sets the color of the top limit.
+SetFillColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFillColor	1650	internal: Color		Sets the color of the fill pattern.
+SetForeColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lForeColor	1651	internal: Color		Sets the font color.
+SetForecolorDisabled		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lForeColor	1652	internal: Color		Sets the text color if the object is not active.
+SetForecolorDisabledShadow		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lForeColor	1652	internal: Color		Sets the color of the text shadow if the object is not active.
+SetItemBorderBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lItemBorderBackColor	1653	internal: Color		Sets the background color of the separating line for the "text list" object.
+SetItemBorderColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lItemBorderColor	1654	internal: Color		Sets the color of the dividing line for the "text list" object.
+SetScaleColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lScaleColor	1655	internal: Color		Sets the scale color for bar objects.
+SetSelBGColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lSelBGColor	1656	internal: Color		Sets the background color of the selected entry for the "text list" object.
+SetSelTextColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lSelTextColor	1657	internal: Color		Sets the font color of a selected entry for the "text list" object.
+SetTrendColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lTrendColor	1658	internal: Color		Sets the trend color for bar objects.
+SetUnselBGColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lUnselBGColor	1659	internal: Color		Sets the background color of non-selected entries for the "text list" object.
+SetUnselTextColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lUnselTextColor	1660	internal: Color		Sets the font color of non-selected entries for the "text list" object.
+SetFilling	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFilling	1661	internal: Fill	2005	Activates or deactivates dynamic filling with background color.
+SetFillingIndex	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFillingIndex	1662	internal: Fill	2005	Sets the fill level.
+SetBackFlashColorOff	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackFlashColorOff	1663	internal: Flash		Sets the background flash color for the deactivated status.
+SetBackFlashColorOn	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackFlashColorOn	1664	internal: Flash		Sets the background flash color for the activated status.
+SetBorderFlashColorOff	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderFlashColorOff	1665	internal: Flash		Sets the border or line flashing color for the deactivated status.
+SetBorderFlashColorOn	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderFlashColorOn	1666	internal: Flash		Sets the border or line flashing color for the activated status.
+SetFlashBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFlashBackColor	1667	internal: Flash	2006	Activates or deactivates background flashing.
+SetFlashBorderColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFlashBorderColor	1667	internal: Flash		Activates or deactivates flashing of the border or line.
+SetFlashForeColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFlashForeColor	1668	internal: Flash		Activates or deactivates font flashing.
+SetFlashRateBackColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFlashRateBackColor	1669	internal: Flash		Sets the flash frequency of the background.
+SetFlashRateBorderColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFlashRateBorderColor	1670	internal: Flash		Sets the flash frequency of the line or border.
+SetFlashRateForeColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFlashRateForeColor	1671	internal: Flash		Sets the flash frequency of the font.
+SetForeFlashColorOff	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lForeFlashColorOff	1672	internal: Flash		Sets the font flash color for the deactivated status.
+SetForeFlashColorOn	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lForeFlashColorOn	1673	internal: Flash		Sets the font flash color for the activated status.
+Set_Focus	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName	1674	internal: Focus		Sets the focus on the specified object.
+SetAlignmentLeft	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lAlignmentLeft	1675	internal: Font		Sets the horizontal text alignment (left, centered, right).
+SetAlignmentTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lAlignmentTop	1676	internal: Font		Sets the vertical text alignment (top, centered, bottom).
+SetFontBold	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFontBold	1677	internal: Font	2007	Switches the bold font on or off.
+SetFontItalic	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFontItalic	1678	internal: Font		Switches the italic font on or off.
+SetFontName	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szFontName	1679	internal: Font		Sets a font.
+SetFontSize	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFontSize	1680	internal: Font	2008	Sets the font size.
+SetFontUnderline	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFontUnderline	1681	internal: Font		Switches the underlined font on or off.
+SetOrientation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bOrientation	1681	internal: Font		Defines the text orientation (vertical/horizontal).
+SetText	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szText	1682	internal: Font	2024	Sets the value of the "text" property for objects like static text, check box or radio box.
+SetActualPointLeft	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lActualPointLeft	1684	internal: Geometry		Sets the X value for the current point of a polygon or polygon line.
+SetActualPointTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lActualPointTop	1685	internal: Geometry		Sets the Y value for the current point of a polygon or polygon line.
+SetBoxCount	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBoxCount	1686	internal: Geometry		Sets the number of fields in a check box or radio box.
+SetDirection	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lDirection	1687	internal: Geometry		Sets the bar direction for bar objects.
+SetEndAngle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lEndAngle	1688	internal: Geometry		Sets the end angle of circle and ellipse segments and circle and elliptical arcs.
+SetHeight	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lHeight	1688	internal: Geometry	2008	Sets the height of the rectangle framing an object.
+SetLeft	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lLeft	1689	internal: Geometry	2009	Sets the X value of the upper left corner of the rectangle framing an object
+SetPointCount	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPointCount	1690	internal: Geometry		Sets the number of corners of a polygon or in a polygon line.
+SetRadius	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRadius	1691	internal: Geometry		Sets the radius of a circle, circle segment or arc.
+SetRadiusHeight	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRadiusHeight	1692	internal: Geometry		Sets the radius of an ellipse, ellipse segment or elliptical arc in vertical direction.
+SetRadiusWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRadiusWidth	1693	internal: Geometry		Sets the radius of an ellipse, ellipse segment or elliptical arc in horizontal direction.
+SetReferenceRotationLeft	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lReferenceRotationLeft	1694	internal: Geometry		Sets the X value of the rotation reference (central axis about which the object can be rotated) for lines, pol
+SetReferenceRotationTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lReferenceRotationTop	1695	internal: Geometry		Sets the Y value of the rotation reference (central axis about which the object can be rotated) for lines, pol
+SetRotationAngle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRotationAngle	1696	internal: Geometry		Sets the angle of rotation about the central axis for lines, polygons and polylines.
+SetRoundCornerHeight	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRoundCornerHeight	1696	internal: Geometry		Specifies the radius of the rounded corner of a rectangle vertically.
+SetRoundCornerWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRoundCornerWidth	1697	internal: Geometry		Specifies the radius of the rounded corner of a rectangle horizontally.
+SetStartAngle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lStartAngle	1698	internal: Geometry		Sets the start angle of circle and ellipse segments and circle and elliptical arcs.
+SetTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lTop	1699	internal: Geometry	2024	Sets the Y value of the upper left corner of the rectangle framing an object.
+SetWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lWidth	1700	internal: Geometry	2025	Sets the width of the rectangle framing an object.
+SetZeroPoint	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lZeroPoint	1701	internal: Geometry		Sets the zero point for bar objects.
+SetAssumeOnExit	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bAssumeOnExit	1702	internal: i_o		Specifies for I/O fields whether the entered value is assumed upon exiting the field.
+SetAssumeOnFull	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bAssumeOnFull	1703	internal: i_o		Specifies for I/O fields whether the entered value is assumed on completion of input.
+SetBitNumber	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBitNumber	1704	internal: i_o		Sets the relevant bit in the output value for the "bit" list type.
+SetClearOnError	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bClearOnError	1705	internal: i_o		Specifies for I/O fields whether deletion of the content in case of input errors is activated.
+SetClearOnNew	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bClearOnNew	1706	internal: i_o		Specifies the deletion of the content in case of new inputs for I/O fields.
+SetHiddenInput	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bHiddenInput	1707	internal: i_o	2008	Controls the hidden input for I/O fields.
+SetNumberLines	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lNumberLines	1707	internal: i_o		Sets the number of visible lines lines for the "text list" object.
+SetOutputValueChar	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szOutputValueChar	1708	internal: i_o		Sets a pointer to the output value for I/O fields
+SetOutputValueDouble	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dOutputValueDouble	1709	internal: i_o	2011	Sets the output value for I/O fields.
+SetAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dAlarmHigh	1710	internal: Limits	2002	Sets the upper alarm limit for bar objects.
+SetAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dAlarmLow	1711	internal: Limits		Sets the lower alarm limit for bar objects.
+SetCheckAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckAlarmHigh	1712	internal: Limits		Controls the monitoring of the upper alarm limit for bar objects.
+SetCheckAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckAlarmLow	1713	internal: Limits		Controls the monitoring of the lower alarm limit for bar objects.
+SetCheckLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckLimitHigh4	1714	internal: Limits		Controls the monitoring of the upper limit value reserve 4 for bar objects.
+SetCheckLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckLimitHigh5	1715	internal: Limits		Controls the monitoring of the upper limit value reserve 5 for bar objects.
+SetCheckLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckLimitLow4	1716	internal: Limits		Controls the monitoring of the lower limit value reserve 4 for bar objects.
+SetCheckLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckLimitLow5	1716	internal: Limits		Controls the monitoring of the lower limit value reserve 5 for bar objects.
+SetCheckToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckToleranceHigh	1717	internal: Limits		Controls the monitoring of the upper tolerance limit for bar objects.
+SetCheckToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckToleranceLow	1718	internal: Limits		Controls the monitoring of the lower tolerance limit for bar objects.
+SetCheckWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckWarningHigh	1719	internal: Limits		Controls the monitoring of the upper warning limit for bar objects.
+SetCheckWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCheckWarningLow	1720	internal: Limits		Controls the monitoring of the lower warning limit for bar objects.
+SetColorAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorAlarmHigh	1721	internal: Limits		Sets the bar color for bar objects upon reaching the upper alarm limit.
+SetColorAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorAlarmLow	1722	internal: Limits		Sets the bar color for bar objects upon reaching the lower alarm limit.
+SetColorLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorLimitHigh4	1723	internal: Limits		Sets the bar color for bar objects upon reaching the upper limit reserve 4.
+SetColorLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorLimitHigh5	1724	internal: Limits		Sets the bar color for bar objects upon reaching the upper limit reserve 5.
+SetColorLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorLimitLow4	1725	internal: Limits		Sets the bar color for bar objects upon reaching the lower limit reserve 4.
+SetColorLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorLimitLow5	1726	internal: Limits		Sets the bar color for bar objects upon reaching the lower limit reserve 5.
+SetColorToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorToleranceHigh	1727	internal: Limits		Sets the bar color for bar objects upon reaching the upper tolerance limit.
+SetColorToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorToleranceLow	1728	internal: Limits		Sets the bar color for bar objects upon reaching the lower tolerance limit.
+SetColorWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorWarningHigh	1729	internal: Limits		Sets the bar color for bar objects upon reaching the upper warning limit.
+SetColorWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lColorWarningLow	1730	internal: Limits		Sets the bar color for bar objects upon reaching the lower warning limit.
+SetLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitHigh4	1731	internal: Limits		Sets the high limit value for reserve 4 for bar objects.
+SetLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitHigh5	1731	internal: Limits		Sets the high limit value for reserve 5 for bar objects.
+SetLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitLow4	1732	internal: Limits		Sets the low limit value for reserve 4 for bar objects.
+SetLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitLow5	1733	internal: Limits		Sets the low limit value for reserve 5 for bar objects.
+SetLimitMax	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitMax	1734	internal: Limits		Sets the high limit value for I/O fields.
+SetLimitMin	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dLimitMin	1735	internal: Limits		Sets the low limit value for I/O fields.
+SetMarker	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bMarker	1736	internal: Limits	2010	Controls the limit marker display for bar objects.
+SetToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dToleranceHigh	1737	internal: Limits		Sets the upper tolerance limit for bar objects.
+SetToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dToleranceLow	1737	internal: Limits		Sets the lower tolerance limit for bar objects.
+SetTypeAlarmHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeAlarmHigh	1738	internal: Limits		Specifies for bar objects whether the upper alarm limit is given in percentages or absolute terms.
+SetTypeAlarmLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeAlarmLow	1739	internal: Limits		Specifies for bar objects whether the lower alarm limit is given in percentages or absolute terms.
+SetTypeLimitHigh4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeLimitHigh4	1740	internal: Limits		Specifies for bar objects whether the upper limit for reserve 4 is given in percentages or absolute terms.
+SetTypeLimitHigh5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeLimitHigh5	1741	internal: Limits		Specifies for bar objects whether the upper limit for reserve 5 is given in percentages or absolute terms.
+SetTypeLimitLow4	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeLimitLow4	1742	internal: Limits		Specifies for bar objects whether the lower limit for reserve 4 is given in percentages or absolute terms.
+SetTypeLimitLow5	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeLimitLow5	1743	internal: Limits		Specifies for bar objects whether the lower limit for reserve 5 is given in percentages or absolute terms.
+SetTypeToleranceHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeToleranceHigh	1744	internal: Limits		Specifies for bar objects whether the high tolerance limit is given in percentages or absolute terms.
+SetTypeToleranceLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeToleranceLow	1745	internal: Limits		Specifies for bar objects whether the lower tolerance limit is given in percentages or absolute terms.
+SetTypeWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeWarningHigh	1746	internal: Limits		Specifies for bar objects whether the upper warning limit is given in percentages or absolute terms.
+SetTypeWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTypeWarningLow	1747	internal: Limits		Specifies for bar objects whether the lower warning limit is given in percentages or absolute terms.
+SetWarningHigh	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dWarningHigh	1748	internal: Limits		Sets the upper warning limit for bar objects.
+SetWarningLow	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dWarningLow	1749	internal: Limits		Sets the lower warning limit for bar objects.
+SetLink	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, LPLINKINFO *pLink	1750	internal: Link	2010	Creating a tag connection of object properties
+SetAverage	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bAverage	1752	internal: Miscs		Controls the averaging of bar objects.
+SetBoxType	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBoxType	1753	internal: Miscs		Specifies the field type (input field, output field, input/output field) for an I/O object.
+SetColorChangeType	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bColorChangeType	1754	internal: Miscs		When using bar objects, it defines whether the color change upon reaching a limit value only affects a bar seg
+SetCursorControl	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCursorControl	1755	internal: Miscs		Sets the cursor control for I/O fields.
+SetCursorMode	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bCursorMode	1756	internal: Miscs		Sets the cursor control for pictures.
+SetEditAtOnce	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bEditAtOnce	1757	internal: Miscs		Specifies whether the "Immediate input" property is activated for I/O fields.
+SetExtendedOperation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bExtendedOperation	1757	internal: Miscs		Controls the "Extended operation" property of slider objects.
+SetHysteresis	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bHysteresis	1758	internal: Miscs		When using bar objects, it specifies whether the display appears with or without hysteresis.
+SetHysteresisRange	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dHysteresisRange	1759	internal: Miscs		Sets the hysteresis value in the display for bar objects.
+SetMax	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dMax	1760	internal: Miscs		Sets the maximum value for bar and slider objects.
+SetMin	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dMin	1761	internal: Miscs		Sets the minimum value for bar and slider objects.
+SetOffsetLeft	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lOffsetLeft	1761	internal: Miscs		Sets the horizontal picture distance from the left window border for picture windows.
+SetOffsetTop	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lOffsetTop	1762	internal: Miscs		Sets the vertical picture distance from the upper window border for picture windows.
+SetOperation	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bOperation	1763	internal: Miscs		Controls the operability of the objects.
+SetOperationMessage	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bOperationMessage	1764	internal: Miscs		Controls the output of a message when operating the objects "I/O field", "Check box", "Radio box" and "Slider"
+SetOperationReport	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bOperationReport	1765	internal: Miscs		Controls the logging of the operating reason for all objects except application and picture windows and OLE co
+SetPasswordLevel	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPasswordLevel	1766	internal: Miscs		Defines the authorization level for operating objects for all objects except application and picture windows a
+SetPictureName	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szPictureName	1767	internal: Miscs	2012	Sets the name of the picture, which should be shown in a picture window or in a graphic object.
+SetProcess	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dProcess	1768	internal: Miscs		Specifies the default setting of the value to be displayed for bar and slider objects.
+SetSmallChange	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lSmallChange	1769	internal: Miscs		Sets the number of steps for slider objects by which the slider is shifted by a mouse click.
+SetTagPrefix	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName,char* szTagPrefix	1769	internal: Miscs	2020	This function sets the tag prefix of a picture window: In a picture window the "temperature" tag is requested 
+SetTextList	BOOL	"lpszPictureName", "lpszObjectName", "szTextListName"	1771	internal: Miscs		Links a text list with an object.
+SetTrend	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bTrend	1772	internal: Miscs		Controls the trend display for bar objects.
+SetUserData		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szValue	1773	internal: Miscs		Sets the value of the object property "User data".
+SetVisible	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bVisible	1774	internal: Miscs	2025	Controls the display of an object.
+SetZeroPointValue	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, double dZeroPointValue	1775	internal: Miscs		Sets the absolute value of the zero point for bar objects.
+SetZoom	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lZoom	1776	internal: Miscs		Sets the scaling factor for a picture window.
+SetPosition	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPosition	1777	internal: ol	2012	Sets the slider position of the OCX slider object.
+SetRangeMax	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRangeMax	1778	internal: ol	2014	Defines the adjustment range "Max" of the OCX slider object.
+SetRangeMin	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lRangeMin	1779	internal: ol	2014	Defines the adjustment range "Min" of the OCX slider object.
+SetPicDeactTransparent	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPicDeactTransparent	1780	internal: Pictures		Sets the transparent color for the "deactivated" status of a round button.
+SetPicDeactUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bPicDeactUseTransColor	1781	internal: Pictures		Controls the transparent color for the "deactivated" status of a round button.
+SetPicDownTransparent	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPicDownTransparent	1782	internal: Pictures		Sets the transparent color for the "On/pressed" status of a round button.
+SetPicDownUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bPicDownUseTransColor	1783	internal: Pictures		Controls the transparent color for the "On/pressed" status of a round button.
+SetPicTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPicTransColor	1784	internal: Pictures		Sets the transparent color of the background picture of a graphic object.
+SetPictureDeactivated	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szPictureDeactivated	1785	internal: Pictures		Specifies the picture name for the "deactivated" status of a round button.
+SetPictureDown	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szPictureDown	1786	internal: Pictures	2011	Specifies the picture name for the "On/pressed" status of a round button.
+SetPictureUp	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, char* szPictureUp	1787	internal: Pictures	2012	Specifies the picture name for the "Off/not pressed" status of a round button.
+SetPicUpTransparent	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lPicUpTransparent	1788	internal: Pictures		Sets the transparent color for the "Off/not pressed" status of a round button.
+SetPicUpUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bPicUpUseTransColor	1789	internal: Pictures		Controls the transparent color for the "Off/not pressed" status of a round button.
+SetPicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bPicUseTransColor	1789	internal: Pictures		Controls the transparent color of the background picture of a graphic object.
+SetPropBOOL	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, BOOL bValue	1791	internal: Property	2013	Sets a property with the value "bValue".
+SetPropChar	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, char* szValue	1792	internal: Property		Sets a property with the value the pointer "szValue" points to.
+SetPropDouble	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, double dValue	1793	internal: Property		Sets a property with the value "dValue".
+SetPropWord	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, long lValue	1794	internal: Property		Sets a property with the value "IValue".
+SetPropPaletteColor		LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, LPCTSTR lpszPropertyName, long int IndexValue) Example Sets the color that is configured as the index value 15 in the color palette as the color value of the "Background color (Backcolor)" object property. //Color from palette index 15 is read and set to BackColor SetPropPaletteColor("NewPdl3.PDL","Button2","BackColor", 15	1795	internal: Property		Sets the color value defined for an index value of the central color palette as the color value of an object p
+SetBasePicTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBasePicTransColor	1796	internal: State		Sets the transparent color of the basic picture for the status display.
+SetBasePicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bBasePicUseTransColor	1797	internal: State		Controls the transparent color of the basic picture for the status display.
+SetFlashFlashPicture	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFlashFlashPicture	1798	internal: State		Specifies whether the flash picture of the status display is animated dynamically or statically.
+SetFlashPicTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFlashPicTransColor	1799	internal: State		Sets the transparent color of the flash picture for a status display.
+SetFlashPicUseTransColor	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bFlashPicUseTransColor	1800	internal: State		Controls the transparent color of the flash picture for a status display.
+SetFlashRateFlashPic	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFlashRateFlashPic	1801	internal: State	2007	Sets the flash frequency of the flash picture for a status display.
+SetIndex	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lIndex	1802	internal: State		Sets the index of a polygon or polyline thus defining the current object point.
+SetBackBorderWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBackBorderWidth	1803	internal: Style		Sets the frame width of 3D frames and slider objects.
+SetBorderEndStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderEndStyle	1804	internal: Style	2003	Sets the type of line end.
+SetBorderStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderStyle	1805	internal: Style	2003	Sets the line or border style.
+SetBorderWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBorderWidth	1806	internal: Style		Sets the line or border line width.
+SetBoxAlignment	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lBoxAlignment	1806	internal: Style		Defines the arrangement of controls (left or right justified) in check boxes or radio boxes.
+SetFillStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFillStyle	1807	internal: Style	2005	Sets the type of fill pattern.
+SetFillStyle2	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lFillStyle2	1808	internal: Style		Sets the bar fill pattern for a bar graph.
+SetItemBorderStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lItemBorderStyle	1809	internal: Style		Sets the dividing line style for the "text list" object.
+SetItemBorderWidth	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, long int lItemBorderWidth	1810	internal: Style		Sets the dividing line width for the "text list" object.
+SetPressed	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bPressed	1811	internal: Style		Specifies for buttons or round buttons whether the switch setting is "pressed" or "not pressed".
+SetToggle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bToggle	1812	internal: Style		Specifies for buttons or round buttons whether the switch is latchable or not.
+SetWindowsStyle	BOOL	LPCTSTR lpszPictureName, LPCTSTR lpszObjectName, BOOL bWindowStyle	1813	internal: Style		Specifies whether buttons are to be displayed in Windows style.
+ClosePopup	BOOL	LPCTSTR lpszPictureWindowName	1813	internal: Style		Closes a popup screen
+OpenHomePicture	BOOL		1814	internal: Style		Opens the entered start picture.
+OpenNextPicture	BOOL		1814	internal: Style		WinCC saves the names of the pictures opened during runtime as well as the sequence in which these pictures we
+OpenPrevPicture	BOOL		1815	internal: Style		WinCC saves the names of the pictures opened during runtime as well as the sequence in which these pictures we
+OpenScreeninPopup	BOOL	LPCTSTR lpszScreenName, LPCTSTR lpszPictureWindowName, LPCTSTR lpszTagPrefix, long int lLeft, long int lTop, BOOL bCloseButtonIfNeeded, BOOL bTitleBarNeeded, BOOL bCloseIfOpen	1816	internal: Style		Opens a process picture as a popup screen.
+OpenStoredPicture	BOOL		1817	internal: Style		Opens the picture saved with the StorePicture function.
+StorePicture	BOOL		1818	internal: Style		Saves the current picture which can then be opened with the OpenStoredPicture function.
+getTagBitStateWait	BOOL	Tag Tag_Name, PDWORD lp_dwstate	1824	internal: tag		Determines the value of a tag of data type "Binary tag".
+GetTagByteStateWait	BYTE	Tag Tag_Name, PDWORD lp_dwstate	1825	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagCharStateWait	char*	Tag Tag_Name, PDWORD lp_dwstate	1826	internal: tag		Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDoubleStateWait	double	Tag Tag_Name, PDWORD lp_dwstate	1827	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWordStateWait	DWORD	Tag Tag_Name, PDWORD lp_dwstate	1828	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloatStateWait	float	Tag Tag_Name, PDWORD lp_dwstate	1828	internal: tag	1985	Determines the value of a tag of data type "32-bit floating point value".
+GetTagMultiStateWait	BOOL	DWORD* pdwState, const char* pFormat	1829	internal: tag	1988	The values and states of several tags are established and stored in the corresponding addresses in the specifi
+GetTagRawStateWait	BOOL	Tag Tag_Name, BYTE pValue, DWORD size, PDWORD lp_dwstate	1831	internal: tag	1992	Determines the value of a tag of data type "Raw data type".
+GetTagSByteStateWait	signed char	Tag Tag_Name, PDWORD lp_dwstate	1832	internal: tag	1994	Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWordStateWait	long	Tag Tag_Name, PDWORD lp_dwstate	1833	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWordStateWait	short	Tag Tag_Name, PDWORD lp_dwstate	1833	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagWordStateWait	WORD	Tag Tag_Name, PDWORD lp_dwstate	1834	internal: tag	1996	Determines the value of a tag of data type "unsigned 16 bit".
+GetTagBitState	BOOL	Tag Tag_Name, PDWORD lp_dwstate	1835	internal: tag		Determines the value of a tag of data type "Binary tag".
+GetTagByteState	BYTE	Tag Tag_Name, PDWORD lp_dwstate	1836	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagCharState	char*	Tag Tag_Name, PDWORD lp_dwstate	1837	internal: tag		Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDoubleState	double	Tag Tag_Name, PDWORD lp_dwstate	1838	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWordState	DWORD	Tag Tag_Name, PDWORD lp_dwstate	1838	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloatState	float	Tag Tag_Name, PDWORD lp_dwstate	1839	internal: tag		Determines the value of a tag of data type "32-bit floating point value".
+GetTagRawState	BOOL	Tag Tag_Name, BYTE* pValue, DWORD size, PDWORD lp_dwstate	1840	internal: tag		Determines the value of a tag of data type "Raw data type".
+GetTagSByteState	signed char	Tag Tag_Name, PDWORD lp_dwstate	1841	internal: tag		Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWordState	long	Tag Tag_Name, PDWORD lp_dwstate	1842	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWordState	short	Tag Tag_Name, PDWORD lp_dwstate	1843	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagWordState	WORD	Tag Tag_Name, PDWORD lp_dwstate	1843	internal: tag		Determines the value of a tag of data type "unsigned 16 bit".
+GetTagBitStateQCWait	BOOL	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1844	internal: tag		Determines the value of a tag of data type "Binary tag".
+GetTagByteStateQCWait	BYTE	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1845	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagCharStateQCWait	char*	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1846	internal: tag	1982	Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDoubleStateQCWait	double	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1847	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWordStateQCWait	DWORD	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1848	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloatStateQCWait	float	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1849	internal: tag	1984	Determines the value of a tag of data type "32-bit floating point value".
+GetTagMultiStateQCWait	BOOL	DWORD* pdwState, DWORD* pdwQualityCode, const char* pFormat	1850	internal: tag	1986	The values, states and quality codes are determined for several tags and are stored in the respective addresse
+GetTagRawStateQCWait	BOOL	Tag Tag_Name, BYTE pValue, DWORD size, PDWORD lp_dwstate, PDWORD pdwQualityCode	1852	internal: tag	1991	Determines the value of a tag of data type "Raw data type".
+GetTagSByteStateQCWait	signed char	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1853	internal: tag	1993	Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWordStateQCWait	long	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1854	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWordStateQCWait	short	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1855	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagValueStateQCWait	BOOL	LPDM_VARKEY lpdmVarKey, LPDM_VAR_UPDATE_STRUCTEX lpdmresult, LPCMN_ERROR lpdmError	1856	internal: tag		Enables the transfer of a value in the form of a variant.
+GetTagWordStateQCWait	WORD	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1857	internal: tag	1995	Determines the value of a tag of data type "unsigned 16 bit".
+GetTagBitStateQC	BOOL	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1858	internal: tag	1979	Determines the value of a tag of data type "Binary tag".
+GetTagByteStateQC	BYTE	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1859	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagCharStateQC	char*	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1860	internal: tag		Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDoubleStateQC	double	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1861	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWordStateQC	DWORD	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1862	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloatStateQC	float	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1863	internal: tag		Determines the value of a tag of data type "32-bit floating point value".
+GetTagRawStateQC	BOOL	Tag Tag_Name, BYTE* pValue, DWORD size, PDWORD lp_dwstate, PDWORD pdwQualityCode	1864	internal: tag		Determines the value of a tag of data type "Raw data type".
+GetTagSByteStateQC	signed char	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1865	internal: tag		Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWordStateQC	long	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1866	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWordStateQC	short	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1867	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagValueStateQC	BOOL	LPDM_VARKEY lpdmVarKey, LPDM_VAR_UPDATE_STRUCTEX lpdmresult, LPCMN_ERROR lpdmError	1868	internal: tag		Enables the transfer of a value in the form of a variant.
+GetTagWordStateQC	WORD	Tag Tag_Name, PDWORD lp_dwstate, PDWORD pdwQualityCode	1869	internal: tag		Determines the value of a tag of data type "unsigned 16 bit".
+GetTagBitWait	BOOL	Tag Tag_Name	1870	internal: tag		Determines the value of a tag of data type "Binary tag".
+GetTagByteWait	BYTE	Tag Tag_Name	1871	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagCharWait	char*	Tag Tag_Name	1871	internal: tag		Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDoubleWait	double	Tag Tag_Name	1872	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWordWait	DWORD	Tag Tag_Name	1873	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloatWait	float	Tag Tag_Name	1873	internal: tag		Determines the value of a tag of data type "32-bit floating point value".
+GetTagMultiWait	BOOL	const char* pFormat,...	1874	internal: tag	1989	The values of several tags are established and stored in the corresponding addresses in the specified format.
+GetTagRawWait	BOOL	Tag Tag_Name , BYTE pValue, DWORD size	1875	internal: tag		Determines the value of a tag of data type "Raw data type".
+GetTagSByteWait	signed char	Tag Tag_Name	1876	internal: tag		Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWordWait	long	Tag Tag_Name	1877	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWordWait	short	Tag Tag_Name	1878	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagValueWait	BOOL	LPDM_VARKEY lpdmVarKey, LPDM_VAR_UPDATE_STRUCT lpdmresult, LPCMN_ERROR lpdmError	1878	internal: tag		Enables the transfer of a value in the form of a variant.
+GetTagWordWait	WORD	Tag Tag_Name	1879	internal: tag		Determines the value of a tag of data type "unsigned 16 bit".
+GetTagBit	BOOL	Tag Tag_Name	1880	internal: tag	1978	Determines the value of a tag of data type "Binary tag".
+GetTagByte	BYTE	Tag Tag_Name	1881	internal: tag		Determines the value of a tag of data type "unsigned 8 bit".
+GetTagChar	char*	Tag Tag_Name	1881	internal: tag	1981	Determines the value of a tag of data type "8-bit text tag" or "16-bit text tag".
+GetTagDateTime	SYSTEMTIME	Tag Tag_Name	1882	internal: tag		Determines the value of a tag of data type "Date/Time".
+GetTagDouble	double	Tag Tag_Name	1882	internal: tag		Determines the value of a tag of data type "64-bit floating point value".
+GetTagDWord	DWORD	Tag Tag_Name	1883	internal: tag		Determines the value of a tag of data type "unsigned 32 bit".
+GetTagFloat	float	Tag Tag_Name	1884	internal: tag	1984	Determines the value of a tag of data type "32-bit floating point value".
+GetTagRaw	BOOL	Tag Tag_Name, BYTE* pValue, DWORD size	1885	internal: tag	1991	Determines the value of a tag of the data type "Raw data type".
+GetTagSByte	signed char	Tag Tag_Name	1886	internal: tag	1993	Determines the value of a tag of data type "signed 8 bit".
+GetTagSDWord	long	Tag Tag_Name	1886	internal: tag		Determines the value of a tag of data type "signed 32 bit".
+GetTagSWord	short	Tag Tag_Name	1887	internal: tag		Determines the value of a tag of data type "signed 16 bit".
+GetTagValue	BOOL	LPDM_VARKEY lpdmVarKey, LPDM_VAR_UPDATE_STRUCT lpdmresult, LPCMN_ERROR lpdmError	1888	internal: tag		Enables the transfer of a value in the form of a variant.
+GetTagWord	WORD	Tag Tag_Name	1889	internal: tag	1995	Determines the value of a tag of data type "unsigned 16 bit".
+SetTagBitStateWait	BOOL	Tag Tag_Name, short value, PDWORD lp_dwstate	1891	internal: tag		Sets the value of a tag of data type "Binary tag".
+SetTagByteStateWait	BOOL	Tag Tag_Name, BYTE value, PDWORD lp_dwstate	1892	internal: tag		Sets the value of a tag of the data type "unsigned 8 Bit".
+SetTagCharStateWait	BOOL	Tag Tag_Name, LPSTR value, PDWORD lp_dwstate	1893	internal: tag	2016	Sets the value of a tag of the data type " 8-bit text tag" or "16-bit text tag".
+SetTagDoubleStateWait	BOOL	Tag Tag_Name, double value, PDWORD lp_dwstate	1894	internal: tag		Defines the value of a tag of the data type "64-bit floating point value".
+SetTagDWordStateWait	BOOL	Tag Tag_Name, DWORD value, PDWORD lp_dwstate	1895	internal: tag		Sets the value of a tag of the data type "unsigned 32 Bit".
+SetTagFloatStateWait	BOOL	Tag Tag_Name, float value, PDWORD lp_dwstate	1896	internal: tag	2017	Defines the value of a tag of the data type "32-bit floating point value".
+SetTagMultiStateWait	BOOL	DWORD* pdwState, const char* pFormat,...	1898	internal: tag	2018	Sets the values of several tags.
+SetTagRawStateWait	BOOL	Tag Tag_Name, BYTE pValue, DWORD size, PDWORD lp_dwstate	1899	internal: tag	2021	Sets the value of a tag of the data type "Raw data type".
+SetTagSByteStateWait	BOOL	Tag Tag_Name, signed char value, PDWORD lp_dwstate	1900	internal: tag		Sets the value of a tag of the data type "signed 8 bit".
+SetTagSDWordStateWait	BOOL	Tag Tag_Name, long value, PDWORD lp_dwstate	1901	internal: tag		Sets the value of a tag of the data type "signed 32 bit".
+SetTagSWordStateWait	BOOL	Tag Tag_Name, short value, PDWORD lp_dwstate	1902	internal: tag		Sets the value of a tag of the data type "signed 16 bit".
+SetTagWordStateWait	BOOL	Tag Tag_Name, WORD value, PDWORD lp_dwstate	1903	internal: tag		Sets the value of a tag of the data type "unsigned 16 Bit".
+SetTagBitState	BOOL	Tag Tag_Name, short int value, PDWORD lp_dwstate	1904	internal: tag		Sets the value of a tag of data type "Binary tag".
+SetTagByteState	BOOL	Tag Tag_Name, BYTE value, PDWORD lp_dwstate	1905	internal: tag		Sets the value of a tag of the data type "unsigned 8 Bit".
+SetTagCharState	BOOL	Tag Tag_Name, LPSTR value, PDWORD lp_dwstate	1906	internal: tag		Sets the value of a tag of the data type " 8-bit text tag" or "16-bit text tag".
+SetTagDoubleState	BOOL	Tag Tag_Name, double value, PDWORD lp_dwstate	1907	internal: tag		Defines the value of a tag of the data type "64-bit floating point value".
+SetTagDWordState	BOOL	Tag Tag_Name, DWORD value, PDWORD lp_dwstate	1908	internal: tag		Sets the value of a tag of the data type "unsigned 32 Bit".
+SetTagFloatState	BOOL	Tag Tag_Name, float value, PDWORD lp_dwstate	1909	internal: tag		Defines the value of a tag of the data type "32-bit floating point value".
+SetTagRawState	BOOL	Tag Tag_Name, BYTE* pValue, DWORD size, PDWORD lp_dwstate	1910	internal: tag		Sets the value of a tag of the data type "Raw data type".
+SetTagSByteState	BOOL	Tag Tag_Name, signed char value, PDWORD lp_dwstate	1911	internal: tag		Sets the value of a tag of the data type "signed 8 bit".
+SetTagSDWordState	BOOL	Tag Tag_Name, long value, PDWORD lp_dwstate	1912	internal: tag		Sets the value of a tag of the data type "signed 32 bit".
+SetTagSWordState	BOOL	Tag Tag_Name, short value, PDWORD lp_dwstate	1913	internal: tag		Sets the value of a tag of the data type "signed 16 bit".
+SetTagWordState	BOOL	Tag Tag_Name, WORD value, PDWORD lp_dwstate	1914	internal: tag		Sets the value of a tag of the data type "unsigned 16 Bit".
+SetTagBitWait	BOOL	Tag Tag_Name, short value	1915	internal: tag		Sets the value of a tag of data type "Binary tag".
+SetTagByteWait	BOOL	Tag Tag_Name, BYTE value	1916	internal: tag		Sets the value of a tag of the data type "unsigned 8 Bit".
+SetTagCharWait	BOOL	Tag Tag_Name, LPSTR value	1917	internal: tag		Sets the value of a tag of the data type " 8-bit text tag" or "16-bit text tag".
+SetTagDoubleWait	BOOL	Tag Tag_Name, double value	1918	internal: tag		Defines the value of a tag of the data type "64-bit floating point value".
+SetTagDWordWait	BOOL	Tag Tag_Name, DWORD value	1919	internal: tag		Sets the value of a tag of the data type "unsigned 32 Bit".
+SetTagFloatWait	BOOL	Tag Tag_Name, float value	1920	internal: tag		Defines the value of a tag of the data type "32-bit floating point value".
+SetTagMultiWait	BOOL	const char* pFormat,...	1921	internal: tag	2019	The values of several tags are set in the specified format.
+SetTagRawWait	BOOL	Tag Tag_Name, BYTE pValue, DWORD size	1922	internal: tag		Sets the value of a tag of the data type "Raw data type".
+SetTagSByteWait	BOOL	Tag Tag_Name, signed char value	1923	internal: tag		Sets the value of a tag of the data type "signed 8 bit".
+SetTagSDWordWait	BOOL	Tag Tag_Name, long value	1924	internal: tag		Sets the value of a tag of the data type "signed 32 bit".
+SetTagSWordWait	BOOL	Tag Tag_Name, short value	1925	internal: tag		Sets the value of a tag of the data type "signed 16 bit".
+SetTagValueWait	BOOL	LPDM_VARKEY lpdmVarKey, LPVARIANT lpdmValue, PDWORD dwState, LPCMN_ERROR lpdmError	1926	internal: tag		Enables the transfer of a value in the form of a variant and sets the pointer to the value of the data type "V
+SetTagWordWait	BOOL	Tag Tag_Name, WORD value	1927	internal: tag		Sets the value of a tag of the data type "unsigned 16 Bit".
+SetTagBit	BOOL	Tag Tag_Name, short int value	1928	internal: tag	2015	Sets the value of a tag of data type "Binary tag".
+SetTagByte	BOOL	Tag Tag_Name, BYTE value	1929	internal: tag		Sets the value of a tag of the data type "unsigned 8 Bit".
+SetTagDateTime	BOOL	Tag Tag_Name, SYSTEMTIME value	1930	internal: tag		Sets the value of a tag of data type "Date/Time".
+SetTagDouble	BOOL	Tag Tag_Name, double value	1931	internal: tag		Defines the value of a tag of the data type "64-bit floating point value".
+SetTagDWord	BOOL	Tag Tag_Name, DWORD value	1932	internal: tag		Sets the value of a tag of the data type "unsigned 32 Bit".
+SetTagFloat	BOOL	Tag Tag_Name, float value	1933	internal: tag	2017	Defines the value of a tag of the data type "32-bit floating point value".
+SetTagRaw	BOOL	Tag Tag_Name, BYTE* pValue, DWORD size	1933	internal: tag	2020	Sets the value of a tag of the data type "Raw data type".
+SetTagSByte	BOOL	Tag Tag_Name, signed char value	1934	internal: tag	2022	Sets the value of a tag of the data type "signed 8 bit".
+SetTagSDWord	BOOL	Tag Tag_Name, long value	1935	internal: tag		Sets the value of a tag of the data type "signed 32 bit".
+SetTagSWord	BOOL	Tag Tag_Name, short value	1936	internal: tag		Sets the value of a tag of the data type "signed 16 bit".
+SetTagValue	BOOL	LPDM_VARKEY lpdmVarKey, LPVARIANT lpdmValue, PDWORD dwState, LPCMN_ERROR lpdmError	1937	internal: tag		Enables the transfer of a value in the form of a variant and sets the pointer to the value of the data type "V
+SetTagWord	BOOL	Tag Tag_Name, WORD value	1938	internal: tag	2023	Sets the value of a tag of the data type "unsigned 16 Bit".
+DeactivateRTProject	BOOL		1940	internal: WinCC	1952	Deactivates the activated project.
+ExitWinCC	BOOL		1941	internal: WinCC	1952	Deactivates Runtime and exits WinCC on the computer executing the function.
+GetLanguage	DWORD		1941	internal: WinCC	1961	Determines the current Runtime language.
+InquireLanguage	DWORD*	DWORD* dwCount	1942	internal: WinCC	2000	Determines all languages configured in the text library for the runtime.
+SetLanguage	BOOL	DWORD dwLocaleID	1943	internal: WinCC	2009	Changes the language setting in Runtime.
+SetLanguageByID	BOOL	long int lToggle	1944	internal: WinCC		Changes the language setting in Runtime.
+SetLanguageByName	BOOL	char* lpszRfc1766	1944	internal: WinCC		Changes the language setting in Runtime using the country name of the language to be set.
+Check_StatusEx	int	DWORD dwVersion, int nCountStati, int nCountVar, unsigned long* status	1945	internal: WinCC		Checks the tag status or quality code of the tags of a dynamic dialog for validity.
+Check_StatusExQC	int	DWORD dwVersion, int nCountStati, int nCountVar, unsigned long* status, unsigned long* quality	1946	internal: WinCC		Checks the tag status or quality code of the tags of a dynamic dialog. (syntax line names it Check_StatusEx)
+FillDiagnoseInTags	void	BOOL bfill	1947	internal: WinCC		Activates or deactivates storage of diagnostic information in tags.
+GetServerTagPrefix	void	char** ppszServerPrefix, char** ppszTagPrefix, char** ppszWindowPrefix	1948	internal: WinCC	1977	To be able to access tags of the respective server from a WinCC client in a distributed system, the tag names 
+TraceText	void	DWORD dwTraceLevel, char* pszFormat, <Parameter>	1949	internal: WinCC		The value defined in <Parameter> is recorded in APDiag if the specified diagnostic level has been reached.
+TraceTime	void	DWORD dwTraceLevel, char* pszFormat, <Parameter>	1950	internal: WinCC		The value defined in <Parameter> is recorded in APDiag if the specified diagnostic level has been reached.

@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "picture": {
+    "mode": "active",
+    "name": "Process.pdl",
+    "width": 1920,
+    "height": 1080
+  },
+  "operations": [
+    {
+      "action": "create",
+      "name": "pw_detail_view",
+      "objectType": "HMIPictureWindow",
+      "properties": {
+        "Left": 50,
+        "Top": 80,
+        "Width": 640,
+        "Height": 480,
+        "PictureName": "Popups\\MotorDetail.Pdl",
+        "TagPrefix": "Motor01.",
+        "Caption": true,
+        "CaptionText": "Motor 01 Diagnostics & Control",
+        "AdaptPicture": false,
+        "AdaptSize": false,
+        "ScrollBars": true,
+        "Visible": true
+      }
+    }
+  ]
+}

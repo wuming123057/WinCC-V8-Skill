@@ -1,0 +1,134 @@
+﻿{
+    "SchemaVersion":  2,
+    "Status":  "Failed",
+    "Validation":  "StructureOnly",
+    "PictureMode":  "active",
+    "PictureName":  "NewPdl31.PDL",
+    "TargetConfirmation":  "Operator",
+    "Connected":  true,
+    "NewPictureCreated":  false,
+    "Saved":  false,
+    "NeedsReview":  true,
+    "OperationCount":  2,
+    "Succeeded":  0,
+    "Failed":  0,
+    "NotRun":  2,
+    "Results":  [
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_vbs",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "VBS",
+                        "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test\" \u0026 vbCrLf",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "NotRun",
+                        "Change":  null,
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  false,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  false,
+                        "ReadbackVerified":  false,
+                        "Compiled":  null,
+                        "Error":  null
+                    },
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_c",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "C",
+                        "SourceCode":  "printf(\"WinCC skill live C test\\r\\n\");",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "NotRun",
+                        "Change":  null,
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  false,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  false,
+                        "ReadbackVerified":  false,
+                        "Compiled":  null,
+                        "Error":  null
+                    }
+                ],
+    "Error":  "Read-only preflight found conflicts or unsupported objects/events; no operations were applied.",
+    "ManifestHash":  "d2d3bfd206d175f75ec028a775755d3afcfc347156bff8364a09aaee5adf2741",
+    "SnapshotHash":  null,
+    "ResolvedCreationTypes":  {
+                                  "hmiActionCreationTypeVBScript":  1,
+                                  "hmiActionCreationTypeCScript":  0
+                              },
+    "Preflight":  [
+                      {
+                          "Name":  "skill_live_rect_vbs",
+                          "Status":  "Failed",
+                          "Change":  null,
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_vbs",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+                                                           {
+                                                               "Kind":  "Script",
+                                                               "Language":  "VBS",
+                                                               "ScriptType":  0,
+                                                               "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test\" \u0026 vbCrLf\n",
+                                                               "Prototype":  "Sub OnClick(ByVal Item)",
+                                                               "Compiled":  true
+                                                           }
+                                                       ]
+                                       },
+                          "Error":  "Existing script differs or is not compiled; preserve policy requires review rather than overwrite or append."
+                      },
+                      {
+                          "Name":  "skill_live_rect_c",
+                          "Status":  "Ready",
+                          "Change":  "Create",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_c",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+
+                                                       ]
+                                       },
+                          "Error":  null
+                      }
+                  ],
+    "MutationAttempted":  false,
+    "RuntimeVerified":  false,
+    "TagDependenciesVerification":  "NotChecked"
+}
+WinCC event batch failed: Read-only preflight found conflicts or unsupported ob
+jects/events; no operations were applied. Inspect the report and any partial co
+nfiguration before retrying.
+所在位置 C:\Projects\P0010\wincc-engineering\scripts\New-WinCCGrafexeObject.
+ps1:724 字符: 9
++         throw "WinCC event batch failed: $($Report.Error) Inspect the ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (WinCC event bat...efore retry 
+   ing.:String) [], RuntimeException
+    + FullyQualifiedErrorId : WinCC event batch failed: Read-only preflight fo 
+   und conflicts or unsupported objects/events; no operations were applied. I  
+  nspect the report and any partial configuration before retrying.
+ 

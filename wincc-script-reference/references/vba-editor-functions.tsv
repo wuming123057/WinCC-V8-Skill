@@ -1,0 +1,39 @@
+name	editor	page	syntax	parameters	enums	examples	summary
+CloseTag	tag-management	3220	Expression.CloseTag()			HMIGO_001	Closes the open tag.
+CommitTag	tag-management	3222	Expression.CommitTag()			HMIGO_002	Writes the changed parameters of the open tag to WinCC.
+CreateTag	tag-management	3224	Expression.CreateTag(TagName,TagType,[Connection],[S7S5Address], [GroupName])	TagName (string); TagType (HMIGO_TAG_TYPE)	HMIGO_TAG_TYPE	HMIGO_003	Creates a new tag.
+DeleteTag	tag-management	3226	Expression.DeleteTag(TagName)	TagName (string)		HMIGO_004	Deletes the specified tag.
+GetTag	tag-management	3228	Expression.GetTag(TagName)	TagName (string)		HMIGO_005	Reads in the parameters of the specified tag.
+ListTag	tag-management	3229	Expression.ListTag(ListType,pListArray,[Filter])	ListType (HMIGO_TAG_LIST_TYPE); pListArray (Variant); Filter (String)	HMIGO_TAG_LIST_TYPE	HMIGO_027	Alternatively, the ListTag function returns the following contents of the Tag Management as a list: • All chan
+CloseTlgArchive	tag-logging	3241	Expression.CloseTlgArchive()			HMIGO_006	Closes the process value or compressed archive which is open.
+CloseTlgTag	tag-logging	3243	Expression.CloseTlgTag()			HMIGO_007	Closes the archive tag which is open.
+CloseTlgTrigger	tag-logging	3245	Expression.CloseTlgTrigger()				Closes the opened trigger.
+CommitTlgArchive	tag-logging	3245	Expression.CommitTlgArchive()			HMIGO_008	Writes the changed parameters of the specified archive to WinCC.
+CommitTlgTag	tag-logging	3247	Expression.CommitTlgTag()			HMIGO_009	Writes the changed parameters of the specified archive tag to WinCC.
+CommitTlgTrigger	tag-logging	3249	Expression.CommitTlgTrigger()				Writes the changed parameters of the specified trigger to WinCC.
+CreateTlgArchive	tag-logging	3249	Expression.CreateTlgArchive(ArchiveName,ArchiveType)	ArchiveName (String); ArchiveType (HMIGO_TLG_ARCHIVE_TYPE)	HMIGO_TLG_ARCHIVE_TYPE	HMIGO_010	Creates a process value archive or compressed archive.
+CreateTlgTag	tag-logging	3253	Expression.CreateTlgTag(ArchiveName,TagName,[TagType])	ArchiveName (String); TagName (string)		HMIGO_011	Creates a new archive tag.
+CreateTlgTrigger	tag-logging	3260	Expression.CreateTlgTrigger(TriggerName,TriggerBase,TriggerFactor )	TriggerName (String); TriggerBase (HMIGO_TLG_TRIGGER_BASE)	HMIGO_TLG_TRIGGER_BASE		Creates a new trigger that is used as a timer for the acquisition and archiving cycle.
+DeleteTlgArchive	tag-logging	3261	Expression.DeleteTlgArchive(ArchiveName)	ArchiveName (String)		HMIGO_012	Deletes the specified archive.
+DeleteTlgTag	tag-logging	3263	Expression.DeleteTlgTag(ArchiveName,TagName)	ArchiveName (String); TagName (string)		HMIGO_013	Deletes the specified archive tag.
+DeleteTlgTrigger	tag-logging	3265	Expression.DeleteTlgTrigger(TriggerName)	TriggerName (String)			Deletes the specified trigger.
+GetTlgArchive	tag-logging	3265	Expression.GetTlgArchive(ArchiveName)	ArchiveName (String)		HMIGO_014	Reads in the parameters of the specified archive.
+GetTlgTag	tag-logging	3267	Expression.GetTlgTag(ArchiveName,TagName)	ArchiveName (String)		HMIGO_015	Reads in the parameters of the specified archive tag.
+GetTlgTrigger	tag-logging	3269	Expression.GetTlgTrigger(TriggerName)	TriggerName (String)			Reads in the parameters of the specified trigger.
+ListTlgArchive	tag-logging	3269	Expression.ListTlgArchive(ListType,pListArray,[Filter])	ListType (HMIGO_TLG_ARCHIVE_LIST_TYPE); pListArray (Variant); Filter (String)	HMIGO_TLG_ARCHIVE_LIST_TYPE	HMIGO_028	Alternatively, the ListTlgArchive function returns the following values of the Tag Logging in a list: • All ex
+ListTlgTag	tag-logging	3271	Expression.ListTlgTag(ListType,ListArray,[ArchiveName],[Filter])	ListType (HMIGO_TLG_TAG_LIST_TYPE); ListArray (Variant); ArchiveName (String); Filter (String)	HMIGO_TLG_TAG_LIST_TYPE	HMIGO_029	The ListTlgTag function returns all created tags of one or all archives of the Tag Logging in a list.
+ListTlgTrigger	tag-logging	3273	Expression.ListTlgTrigger(ListType,ListArray,[Filter])	ListType (HMIGO_TLG_TRIGGER_LIST_TYPE); ListArray (Variant); Filter (String)	HMIGO_TLG_TRIGGER_LIST_TYPE		The function returns all created triggers in a list.
+CreateTextLanguage	text-library	3275	Expression.CreateTextLanguage(LanguageID)	LanguageID (Long)		HMIGO_016	Creates a language in the Text Library.
+CreateText	text-library	3276	Expression.CreateText(LanguageID,Text,CreateMode,TextID)	LanguageID (Long); Text (string); CreateMode (HMIGO_TEXT_CREATE_MODE); TextID (long)	HMIGO_TEXT_CREATE_MODE	HMIGO_017	Creates a new text for the language specified.
+DeleteText	text-library	3279	Expression.DeleteText(TextID)	TextID (long)		HMIGO_018	Deletes a line of text.
+DeleteTextLanguage	text-library	3281	Expression.DeleteTextLanguage(LanguageID)	LanguageID (Long)		HMIGO_030	Enables a language to be deleted from the TextLibrary.
+GetText	text-library	3283	Expression.GetText(LanguageID,TextID,Text)	LanguageID (Long); TextID (long); Text (string)		HMIGO_019	Returns the text for the selected text ID in the selected language.
+GetTextID	text-library	3284	Expression.GetTextID(LanguageID,Text,TextID)	LanguageID (Long); Text (string); TextID (long)		HMIGO_020	Returns the ID of the text searched for in the selected language.
+ListText	text-library	3287	Expression.ListText(ListType,pListArray,[LanguageID],[Filter])	ListType (HMIGO_TEXT_LIST_TYPE); pListArray (Variant); LanguageID (Long); Filter (String)	HMIGO_TEXT_LIST_TYPE	HMIGO_031	Alternatively, the ListText function returns the following contents of the TextLibrary as a list: • All langua
+ModifyText	text-library	3289	Expression.ModifyText(LanguageID,TextID,Text)	LanguageID (Long); TextID (long); Text (string)		HMIGO_021	Modifies the text for the selected language with the ID specified.
+CloseSingleAlarm	alarm-logging	3295	Expression.CloseSingleAlarm()			HMIGO_22	Closes the message which is open.
+CommitSingleAlarm	alarm-logging	3297	Expression.CommitSingleAlarm()			HMIGO_023	Writes the changed parameters of the open message to WinCC.
+CreateSingleAlarm	alarm-logging	3299	Expression.CreateSingleAlarm(MessageNumber,ClassID,MessageTypeID, Text1ID,MessageTagName,MessageBit)	MessageNumber (long); ClassID (HMIGO_SINGLE_ALARM_CLASS_IDS); MessageTypeID (Integer); Text1ID (Long); MessageTagName (String); MessageBit (integer)	HMIGO_SINGLE_ALARM_CLASS_IDS	HMIGO_024	Creates a new message.
+DeleteSingleAlarm	alarm-logging	3303	Expression.DeleteSingleAlarm(MessageNumber)	MessageNumber (long)		HMIGO_025	Deletes the specified message.
+GetSingleAlarm	alarm-logging	3304	Expression.GetSingleAlarm(MessageNumber)	MessageNumber (long)		HMIGO_026	Reads in the parameters of the message entered.
+ListSingleAlarm	alarm-logging	3305	Expression.ListSingleAlarm(ListType,pListArray,[Filter])	ListType (HMIGO_SINGLE_ALARM_LIST_TYPE); pListArray (Variant); Filter (String)	HMIGO_SINGLE_ALARM_LIST_TYPE	HMIGO_032	The ListSingleAlarm function returns the following contents of the Alarm Logging in a list: • All actions crea

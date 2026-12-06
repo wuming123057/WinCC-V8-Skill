@@ -1,0 +1,355 @@
+level	start	end	title
+0	1	1	WinCC：脚本（VBS、ANSI-C、VBA）
+0	2	2	法律资讯 - 警告提示系统
+0	3	12	目录
+0	13	1064	1 VBS for Creating Procedures and Actions
+1	13	13	1.1 VBS for creating procedures and actions
+1	14	18	1.2 Using Visual Basic Script in WinCC
+1	19	22	1.3 Modules and Procedures
+1	23	25	1.4 Actions
+1	26	28	1.5 Multiple Use of Procedures and Actions
+1	29	30	1.6 Use of CrossReference
+1	31	32	1.7 Using Global Tags in VBS
+1	33	47	1.8 VBScript Editors
+2	33	33	1.8.1 VBScript Editors
+2	34	37	1.8.2 The Global Script Editor (VBScript)
+2	38	42	1.8.3 Working in the Editing Window
+2	43	45	1.8.4 Working with the Toolbars
+2	46	47	1.8.5 Deleting Actions or Procedures
+1	48	66	1.9 Creating and Editing Procedures
+2	48	51	1.9.1 Creating and Editing Procedures
+2	52	53	1.9.2 Creating a New Procedure
+2	54	56	1.9.3 How to Write Procedure Codes
+2	57	58	1.9.4 Using Standard and Project Procedures
+2	59	60	1.9.5 How to add module-related information
+2	61	61	1.9.6 Protecting a Module with a Password
+2	62	63	1.9.7 Saving a Procedure
+2	64	66	1.9.8 Renaming a Procedure or Module
+1	67	94	1.10 Creating and Editing Actions
+2	67	71	1.10.1 Creating and Editing Actions
+2	72	72	1.10.2 Creating a New Action
+2	73	76	1.10.3 How to Edit Actions
+2	77	78	1.10.4 How to add action-related information
+2	79	79	1.10.5 Protecting an Action with a Password
+2	80	81	1.10.6 Saving Actions
+2	82	93	1.10.7 Triggers
+3	82	86	1.10.7.1 Triggers
+3	87	88	1.10.7.2 Animation trigger
+3	89	89	1.10.7.3 How to add a trigger of the type "Timer"
+3	90	90	1.10.7.4 How to add a trigger of the type "Tag"
+3	91	91	1.10.7.5 How to change a trigger
+3	92	93	1.10.7.6 How to delete a trigger
+2	94	94	1.10.8 How to Rename an Action
+1	95	95	1.11 How to activate global actions in Runtime
+1	96	97	1.12 How to use channel methods
+1	98	126	1.13 Diagnostics
+2	98	98	1.13.1 Diagnostics
+2	99	100	1.13.2 System tags from VBScript
+2	101	103	1.13.3 GSC Diagnostics
+3	101	101	1.13.3.1 GSC Diagnostics
+3	102	102	1.13.3.2 Inserting the GSC Diagnostics Window into a Picture
+3	102	102	1.13.3.3 GSC Diagnostics Attributes
+3	103	103	1.13.3.4 GSC Diagnostics Toolbar
+2	104	106	1.13.4 GSC Runtime
+3	104	105	1.13.4.1 GSC Runtime
+3	106	106	1.13.4.2 How to insert the GSC Runtime Window into a Picture
+3	107	107	1.13.4.3 GSC Runtime Attributes
+2	107	126	1.13.5 Testing with the Debugger
+3	107	109	1.13.5.1 Testing with the Debugger
+3	110	110	1.13.5.2 How to Activate the Debugger
+3	111	113	1.13.5.3 Principles of Debugging
+3	114	115	1.13.5.4 Structure of VBScript Files
+3	116	117	1.13.5.5 Action and Procedure Names in the Debugger
+3	118	118	1.13.5.6 Selecting a Script for Editing
+3	119	120	1.13.5.7 Processing Scripts Step-by-Step
+3	121	121	1.13.5.8 Setting Breakpoints
+3	122	122	1.13.5.9 Deleting Breakpoints
+3	123	123	1.13.5.10 How to Set Bookmarks in Scripts
+3	124	124	1.13.5.11 How to Determine and Modify Tag and Property Values
+3	125	126	1.13.5.12 Executing Script Commands
+1	127	127	1.14 Printing VBScripts
+1	128	1020	1.15 VBS Reference
+2	128	129	1.15.1 VBS Reference
+2	130	171	1.15.2 Objects and Lists
+3	130	132	1.15.2.1 Objects and Lists
+3	133	133	1.15.2.2 Alarm object
+3	134	135	1.15.2.3 Alarms object (list)
+3	136	136	1.15.2.4 AlarmLogs Object
+3	137	138	1.15.2.5 DataItem Object
+3	139	139	1.15.2.6 DataLogs Object
+3	140	142	1.15.2.7 DataSet Object (List)
+3	143	144	1.15.2.8 HMIRuntime Object
+3	145	145	1.15.2.9 Item Object
+3	145	146	1.15.2.10 Layer Object
+3	147	147	1.15.2.11 Layers Object (Listing)
+3	148	148	1.15.2.12 Logging Object
+3	149	149	1.15.2.13 ProcessValue Object
+3	150	150	1.15.2.14 ProcessValues Object (List)
+3	151	151	1.15.2.15 Project Object
+3	152	155	1.15.2.16 ScreenItem Object
+3	156	157	1.15.2.17 ScreenItems Object (List)
+3	158	160	1.15.2.18 Screen Object
+3	161	162	1.15.2.19 Screens Object (List)
+3	163	164	1.15.2.20 SmartTags Object
+3	165	167	1.15.2.21 Tag Object
+3	168	168	1.15.2.22 Tags Object (List)
+3	169	171	1.15.2.23 TagSet Object (List)
+2	172	362	1.15.3 Object types of the ScreenItem object
+3	172	172	1.15.3.1 Object types of the ScreenItem object
+3	173	201	1.15.3.2 Standard objects
+3	202	241	1.15.3.3 Smart objects
+3	242	258	1.15.3.4 Windows objects
+3	259	261	1.15.3.5 Tube objects
+3	262	359	1.15.3.6 Controls
+3	360	361	1.15.3.7 Customized Object
+3	362	362	1.15.3.8 Group
+2	363	884	1.15.4 Properties
+3	363	363	1.15.4.1 Properties
+3	364	388	1.15.4.2 A
+3	389	441	1.15.4.3 B
+3	442	487	1.15.4.4 C
+3	488	501	1.15.4.5 D
+3	502	514	1.15.4.6 E
+3	515	543	1.15.4.7 F
+3	544	549	1.15.4.8 G
+3	550	560	1.15.4.9 H
+3	561	567	1.15.4.10 I
+3	568	603	1.15.4.11 L
+3	604	630	1.15.4.12 M
+3	631	633	1.15.4.13 N
+3	634	653	1.15.4.14 O
+3	654	675	1.15.4.15 P
+3	676	676	1.15.4.16 Q
+3	677	690	1.15.4.17 R
+3	691	737	1.15.4.18 S
+3	738	834	1.15.4.19 T
+3	835	845	1.15.4.20 U
+3	846	867	1.15.4.21 V
+3	868	872	1.15.4.22 W
+3	873	884	1.15.4.23 X - Z
+2	885	1017	1.15.5 Methods
+3	885	886	1.15.5.1 Methods
+3	887	896	1.15.5.2 Methods A to E
+3	897	953	1.15.5.3 Get methods
+3	954	965	1.15.5.4 Methods H to M
+3	966	989	1.15.5.5 Methods N to R
+3	990	1007	1.15.5.6 Methods S to T
+3	1008	1017	1.15.5.7 Methods U to Z
+2	1018	1020	1.15.6 Appendix
+3	1018	1020	1.15.6.1 Error Messages from Database Area
+1	1021	1063	1.16 Examples of VBScript
+2	1021	1021	1.16.1 Examples of VBScript
+2	1021	1056	1.16.2 Examples in WinCC
+3	1021	1021	1.16.2.1 Examples in WinCC
+3	1022	1022	1.16.2.2 Example: Accessing objects in Graphics Designer
+3	1023	1023	1.16.2.3 Example: Defining the color of objects
+3	1024	1024	1.16.2.4 Example: How to Configure Language Changes
+3	1024	1024	1.16.2.5 Example: Deactivating Runtime
+3	1025	1025	1.16.2.6 Example: Configuring change picture globally
+3	1025	1025	1.16.2.7 Example: Configuring Change Picture Via Property
+3	1026	1026	1.16.2.8 Example: Configuring diagnostics output via Trace
+3	1027	1028	1.16.2.9 Example: Writing tag values
+3	1029	1031	1.16.2.10 Example: How to Read Tag Values
+3	1032	1034	1.16.2.11 Example: Writing Object Properties
+3	1035	1036	1.16.2.12 Example: How to Start an Action on the Server (Logging Object)
+3	1037	1040	1.16.2.13 Example: You connect or disconnect a database backup with VBS
+3	1041	1056	1.16.2.14 Dynamization of Controls
+2	1057	1063	1.16.3 General Examples
+3	1057	1057	1.16.3.1 General examples for VBScript
+3	1058	1060	1.16.3.2 Example: Configuring a Database Connection with VBS
+3	1061	1061	1.16.3.3 Example: Using the MS Automation interface
+3	1062	1063	1.16.3.4 Example: Starting an external application
+1	1064	1064	1.17 Basic Principles of VBScript
+2	1064	1064	1.17.1 Basic Principles of VBScript
+2	1064	1064	1.17.2 VBScript Basics
+0	1065	2064	2 ANSI-C for Creating Functions and Actions
+1	1065	1065	2.1 Creating Functions and Actions with ANSI-C
+1	1066	1069	2.2 Creating Functions and Actions
+1	1070	1070	2.3 Characteristics of Project Functions
+1	1071	1072	2.4 Characteristics of Standard Functions
+1	1073	1073	2.5 Characteristics of Internal Functions
+1	1074	1074	2.6 Characteristics of Local Actions
+1	1075	1075	2.7 Characteristics of Global Actions
+1	1076	1076	2.8 How to Add Global Script Runtime to a Project's Startup List
+1	1077	1078	2.9 Use of Global C-Tags
+1	1079	1080	2.10 Use of DLLs in Functions and Actions
+1	1081	1099	2.11 The Global Script Editor
+2	1081	1083	2.11.1 The Global Script editor (ANSI-C)
+2	1084	1086	2.11.2 Working in the Edit Window
+3	1084	1085	2.11.2.1 Working in the Edit Window
+3	1086	1086	2.11.2.2 Editing Functions with the Keyboard
+3	1087	1087	2.11.2.3 Editing Functions with the Mouse
+2	1087	1090	2.11.3 Working with the Toolbars
+2	1091	1091	2.11.4 How to Set Different Views
+2	1092	1092	2.11.5 How to Set the Font Style
+2	1093	1093	2.11.6 How to Use "Save As..."
+2	1093	1093	2.11.7 How to Delete Actions or Project and Standard Functions
+2	1094	1094	2.11.8 How to Generate a New Header
+2	1095	1095	2.11.9 How to Compile All Functions
+2	1096	1096	2.11.10 How to Search in Files
+2	1097	1099	2.11.11 Printing Functions and Actions
+3	1097	1097	2.11.11.1 Printing Functions and Actions
+3	1097	1097	2.11.11.2 How to Set the Print Parameters
+3	1098	1098	2.11.11.3 How to Open Page View
+3	1098	1099	2.11.11.4 How to Print the Project Documentation
+1	1100	1113	2.12 Creating and Editing Functions
+2	1100	1102	2.12.1 Creating and Editing Functions
+2	1103	1103	2.12.2 How to Create a New Function
+2	1104	1105	2.12.3 How to Write Function Code
+2	1106	1106	2.12.4 How to Use Internal Functions
+2	1107	1107	2.12.5 How to Use Standard and Project Functions
+2	1108	1108	2.12.6 Inserting Additional Function-Related Information
+2	1109	1109	2.12.7 How to Protect a Function Against Unauthorized Access
+2	1110	1111	2.12.8 How to Compile and Save a Function
+2	1112	1112	2.12.9 How to Rename a Function
+2	1113	1113	2.12.10 How to Use Functions from Other Sources
+1	1114	1136	2.13 Creating and Editing Actions
+2	1114	1116	2.13.1 How To Create and Edit Actions
+2	1117	1118	2.13.2 WinCC Coding Rule
+2	1119	1119	2.13.3 How to Create a New Action
+2	1120	1120	2.13.4 How to Edit Actions
+2	1121	1121	2.13.5 How to add action-related information
+2	1122	1122	2.13.6 How to Protect an Action Against Unauthorized Access
+2	1123	1124	2.13.7 How to Compile and Save an Action
+2	1125	1132	2.13.8 Triggers
+3	1125	1127	2.13.8.1 Triggers
+3	1128	1128	2.13.8.2 How to Add a New Trigger of the "Timer" Type
+3	1129	1129	2.13.8.3 How to Add a New Trigger of the "Tag" Type
+3	1130	1130	2.13.8.4 How to change a trigger
+3	1131	1132	2.13.8.5 How to delete a trigger
+2	1133	1133	2.13.9 How to Assign Authorizations
+2	1133	1133	2.13.10 How to Export an Action
+2	1134	1134	2.13.11 How to Import an Action
+2	1134	1134	2.13.12 How to Rename an Action
+2	1135	1136	2.13.13 How to Use Actions From Other Sources
+1	1137	1148	2.14 Runtime Behavior of Actions
+2	1137	1137	2.14.1 Runtime Behavior of Actions
+2	1138	1144	2.14.2 GSC Runtime
+3	1138	1141	2.14.2.1 GSC Runtime
+3	1142	1142	2.14.2.2 How to Place GSC Runtime in a Process Picture
+3	1143	1143	2.14.2.3 Attributes of GSC Runtime
+3	1144	1144	2.14.2.4 How to Edit Actions
+2	1145	1148	2.14.3 GSC Diagnose
+3	1145	1145	2.14.3.1 GSC Diagnose
+3	1146	1146	2.14.3.2 How to Place GSC Diagnose in a Process Picture?
+3	1147	1147	2.14.3.3 Attributes of GSC Diagnose
+3	1147	1148	2.14.3.4 The Toolbar of GSC Diagnose
+1	1149	2064	2.15 ANSI-C function descriptions
+2	1149	1149	2.15.1 lpszPictureName
+2	1149	1356	2.15.2 Standard functions
+3	1149	1149	2.15.2.1 Standard functions - short description
+3	1150	1160	2.15.2.2 Alarm
+3	1161	1166	2.15.2.3 Graphics
+3	1167	1170	2.15.2.4 Options
+3	1171	1172	2.15.2.5 Report
+3	1173	1224	2.15.2.6 UserArc
+3	1225	1233	2.15.2.7 WinCC
+3	1234	1234	2.15.2.8 Windows
+3	1235	1279	2.15.2.9 SplitScreenManager
+3	1280	1356	2.15.2.10 Obsolete functions
+2	1357	1950	2.15.3 Internal functions
+3	1357	1357	2.15.3.1 Internal functions - short description
+3	1358	1358	2.15.3.2 allocate
+3	1359	1449	2.15.3.3 c_bib
+3	1450	1817	2.15.3.4 graphics
+3	1818	1938	2.15.3.5 tag
+3	1939	1950	2.15.3.6 WinCC
+2	1951	2036	2.15.4 Examples
+3	1951	1951	2.15.4.1 Examles - A to G
+3	1952	1972	2.15.4.2 Examples - GetAlarmHigh to GetPropChar
+3	1973	1999	2.15.4.3 Examples - GetRangeMax to GetWidth
+3	2000	2001	2.15.4.4 Examples - H to S
+3	2002	2013	2.15.4.5 Examples - SetAlarmHigh to SetPropChar
+3	2014	2024	2.15.4.6 Examples - SetRangeMax to SetWidth
+3	2025	2028	2.15.4.7 Examples of WinCC controls
+3	2029	2036	2.15.4.8 Examples - Obsolete functions
+2	2037	2047	2.15.5 Lists
+3	2037	2037	2.15.5.1 Bar direction
+3	2037	2037	2.15.5.2 Bar Scaling
+3	2038	2038	2.15.5.3 Flash frequencies
+3	2038	2039	2.15.5.4 I/O field, output format
+3	2040	2040	2.15.5.5 I/O field, data type of the field content
+3	2040	2040	2.15.5.6 I/O field, field type
+3	2040	2040	2.15.5.7 Element alignment in check boxes and radio boxes
+3	2041	2041	2.15.5.8 Color chart
+3	2042	2042	2.15.5.9 Format descriptors
+3	2043	2043	2.15.5.10 Fill pattern
+3	2044	2044	2.15.5.11 Line styles
+3	2045	2045	2.15.5.12 Line end style
+3	2045	2045	2.15.5.13 List types
+3	2046	2046	2.15.5.14 Language ID
+3	2047	2047	2.15.5.15 Text alignment
+3	2048	2048	2.15.5.16 Tag statuses
+2	2048	2064	2.15.6 Structure definitions
+3	2048	2048	2.15.6.1 Customer-defined structure definitions
+3	2049	2050	2.15.6.2 Structure definition CCAPErrorExecute
+3	2051	2051	2.15.6.3 Structure definition CCAPTime
+3	2052	2052	2.15.6.4 Structure definition CMN_ERROR
+3	2052	2052	2.15.6.5 Structure definition DM_TYPEREF
+3	2053	2054	2.15.6.6 Structure definition DM_VAR_UPDATE_STRUCT
+3	2055	2055	2.15.6.7 Structure definition DM_VAR_UPDATE_STRUCTEX
+3	2056	2056	2.15.6.8 Structure definition DM_VARKEY
+3	2057	2057	2.15.6.9 Structure definition LINKINFO
+3	2058	2061	2.15.6.10 Structure definition MSG_FILTER_STRUCT
+3	2062	2064	2.15.6.11 Structure definition MSG_RTDATA_STRUCT
+0	2065	3308	3 VBA for Automated Configuration
+1	2065	2065	3.1 Automated configuration
+1	2066	2074	3.2 Introduction: Using VBA in WinCC
+2	2066	2066	3.2.1 Introduction: Using VBA in WinCC
+2	2067	2067	3.2.2 Differentiation: Using VBA
+2	2068	2071	3.2.3 Organizing VBA Code in a WinCC Project
+2	2072	2072	3.2.4 How to export and import VBA code
+2	2073	2074	3.2.5 Executing VBA Macros in Graphics Designer
+1	2075	2193	3.3 VBA in the Graphics Designer
+2	2075	2076	3.3.1 VBA in the Graphics Designer
+2	2077	2117	3.3.2 Adapting the Graphics Designer with VBA
+3	2077	2077	3.3.2.1 Adapting the Graphics Designer with VBA
+3	2078	2079	3.3.2.2 Language-Dependent Configuration with VBA
+3	2080	2102	3.3.2.3 Creating Customized Menus and Toolbars
+3	2103	2117	3.3.2.4 Access to WinCC libraries with VBA
+2	2118	2124	3.3.3 Editing Pictures with VBA
+3	2118	2118	3.3.3.1 Editing Pictures with VBA
+3	2119	2120	3.3.3.2 How to Create Picture-specific Menus and Toolbars
+3	2121	2122	3.3.3.3 Editing Layers with VBA
+3	2123	2124	3.3.3.4 Editing a Copy of a Picture with VBA
+2	2125	2152	3.3.4 Editing Objects with VBA
+3	2125	2127	3.3.4.1 Editing Objects with VBA
+3	2128	2138	3.3.4.2 Default objects, Smart objects, Windows objects and Tube objects
+3	2139	2147	3.3.4.3 Group Objects
+3	2148	2152	3.3.4.4 Customized Objects
+2	2153	2177	3.3.5 Creating Dynamics with VBA
+3	2153	2154	3.3.5.1 Creating Dynamics with VBA
+3	2155	2166	3.3.5.2 Configuring Dynamics in the Properties of Pictures and Objects
+3	2167	2174	3.3.5.3 Configuring Event-Driven Actions with VBA
+3	2175	2177	3.3.5.4 Editing Triggers
+2	2178	2181	3.3.6 Event Handling
+2	2182	2193	3.3.7 Accessing External Applications with VBA
+3	2182	2182	3.3.7.1 Accessing External Applications with VBA
+3	2183	2193	3.3.7.2 Example: Accessing MS Excel with VBA
+1	2194	2204	3.4 VBA in the WinCC Configuration Studio
+2	2194	2195	3.4.1 VBA in the WinCC Configuration Studio
+2	2196	2204	3.4.2 Example: VBA in the WinCC Configuration Studio
+1	2205	2216	3.5 AddIns
+2	2205	2205	3.5.1 AddIns
+2	2206	2207	3.5.2 Linking Add Ins
+2	2208	2209	3.5.3 How to Configure an AddIn in the Graphics Designer
+2	2210	2216	3.5.4 Example: Creating Add Ins
+3	2210	2210	3.5.4.1 Example: Creating Add Ins
+3	2211	2216	3.5.4.2 Example: Creating an Add In with Visual Basic 6.0
+1	2217	3308	3.6 VBA Reference
+2	2217	3212	3.6.1 The object model of the Graphics Designer
+3	2217	2218	3.6.1.1 VBA Reference
+3	2219	2221	3.6.1.2 VBA Reference: ActionDynamic
+3	2222	2223	3.6.1.3 VBA Reference: HMIObjects
+3	2224	2224	3.6.1.4 VBA Reference: Languages
+3	2225	2262	3.6.1.5 Events
+3	2263	2409	3.6.1.6 Methods
+3	2410	2665	3.6.1.7 Objects and Lists
+3	2666	3212	3.6.1.8 Properties
+2	3213	3308	3.6.2 VBA in Other WinCC Editors
+3	3213	3214	3.6.2.1 VBA in Other WinCC Editors
+3	3215	3230	3.6.2.2 VBA in Tag Management
+3	3231	3273	3.6.2.3 VBA im Tag Logging
+3	3274	3290	3.6.2.4 VBA in the Text Library
+3	3291	3308	3.6.2.5 VBA in Alarm Logging
+0	3309	3362	索引

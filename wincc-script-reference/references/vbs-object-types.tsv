@@ -1,0 +1,54 @@
+type_id	object_type	group	page
+HMIEllipse	Ellipse	standard	173
+HMIEllipticalArc	Ellipse arc	standard	175
+HMIEllipseSegment	Ellipse segment	standard	177
+HMICircle	Circle	standard	179
+HMICircularArc	Circular arc	standard	181
+HMICircleSegment	Pie Segment	standard	183
+HMILine	Line	standard	185
+HMIPolygon	Polygon	standard	187
+HMIPolyLine	Polyline	standard	189
+HMIRectangle	Rectangle	standard	191
+HMIRoundRectangle	Rounded Rectangle	standard	195
+HMITextField	Static Text	standard	198
+HMIConnector	Connector	standard	201
+HMIBar	3D bar	smart	202
+HMIApplicationWindow	Application window	smart	207
+HMIBar	Bar	smart	209
+HMIScreenWindow	Picture window	smart	214
+HMIIOField	I/O Field	smart	220
+HMIGraphicView	Graphic Object	smart	224
+HMIComboBox	Combobox	smart	226
+HMIListBox	ListBox	smart	227
+HMIMultiLineEdit	Multiline Text	smart	228
+HMIGroupDisplay	Group Display	smart	232
+HMISVGObject	SVG object	smart	234
+HMISymbolicIOField	Text list	smart	237
+HMIGraphicIOField	Status Display	smart	240
+HMIButton	Button	windows	242
+HMICheckBox	Check Box	windows	246
+HMIOptionGroup	Radio Box	windows	249
+HMISwitch	Roundbutton	windows	252
+HMISlider	Slider	windows	255
+HMITubePolyline	Polygon Tube	tube	259
+HMITubeTeeObject	T-piece	tube	260
+HMITubeDoubleTeeObject	Double T-piece	tube	261
+HMITubeArcObject	Tube Arc	tube	262
+HMISymbolLibrary	HMI Symbol Library	controls	288
+HMIAlarmControl	WinCC AlarmControl	controls	290
+HMIClock	WinCC Digital Analog Clock	controls	298
+HMIFunctionTrendControl	WinCC FunctionTrendControl	controls	300
+HMIGauge	WinCC Gauge Control	controls	306
+HMIMediaControl	WinCC Media Control	controls	309
+HMIOnlineTableControl	WinCC Online Table Control	controls	310
+HMIOnlineTrendControl	WinCC OnlineTrendControl	controls	317
+HMIRulerControl	WinCC RulerControl	controls	324
+HMISlider	WinCC Slider Control	controls	330
+HMIUserArchiveControl	WinCC UserArchiveControl	controls	334
+HMIMessageView	WinCC Alarm Control	controls	341
+HMIFunctionTrendView	WinCC Function Trend Control	controls	344
+HMITableView	WinCC Online Table Control	controls	349
+HMITrendView	WinCC Online Trend Control	controls	352
+HMIButton	WinCC Push Button Control	controls	357
+HMIScreenModule	Customized Object	customized	360
+HMIGroup	Group	group	362

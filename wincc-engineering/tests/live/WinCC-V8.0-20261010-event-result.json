@@ -1,0 +1,127 @@
+﻿{
+    "SchemaVersion":  2,
+    "Status":  "Failed",
+    "Validation":  "ApprovedPreflightAndReadback",
+    "PictureMode":  "active",
+    "PictureName":  "NewPdl31.PDL",
+    "TargetConfirmation":  "Operator",
+    "Connected":  true,
+    "NewPictureCreated":  false,
+    "Saved":  false,
+    "NeedsReview":  true,
+    "OperationCount":  2,
+    "Succeeded":  0,
+    "Failed":  1,
+    "NotRun":  1,
+    "Results":  [
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_vbs",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "VBS",
+                        "SourceCode":  "HMIRuntime.Trace \"WinCC skill live VBS test\" \u0026 vbCrLf",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "Failed",
+                        "Change":  "Create",
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  true,
+                        "EventActionCreated":  true,
+                        "SourceAssigned":  true,
+                        "ReadbackVerified":  false,
+                        "Compiled":  true,
+                        "Error":  "Script language or SourceCode readback does not match the approved body."
+                    },
+                    {
+                        "Action":  "setEvent",
+                        "Name":  "skill_live_rect_c",
+                        "Kind":  null,
+                        "ExpectedType":  "HMIRectangle",
+                        "Event":  "mouseClick",
+                        "EventType":  1,
+                        "Language":  "C",
+                        "SourceCode":  "printf(\"WinCC skill live C test\\r\\n\");",
+                        "TagDependencies":  [
+
+                                            ],
+                        "ExistingActionPolicy":  "preserve",
+                        "ExpectedSourceCode":  null,
+                        "Status":  "NotRun",
+                        "Change":  null,
+                        "Created":  false,
+                        "AppliedProperties":  [
+
+                                              ],
+                        "MutationAttempted":  false,
+                        "EventActionCreated":  false,
+                        "SourceAssigned":  false,
+                        "ReadbackVerified":  false,
+                        "Compiled":  null,
+                        "Error":  null
+                    }
+                ],
+    "Error":  "Object \u0027skill_live_rect_vbs\u0027: Script language or SourceCode readback does not match the approved body.",
+    "ManifestHash":  "d2d3bfd206d175f75ec028a775755d3afcfc347156bff8364a09aaee5adf2741",
+    "SnapshotHash":  "aa3d2d33d1184e2140fc64a77e1b780c9dde57081a8db4c07cbf731d730b04d1",
+    "ResolvedCreationTypes":  {
+                                  "hmiActionCreationTypeVBScript":  1,
+                                  "hmiActionCreationTypeCScript":  0
+                              },
+    "Preflight":  [
+                      {
+                          "Name":  "skill_live_rect_vbs",
+                          "Status":  "Ready",
+                          "Change":  "Create",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_vbs",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+
+                                                       ]
+                                       },
+                          "Error":  null
+                      },
+                      {
+                          "Name":  "skill_live_rect_c",
+                          "Status":  "Ready",
+                          "Change":  "Create",
+                          "Snapshot":  {
+                                           "Name":  "skill_live_rect_c",
+                                           "ObjectType":  "HMIRectangle",
+                                           "EventName":  "OnClick",
+                                           "EventType":  1,
+                                           "Actions":  [
+
+                                                       ]
+                                       },
+                          "Error":  null
+                      }
+                  ],
+    "MutationAttempted":  true,
+    "RuntimeVerified":  false,
+    "TagDependenciesVerification":  "NoneDeclared"
+}
+WinCC event batch failed: Object 'skill_live_rect_vbs': Script language or Sour
+ceCode readback does not match the approved body. Inspect the report and any pa
+rtial configuration before retrying.
+所在位置 C:\Projects\P0010\wincc-engineering\scripts\New-WinCCGrafexeObject.
+ps1:724 字符: 9
++         throw "WinCC event batch failed: $($Report.Error) Inspect the ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (WinCC event bat...efore retry 
+   ing.:String) [], RuntimeException
+    + FullyQualifiedErrorId : WinCC event batch failed: Object 'skill_live_rec 
+   t_vbs': Script language or SourceCode readback does not match the approved  
+   body. Inspect the report and any partial configuration before retrying.
+ 

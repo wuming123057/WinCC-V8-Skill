@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 2,
+  "picture": {
+    "mode": "active",
+    "name": "NewPdl31.PDL"
+  },
+  "operations": [
+    {
+      "action": "setEvent",
+      "name": "skill_live_rect_vbs",
+      "expectedType": "HMIRectangle",
+      "event": "mouseClick",
+      "language": "VBS",
+      "sourceCode": "HMIRuntime.Trace \"WinCC skill live VBS test verified\" & vbCrLf",
+      "tagDependencies": [],
+      "existingActionPolicy": "replaceSingle",
+      "expectedSourceCode": "HMIRuntime.Trace \"WinCC skill live VBS test verified\" & vbCrLf\n\n"
+    },
+    {
+      "action": "setEvent",
+      "name": "skill_live_rect_c",
+      "expectedType": "HMIRectangle",
+      "event": "mouseClick",
+      "language": "C",
+      "sourceCode": "printf(\"WinCC skill live C test verified\\r\\n\");",
+      "tagDependencies": [],
+      "existingActionPolicy": "replaceSingle",
+      "expectedSourceCode": "\nprintf(\"WinCC skill live C test\\r\\n\");\n\n"
+    }
+  ]
+}
